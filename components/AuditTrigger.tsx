@@ -3,6 +3,7 @@ import { useParams, useNavigate, Link } from "react-router-dom";
 import { AlertCircle, ArrowLeft, ExternalLink, KeyRound } from "lucide-react";
 import type { AnalysisState, AuditHistoryItem } from "../types";
 import type { Language, Translations } from "../translations";
+import { auditPath, shortenText } from "../services/sharing";
 import AuditDashboard from "./AuditDashboard";
 import SEO from "./SEO";
 
@@ -47,9 +48,9 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
       <div className="space-y-6">
         <SEO
           title={`${t.auditPageTitle} ${boeId} - ${title}`}
-          description={audit.resumen_tweet || audit.resumen_ciudadano.substring(0, 160)}
+          description={shortenText(audit.resumen_ciudadano, 180)}
           keywords={keywords}
-          canonicalPath={`/audit/${boeId}`}
+          canonicalPath={auditPath(boeId)}
           type="article"
         />
         <Link
@@ -58,6 +59,7 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
         >
           <ArrowLeft size={18} /> {t.backToHome}
         </Link>
+        <h1 className="text-2xl font-black leading-tight text-white sm:text-3xl">{title}</h1>
         {!published && (
           <p role="status" className="rounded-xl border border-amber-900/60 bg-amber-950/20 p-4 text-amber-200">
             {state?.status === "ready" && state.saveFailed ? t.auditFileSaveFailed : t.auditPendingPublication}
@@ -71,7 +73,7 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
           timestamp={timestamp}
           lang={lang}
           isLoggedIn={isLoggedIn}
-          showDownload={!published}
+          isPublished={Boolean(published)}
           onSave={onSave}
           history={history}
           onSelectAudit={id => navigate(`/audit/${id}`)}

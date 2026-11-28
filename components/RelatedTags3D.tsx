@@ -755,7 +755,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
   }, []);
 
   const handleJumpToTagHistory = useCallback((tagName: string) => {
-    navigate(`/history?tags=${encodeURIComponent(tagName)}`);
+    navigate(`/history?tag=${encodeURIComponent(tagName)}`);
   }, [navigate]);
 
   const toggleFullscreen = useCallback(() => {

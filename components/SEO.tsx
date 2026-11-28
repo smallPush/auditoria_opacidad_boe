@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { SITE_URL } from '../services/sharing';
 
 interface SEOProps {
   title: string;
@@ -13,7 +14,7 @@ const SEO: React.FC<SEOProps> = ({
   title,
   description,
   keywords = [],
-  image = 'https://radarboe.es/og-image.svg',
+  image = `${SITE_URL}/og-image.png`,
   canonicalPath = '',
   type = 'website'
 }) => {
@@ -39,8 +40,7 @@ const SEO: React.FC<SEOProps> = ({
     }
 
     // 3. Open Graph Tags
-    const baseUrl = 'https://radarboe.es';
-    const currentCanonicalUrl = `${baseUrl}${canonicalPath || (typeof window !== 'undefined' ? window.location.pathname : '/')}`;
+    const currentCanonicalUrl = `${SITE_URL}${canonicalPath || (typeof window !== 'undefined' ? window.location.pathname : '/')}`;
 
     updateMeta('property', 'og:title', title);
     updateMeta('property', 'og:description', description);
@@ -82,7 +82,7 @@ const SEO: React.FC<SEOProps> = ({
         publisher: {
           '@type': 'Organization',
           name: 'Radar BOE - Civic Intelligence Lab',
-          url: baseUrl,
+          url: SITE_URL,
         },
       });
       if (!existingSchema) {

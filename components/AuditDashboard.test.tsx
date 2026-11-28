@@ -110,15 +110,10 @@ describe("AuditDashboard Component - Error Paths", () => {
     expect(window.localStorage.getItem("boe_vote_BOE-ENGAGE-1")).toBe("clear");
   });
 
-  test("handles copying direct audit link", () => {
-    const writeTextMock = mock(() => Promise.resolve());
-    Object.defineProperty(navigator, "clipboard", {
-      value: {
-        writeText: writeTextMock,
-      },
-      configurable: true,
-      writable: true,
-    });
+  test("copies the published audit link and handles clipboard rejection", async () => {
+    const writeTextMock = spyOn(navigator.clipboard, "writeText")
+      .mockResolvedValueOnce(undefined)
+      .mockRejectedValueOnce(new Error("Clipboard unavailable"));
 
     const mockData: BOEAuditResponse = {
       nivel_transparencia: 40,
@@ -144,11 +139,44 @@ describe("AuditDashboard Component - Error Paths", () => {
       />
     );
 
-    const copyBtn = screen.getByText(translations.es.copyDirectLink);
+    fireEvent.click(screen.getByText(translations.es.shareAudit));
+    const copyBtn = screen.getByRole("button", { name: translations.es.copyDirectLink });
     fireEvent.click(copyBtn);
 
     expect(writeTextMock).toHaveBeenCalledWith("https://radarboe.es/audit/BOE-ENGAGE-2");
-    expect(screen.getByText(translations.es.linkCopied)).toBeDefined();
+    expect(await screen.findByText(translations.es.linkCopied)).toBeDefined();
+
+    fireEvent.click(screen.getByRole("button", { name: translations.es.copyShareMessage }));
+    const manualField = await screen.findByRole<HTMLTextAreaElement>("textbox", { name: translations.es.shareCopyManually });
+    expect(manualField.value).toBe(
+      "BOE-ENGAGE-2 · Radar BOE · 40 % de transparencia\nTest Title\n\nResumen test\n\nhttps://radarboe.es/audit/BOE-ENGAGE-2"
+    );
+    expect(screen.queryByText(translations.es.shareMessageCopied)).toBeNull();
+  });
+
+  test("offers JSON export for an unpublished audit", () => {
+    render(
+      <AuditDashboard
+        data={{
+          nivel_transparencia: 40,
+          resumen_ciudadano: "Resumen test",
+          analisis_critico: "Análisis test",
+          resumen_tweet: "Tweet test",
+          banderas_rojas: [],
+          vencedores_vencidos: { ganadores: [], perdedores: [] },
+        }}
+        boeId="BOE-A-2026-101"
+        title="Test Title"
+        lang="es"
+        isPublished={false}
+        isLoggedIn={true}
+        onSave={mock(async () => {})}
+      />
+    );
+
+    expect(screen.getByRole("button", { name: translations.es.downloadJson })).toBeDefined();
+    expect(screen.queryByText(translations.es.shareAudit)).toBeNull();
+    expect(screen.queryByRole("button", { name: translations.es.postTweet })).toBeNull();
   });
 
   test("renders related audits when history is provided", () => {

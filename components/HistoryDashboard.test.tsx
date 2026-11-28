@@ -31,7 +31,7 @@ const mockHistory: AuditHistoryItem[] = [
       resumen_tweet: "Opaco",
       banderas_rojas: ["Falta de licitación"],
       comunidad_autonoma: "Madrid",
-      tipologia: "Resolución",
+      tipologia: "Resolución, contratación",
     },
     timestamp: 1710000000000,
   },
@@ -89,7 +89,7 @@ describe("HistoryDashboard Component", () => {
 
   test("filters items by URL search params", () => {
     render(
-      <MemoryRouter initialEntries={["/history?min=0&max=33"]}>
+      <MemoryRouter initialEntries={["/history?min=0&max=33&tags=Madrid"]}>
         <HistoryDashboard
           history={mockHistory}
           onImport={onImportMock}
@@ -102,6 +102,26 @@ describe("HistoryDashboard Component", () => {
     // Only BOE-A-2024-2002 (transparency 20) should be visible
     expect(screen.queryByText("Real Decreto 1/2024 de Transparencia Digital")).toBeNull();
     expect(screen.getByText("Resolución de Contratación Opaca")).toBeDefined();
+  });
+
+  test("reopens a shared search and shares changes to its filters", () => {
+    render(
+      <MemoryRouter initialEntries={["/history?q=Contrataci%C3%B3n+Opaca&min=10&max=85&tag=Resoluci%C3%B3n%2C+contrataci%C3%B3n&utm_source=test"]}>
+        <HistoryDashboard history={mockHistory} lang="es" />
+      </MemoryRouter>
+    );
+
+    const searchInput = screen.getByPlaceholderText<HTMLInputElement>(translations.es.searchPlaceholder);
+    expect(searchInput.value).toBe("Contratación Opaca");
+    expect(screen.queryByText("BOE-A-2024-1001")).toBeNull();
+    expect(screen.getByText("BOE-A-2024-2002")).toBeDefined();
+
+    fireEvent.change(searchInput, { target: { value: "Resolución" } });
+    fireEvent.click(screen.getByText(translations.es.shareHistory));
+    const share = new URL(screen.getByRole("link", { name: translations.es.shareLinkedIn }).getAttribute("href")!);
+    const target = new URL(share.searchParams.get("url")!);
+    expect(target.origin + target.pathname).toBe("https://radarboe.es/history");
+    expect(Object.fromEntries(target.searchParams)).toEqual({ q: "Resolución", min: "10", max: "85", tag: "Resolución, contratación" });
   });
 
   test("renders empty state message when no items match filters", () => {

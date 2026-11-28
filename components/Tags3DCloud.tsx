@@ -131,7 +131,7 @@ const Tags3DCloud: React.FC<Tags3DCloudProps> = ({ history, lang }) => {
   }, [uniqueTags, searchTerm]);
 
   const handleTagClick = (tag: string) => {
-    navigate(`/history?tags=${encodeURIComponent(tag)}`);
+    navigate(`/history?tag=${encodeURIComponent(tag)}`);
   };
 
   if (uniqueTags.length === 0) {

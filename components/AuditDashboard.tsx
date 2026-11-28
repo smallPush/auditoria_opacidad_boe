@@ -18,15 +18,12 @@ import {
   ExternalLink,
   Download,
   Loader2,
-  Twitter,
   Copy,
   Check,
   FileJson,
   MapPin,
   Tag,
   Send,
-  Share2,
-  MessageCircle,
   ThumbsUp,
   ThumbsDown,
   Sparkles,
@@ -35,6 +32,8 @@ import {
 import { translations, Language } from "../translations";
 import { postTweet } from "../services/twitterService";
 import { toAuditDocument } from "../services/auditCatalog.js";
+import { auditPath, copyText, shortenText, SITE_URL } from "../services/sharing";
+import SharePanel from "./SharePanel";
 
 interface Props {
   data: BOEAuditResponse;
@@ -43,7 +42,7 @@ interface Props {
   lang: Language;
   timestamp?: number;
   isLoggedIn?: boolean;
-  showDownload?: boolean;
+  isPublished?: boolean;
   onSave?: (item: AuditHistoryItem) => Promise<void>;
   history?: AuditHistoryItem[];
   onSelectAudit?: (boeId: string) => void;
@@ -84,15 +83,13 @@ const AuditDashboard: React.FC<Props> = ({
   lang,
   timestamp,
   isLoggedIn,
-  showDownload,
+  isPublished = true,
   onSave,
   history,
   onSelectAudit,
 }) => {
   const t = translations[lang];
-  const [copiedTweet, setCopiedTweet] = useState(false);
   const [copiedJson, setCopiedJson] = useState(false);
-  const [copiedDirectLink, setCopiedDirectLink] = useState(false);
   const [feedbackGiven, setFeedbackGiven] = useState<string | null>(() => {
     try {
       return typeof window !== "undefined" && window.localStorage
@@ -157,62 +154,7 @@ const AuditDashboard: React.FC<Props> = ({
 
   const COLORS = ["#22c55e", "#ef4444"];
   const boeUrl = `https://www.boe.es/buscar/doc.php?id=${boeId}`;
-  const radarUrl = `https://radarboe.es/audit/${boeId}`;
-
-  const safeCopy = async (text: string): Promise<boolean> => {
-    try {
-      if (
-        typeof navigator !== "undefined" &&
-        navigator.clipboard &&
-        navigator.clipboard.writeText
-      ) {
-        await navigator.clipboard.writeText(text);
-        return true;
-      }
-    } catch {
-      // Fallback
-    }
-    try {
-      if (typeof document !== "undefined") {
-        const textArea = document.createElement("textarea");
-        textArea.value = text;
-        textArea.style.position = "fixed";
-        textArea.style.opacity = "0";
-        document.body.appendChild(textArea);
-        textArea.focus();
-        textArea.select();
-        const successful = document.execCommand("copy");
-        document.body.removeChild(textArea);
-        return successful;
-      }
-    } catch {
-      // Ignore
-    }
-    return false;
-  };
-
-  const handleCopyDirectLink = () => {
-    safeCopy(radarUrl);
-    setCopiedDirectLink(true);
-    setTimeout(() => setCopiedDirectLink(false), 2000);
-  };
-
-  const handleShareNative = async () => {
-    const shareData = {
-      title: `Auditoría BOE: ${title}`,
-      text: `${data.resumen_ciudadano.substring(0, 140)}...`,
-      url: radarUrl,
-    };
-    if (typeof navigator !== "undefined" && navigator.share) {
-      try {
-        await navigator.share(shareData);
-      } catch {
-        // cancelled
-      }
-    } else {
-      handleCopyDirectLink();
-    }
-  };
+  const radarUrl = `${SITE_URL}${auditPath(boeId)}`;
 
   const handleFeedback = (type: string) => {
     setFeedbackGiven(type);
@@ -225,14 +167,8 @@ const AuditDashboard: React.FC<Props> = ({
     }
   };
 
-  const handleCopyTweet = () => {
-    safeCopy(`${data.resumen_tweet}\n\n${radarUrl}`);
-    setCopiedTweet(true);
-    setTimeout(() => setCopiedTweet(false), 2000);
-  };
-
   const handlePostTweet = async () => {
-    if (tweetSent || !onSave) return;
+    if (!isPublished || tweetSent || !onSave) return;
     setIsPostingTweet(true);
     try {
       await postTweet(data, radarUrl);
@@ -252,8 +188,8 @@ const AuditDashboard: React.FC<Props> = ({
     }
   };
 
-  const handleCopyJson = () => {
-    safeCopy(JSON.stringify(data, null, 2));
+  const handleCopyJson = async () => {
+    if (!await copyText(JSON.stringify(data, null, 2))) return;
     setCopiedJson(true);
     setTimeout(() => setCopiedJson(false), 2000);
   };
@@ -278,6 +214,34 @@ const AuditDashboard: React.FC<Props> = ({
 
   return (
     <div className="space-y-8 animate-in fade-in duration-700 pb-20">
+      {isPublished && (
+        <SharePanel
+          label={t.shareAudit}
+          title={`${boeId} · ${title}`}
+          text={`${boeId} · ${t.shareAuditScore(data.nivel_transparencia)}\n${shortenText(title, 160)}\n\n${shortenText(data.resumen_ciudadano, 260)}`}
+          url={radarUrl}
+          lang={lang}
+          xText={data.resumen_tweet}
+        />
+      )}
+      {isPublished && isLoggedIn && onSave && (
+        <div className="flex justify-end">
+          <button
+            onClick={handlePostTweet}
+            disabled={tweetSent || isPostingTweet}
+            className={`px-4 py-2 rounded-lg font-bold text-xs flex items-center justify-center gap-2 transition-all ${tweetSent ? "bg-emerald-900/30 text-emerald-400 cursor-not-allowed border border-emerald-900/50" : "bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-900/20"}`}
+          >
+            {isPostingTweet ? (
+              <Loader2 size={14} className="animate-spin" />
+            ) : tweetSent ? (
+              <Check size={14} />
+            ) : (
+              <Send size={14} />
+            )}
+            {tweetSent ? t.tweetSent : t.postTweet}
+          </button>
+        </div>
+      )}
       <div className="flex flex-col md:flex-row gap-6">
         <div className="flex-1 bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
           <div className="flex justify-between items-center mb-4">
@@ -449,7 +413,7 @@ const AuditDashboard: React.FC<Props> = ({
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div
-          className={`${isLoggedIn || showDownload ? "lg:col-span-2" : "lg:col-span-3"} bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl`}
+          className={`${isLoggedIn || !isPublished ? "lg:col-span-2" : "lg:col-span-3"} bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl`}
         >
           <h3 className="text-2xl font-bold mb-6 border-b border-slate-800 pb-4 flex items-center gap-3">
             <TrendingDown className="text-amber-400" />
@@ -460,7 +424,7 @@ const AuditDashboard: React.FC<Props> = ({
           </p>
         </div>
 
-        {(isLoggedIn || showDownload) && (
+        {(isLoggedIn || !isPublished) && (
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col">
             <h3 className="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-400">
               <FileJson size={20} />
@@ -493,7 +457,7 @@ const AuditDashboard: React.FC<Props> = ({
         )}
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div>
         {/* Citizen Feedback Widget */}
         <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
           <div>
@@ -532,109 +496,6 @@ const AuditDashboard: React.FC<Props> = ({
               >
                 <ThumbsDown size={16} />
                 <span>{t.feedbackAlarming}</span>
-              </button>
-            </div>
-          )}
-        </div>
-
-        {/* Social Sharing & Spread */}
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl space-y-4">
-          <div className="flex items-center justify-between">
-            <h4 className="text-base font-bold flex items-center gap-2 text-white">
-              <Share2 size={18} className="text-blue-400" />
-              {t.shareTitle}
-            </h4>
-            <button
-              onClick={handleCopyDirectLink}
-              className="flex items-center gap-1.5 text-xs font-bold text-blue-400 hover:text-blue-300 bg-blue-950/30 border border-blue-900/50 py-1.5 px-3 rounded-lg transition-all"
-            >
-              {copiedDirectLink ? (
-                <Check size={14} className="text-emerald-400" />
-              ) : (
-                <Copy size={14} />
-              )}
-              {copiedDirectLink ? t.linkCopied : t.copyDirectLink}
-            </button>
-          </div>
-
-          <div className="bg-slate-950 p-3 rounded-lg border border-slate-800 text-xs text-slate-400 leading-relaxed italic">
-            "{data.resumen_tweet}
-            <br />
-            <br />
-            {radarUrl}"
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-            {/* WhatsApp */}
-            <button
-              onClick={() => {
-                const text = `🔍 *Auditoría Radar BOE* (${data.nivel_transparencia}% de transparencia)\n\n_${data.resumen_ciudadano.substring(0, 140)}..._\n\n👉 ${radarUrl}`;
-                window.open(
-                  `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`,
-                  "_blank",
-                );
-              }}
-              className="py-2.5 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-400 border border-emerald-500/30 transition-all"
-            >
-              <MessageCircle size={14} />
-              {t.shareWhatsApp}
-            </button>
-
-            {/* Telegram */}
-            <button
-              onClick={() => {
-                const text = `🔍 Auditoría Radar BOE: ${title} (${data.nivel_transparencia}% transparencia)`;
-                window.open(
-                  `https://t.me/share/url?url=${encodeURIComponent(radarUrl)}&text=${encodeURIComponent(text)}`,
-                  "_blank",
-                );
-              }}
-              className="py-2.5 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-sky-600/20 hover:bg-sky-600/30 text-sky-400 border border-sky-500/30 transition-all"
-            >
-              <Send size={14} />
-              {t.shareTelegram}
-            </button>
-
-            {/* Twitter / X */}
-            <button
-              onClick={() => {
-                const tweetText = `${data.resumen_tweet}\n\n${radarUrl}`;
-                window.open(
-                  `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}`,
-                  "_blank",
-                );
-              }}
-              className="py-2.5 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition-all"
-            >
-              <Twitter size={14} />
-              X
-            </button>
-
-            {/* Native / Share */}
-            <button
-              onClick={handleShareNative}
-              className="py-2.5 px-2 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 bg-blue-600/20 hover:bg-blue-600/30 text-blue-400 border border-blue-500/30 transition-all"
-            >
-              <Share2 size={14} />
-              {t.shareNative}
-            </button>
-          </div>
-
-          {isLoggedIn && onSave && (
-            <div className="pt-2 border-t border-slate-800">
-              <button
-                onClick={handlePostTweet}
-                disabled={tweetSent || isPostingTweet}
-                className={`w-full py-2 rounded-lg font-bold text-xs flex items-center justify-center gap-2 transition-all ${tweetSent ? "bg-emerald-900/30 text-emerald-400 cursor-not-allowed border border-emerald-900/50" : "bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-900/20"}`}
-              >
-                {isPostingTweet ? (
-                  <Loader2 size={14} className="animate-spin" />
-                ) : tweetSent ? (
-                  <Check size={14} />
-                ) : (
-                  <Send size={14} />
-                )}
-                {tweetSent ? t.tweetSent : t.postTweet}
               </button>
             </div>
           )}

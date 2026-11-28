@@ -199,7 +199,7 @@ describe('RelatedTags3D Component', () => {
     fireEvent.click(historyBtn);
 
     const locTracker = screen.getByTestId('loc-tracker');
-    expect(locTracker.textContent).toContain('/history?tags=');
+    expect(locTracker.textContent).toContain('/history?tag=');
   });
 
   it('renders correctly in English language', () => {

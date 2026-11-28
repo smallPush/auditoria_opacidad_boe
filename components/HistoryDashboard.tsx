@@ -4,7 +4,9 @@ import { ChevronRight, BarChart3, ExternalLink, Download, Upload, FileJson, Sear
 import { Link, useSearchParams } from 'react-router-dom';
 import { GITHUB_REPO, GITHUB_WORKFLOW } from '../constants';
 import { translations, Language } from '../translations';
+import { shortenText, SITE_URL } from '../services/sharing';
 import Pagination from './Pagination';
+import SharePanel from './SharePanel';
 
 interface Props {
   history: AuditHistoryItem[];
@@ -14,17 +16,31 @@ interface Props {
   githubToken?: string;
 }
 
+function readScore(value: string | null, fallback: number): number {
+  const score = Number(value);
+  return value?.trim() && Number.isInteger(score) && score >= 0 && score <= 100 ? score : fallback;
+}
+
 const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn, githubToken }) => {
   const t = translations[lang];
   const [searchParams, setSearchParams] = useSearchParams();
-  const [searchTerm, setSearchTerm] = React.useState('');
-  const [minTransparency, setMinTransparency] = React.useState(parseInt(searchParams.get('min') || '0'));
-  const [maxTransparency, setMaxTransparency] = React.useState(parseInt(searchParams.get('max') || '100'));
-  const [selectedTags, setSelectedTags] = React.useState<string[]>([]);
+  const searchTerm = searchParams.get('q') ?? '';
+  const minTransparency = readScore(searchParams.get('min'), 0);
+  const maxTransparency = readScore(searchParams.get('max'), 100);
+  const selectedTags = React.useMemo(() => {
+    const tags = searchParams.getAll('tag').filter(Boolean);
+    return tags.length ? tags : (searchParams.get('tags') ?? '').split(',').filter(Boolean);
+  }, [searchParams]);
   const [isTagDropdownOpen, setIsTagDropdownOpen] = React.useState(false);
   const tagDropdownRef = React.useRef<HTMLDivElement>(null);
   const [currentPage, setCurrentPage] = React.useState(1);
   const itemsPerPage = 8;
+
+  const historyUrl = new URL('/history', SITE_URL);
+  if (searchTerm.trim()) historyUrl.searchParams.set('q', searchTerm.trim());
+  if (minTransparency !== 0) historyUrl.searchParams.set('min', String(minTransparency));
+  if (maxTransparency !== 100) historyUrl.searchParams.set('max', String(maxTransparency));
+  selectedTags.forEach(tag => historyUrl.searchParams.append('tag', tag));
 
   React.useEffect(() => {
     setCurrentPage(1); // Reset to page 1 when filters change
@@ -40,44 +56,19 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  React.useEffect(() => {
-    const tagsFromUrl = searchParams.get('tags');
-    setSelectedTags(tagsFromUrl ? tagsFromUrl.split(',').filter(Boolean) : []);
-
-    const minFromUrl = searchParams.get('min');
-    setMinTransparency(minFromUrl !== null ? (parseInt(minFromUrl, 10) || 0) : 0);
-
-    const maxFromUrl = searchParams.get('max');
-    setMaxTransparency(maxFromUrl !== null ? (parseInt(maxFromUrl, 10) ?? 100) : 100);
-  }, [searchParams]);
-
-  const handleFilterChange = (updates: { tags?: string[], min?: number, max?: number }) => {
+  const handleFilterChange = (key: 'q' | 'min' | 'max' | 'tag', values: string[], replace = false) => {
     const newParams = new URLSearchParams(searchParams);
-    
-    if (updates.tags !== undefined) {
-      setSelectedTags(updates.tags);
-      if (updates.tags.length > 0) newParams.set('tags', updates.tags.join(','));
-      else newParams.delete('tags');
-    }
-
-    if (updates.min !== undefined) {
-      setMinTransparency(updates.min);
-      newParams.set('min', updates.min.toString());
-    }
-
-    if (updates.max !== undefined) {
-      setMaxTransparency(updates.max);
-      newParams.set('max', updates.max.toString());
-    }
-
-    setSearchParams(newParams);
+    newParams.delete(key);
+    if (key === 'tag') newParams.delete('tags');
+    values.filter(Boolean).forEach(value => newParams.append(key, value));
+    setSearchParams(newParams, { replace });
   };
 
   const toggleTag = (tag: string) => {
     const newTags = selectedTags.includes(tag)
       ? selectedTags.filter(t => t !== tag)
       : [...selectedTags, tag];
-    handleFilterChange({ tags: newTags });
+    handleFilterChange('tag', newTags);
   };
 
   const allTags = React.useMemo(() => {
@@ -90,11 +81,11 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
   }, [history]);
 
   const filteredHistory = React.useMemo(() => {
+    const term = searchTerm.trim().toLowerCase();
     return history.filter(item => {
       if (!item || !item.audit) return false;
       const title = (item.title || '').toLowerCase();
       const boeId = (item.boeId || '').toLowerCase();
-      const term = searchTerm.toLowerCase();
       const matchesSearch = title.includes(term) || boeId.includes(term);
 
       const nivel = typeof item.audit.nivel_transparencia === 'number' ? item.audit.nivel_transparencia : 0;
@@ -199,7 +190,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
               placeholder={t.searchPlaceholder}
               className="w-full bg-slate-950 border border-slate-800 rounded-xl py-2 pl-10 pr-4 text-sm outline-none focus:border-blue-500 transition-all"
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={(e) => handleFilterChange('q', [e.target.value], true)}
             />
           </div>
 
@@ -212,7 +203,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                 min="0"
                 max="100"
                 value={minTransparency}
-                onChange={(e) => handleFilterChange({ min: parseInt(e.target.value) })}
+                onChange={(e) => handleFilterChange('min', [e.target.value])}
                 className="w-20 h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500"
               />
               <span className="text-xs font-mono text-blue-400 w-8 text-right">{minTransparency}%</span>
@@ -226,7 +217,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                 min="0"
                 max="100"
                 value={maxTransparency}
-                onChange={(e) => handleFilterChange({ max: parseInt(e.target.value) })}
+                onChange={(e) => handleFilterChange('max', [e.target.value])}
                 className="w-20 h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-red-500"
               />
               <span className="text-xs font-mono text-red-400 w-8 text-right">{maxTransparency}%</span>
@@ -271,6 +262,14 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             )}
           </div>
         </div>
+
+        <SharePanel
+          label={historyUrl.search ? t.shareHistory : t.shareAllHistory}
+          title={`${t.historyTitle} · Radar BOE`}
+          text={searchTerm.trim() ? `${t.shareHistoryText}\n${shortenText(searchTerm, 100)}` : t.shareHistoryText}
+          url={historyUrl.href}
+          lang={lang}
+        />
 
         {isLoggedIn && (
           <div className="flex flex-wrap gap-2 pt-2 border-t border-slate-800">

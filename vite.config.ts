@@ -3,6 +3,53 @@ import { createHash } from 'node:crypto';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import { readAuditFiles, saveAuditFiles } from './scripts/audit-files.js';
+import { auditPath, FEED_PATH, shortenText, SITE_URL } from './services/sharing';
+import { escapeXml } from './services/xmlUtils';
+import type { AuditHistoryItem } from './types';
+
+const reportsDir = path.resolve(__dirname, 'audited_reports');
+const escapeFeedText = (text: string) => escapeXml(text.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uD800-\uDFFF\uFFFE\uFFFF]/gu, ''));
+
+function buildAuditFeed(reports: AuditHistoryItem[]): string {
+  const items = reports.slice(0, 30).map(({ boeId, title, timestamp, audit }) => {
+    const url = `${SITE_URL}${auditPath(boeId)}`;
+    const summary = `${audit.nivel_transparencia} % de transparencia. ${shortenText(audit.resumen_ciudadano, 280)}`;
+    // RSS readers may interpret the description as HTML after parsing the XML.
+    const description = escapeFeedText(escapeXml(summary));
+    return `    <item>
+      <title>${escapeFeedText(shortenText(title, 180))}</title>
+      <link>${url}</link>
+      <guid>${url}</guid>
+      <pubDate>${new Date(timestamp).toUTCString()}</pubDate>
+      <description>${description}</description>
+    </item>`;
+  });
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Radar BOE · Auditorías recientes</title>
+    <link>${SITE_URL}/history</link>
+    <atom:link href="${SITE_URL}${FEED_PATH}" rel="self" type="application/rss+xml" />
+    <description>Últimas auditorías de transparencia del Boletín Oficial del Estado.</description>
+    <language>es</language>
+${items.join('\n')}
+  </channel>
+</rss>
+`;
+}
+
+function applyPreview(html: string, title: string, description: string): string {
+  const escapedTitle = escapeXml(title);
+  const escapedDescription = escapeXml(description);
+  return html
+    .replace(/<title>.*?<\/title>/, () => `<title>${escapedTitle}</title>`)
+    .replace(/<meta name="description" content=".*?">/, () => `<meta name="description" content="${escapedDescription}">`)
+    .replace(/<meta property="og:title" content=".*?">/, () => `<meta property="og:title" content="${escapedTitle}">`)
+    .replace(/<meta property="og:description" content=".*?">/, () => `<meta property="og:description" content="${escapedDescription}">`)
+    .replace(/<meta name="twitter:title" content=".*?">/, () => `<meta name="twitter:title" content="${escapedTitle}">`)
+    .replace(/<meta name="twitter:description" content=".*?">/, () => `<meta name="twitter:description" content="${escapedDescription}">`);
+}
 
 export default defineConfig(({ mode }) => {
   const env = { ...process.env, ...loadEnv(mode, '.', '') };
@@ -26,21 +73,31 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       {
+        name: 'audit-feed-dev',
+        configureServer(server) {
+          server.middlewares.use(async (req, res, next) => {
+            if (!['GET', 'HEAD'].includes(req.method ?? '') || req.url?.split('?')[0] !== FEED_PATH) return next();
+            try {
+              const feed = buildAuditFeed(await readAuditFiles(reportsDir));
+              res.setHeader('Content-Type', 'application/rss+xml; charset=utf-8');
+              res.end(req.method === 'HEAD' ? undefined : feed);
+            } catch (error) {
+              next(error);
+            }
+          });
+        },
+      },
+      {
         name: 'generate-clean-route-pages',
         apply: 'build',
         async closeBundle() {
           const fs = await import('node:fs/promises');
           const outputDir = path.resolve(__dirname, 'dist');
-          const reportsDir = path.resolve(__dirname, 'audited_reports');
           const indexHtml = await fs.readFile(path.join(outputDir, 'index.html'), 'utf8');
           const reports = await readAuditFiles(reportsDir);
-          const auditMetaMap = new Map(reports.map(item => [item.boeId, {
-            title: item.title,
-            score: item.audit.nivel_transparencia,
-            summary: item.audit.resumen_ciudadano.slice(0, 200),
-            timestamp: new Date(item.timestamp).toISOString(),
-          }]));
-          const auditIds = [...auditMetaMap.keys()];
+          await fs.writeFile(path.join(outputDir, FEED_PATH.slice(1)), buildAuditFeed(reports));
+          const auditMap = new Map(reports.map(item => [item.boeId, item]));
+          const auditIds = [...auditMap.keys()];
           const routes = [
             'history',
             'tags',
@@ -53,51 +110,40 @@ export default defineConfig(({ mode }) => {
             const routeDir = path.join(outputDir, route);
             const auditIdMatch = route.match(/^(?:audit|a)\/(BOE-[A-Z]-\d+-\d+)$/);
             // Canonicalize short /a/:boeId URLs to /audit/:boeId to avoid duplicate content
-            const canonicalRoute = auditIdMatch ? `audit/${auditIdMatch[1]}` : route;
-            const canonicalUrl = `https://radarboe.es/${canonicalRoute}`;
+            const canonicalPath = auditIdMatch ? auditPath(auditIdMatch[1]) : `/${route}`;
+            const canonicalUrl = `${SITE_URL}${canonicalPath}`;
             let routeHtml = indexHtml
               .replace('<link rel="canonical" href="https://radarboe.es/">', `<link rel="canonical" href="${canonicalUrl}">`)
               .replace('<meta property="og:url" content="https://radarboe.es/">', `<meta property="og:url" content="${canonicalUrl}">`)
               .replace(/\s*<script id="homepage-faq-schema" type="application\/ld\+json">[\s\S]*?<\/script>/, '');
 
-            if (auditIdMatch) {
-              const boeId = auditIdMatch[1];
-              const meta = auditMetaMap.get(boeId);
-              if (meta) {
-                const escapeHtml = (str: string) =>
-                  str
-                    .replace(/&/g, '&amp;')
-                    .replace(/</g, '&lt;')
-                    .replace(/>/g, '&gt;')
-                    .replace(/"/g, '&quot;');
-                const pageTitle = `Auditoría ${boeId} (${meta.score}% transparencia) | Radar BOE`;
-                const pageDesc = escapeHtml(meta.summary || meta.title);
-                const escapedTitle = escapeHtml(pageTitle);
+            if (route === 'history') {
+              routeHtml = applyPreview(routeHtml, 'Historial de auditorías | Radar BOE',
+                'Consulta y filtra las auditorías de transparencia del Boletín Oficial del Estado.');
+            }
 
-                const articleSchema = JSON.stringify({
-                  '@context': 'https://schema.org',
-                  '@type': 'Article',
-                  headline: pageTitle,
-                  description: meta.summary || meta.title,
-                  mainEntityOfPage: canonicalUrl,
-                  ...(meta.timestamp ? { datePublished: meta.timestamp } : {}),
-                  publisher: {
-                    '@type': 'Organization',
-                    name: 'Radar BOE - Civic Intelligence Lab',
-                    url: 'https://radarboe.es/',
-                  },
-                }).replace(/</g, '\\u003c');
+            const item = auditIdMatch ? auditMap.get(auditIdMatch[1]) : undefined;
+            if (item) {
+              const { title, boeId, timestamp, audit } = item;
+              const summary = `${boeId} · ${audit.nivel_transparencia} % de transparencia. ${shortenText(audit.resumen_ciudadano, 145)}`;
+              const articleSchema = JSON.stringify({
+                '@context': 'https://schema.org',
+                '@type': 'Article',
+                headline: title,
+                description: summary,
+                mainEntityOfPage: canonicalUrl,
+                datePublished: new Date(timestamp).toISOString(),
+                image: `${SITE_URL}/og-image.png`,
+                publisher: {
+                  '@type': 'Organization',
+                  name: 'Radar BOE - Civic Intelligence Lab',
+                  url: `${SITE_URL}/`,
+                },
+              }).replace(/</g, '\\u003c');
 
-                routeHtml = routeHtml
-                  .replace(/<title>.*?<\/title>/, `<title>${escapedTitle}</title>`)
-                  .replace(/<meta name="description" content=".*?">/, () => `<meta name="description" content="${pageDesc}">`)
-                  .replace(/<meta property="og:type" content=".*?">/, '<meta property="og:type" content="article">')
-                  .replace(/<meta property="og:title" content=".*?">/, () => `<meta property="og:title" content="${escapedTitle}">`)
-                  .replace(/<meta property="og:description" content=".*?">/, () => `<meta property="og:description" content="${pageDesc}">`)
-                  .replace(/<meta name="twitter:title" content=".*?">/, () => `<meta name="twitter:title" content="${escapedTitle}">`)
-                  .replace(/<meta name="twitter:description" content=".*?">/, () => `<meta name="twitter:description" content="${pageDesc}">`)
-                  .replace('</head>', () => `    <script id="dynamic-article-schema" type="application/ld+json">${articleSchema}</script>\n</head>`);
-              }
+              routeHtml = applyPreview(routeHtml, `${shortenText(title, 105)} | Radar BOE`, summary)
+                .replace(/<meta property="og:type" content=".*?">/, '<meta property="og:type" content="article">')
+                .replace('</head>', () => `    <script id="dynamic-article-schema" type="application/ld+json">${articleSchema}</script>\n</head>`);
             }
 
             await fs.mkdir(routeDir, { recursive: true });

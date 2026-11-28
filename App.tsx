@@ -21,6 +21,7 @@ import {
   KeyRound,
   ExternalLink,
   AlertTriangle,
+  Rss,
 } from "lucide-react";
 import { BOE_SOURCES, STORAGE_KEYS } from "./constants";
 import {
@@ -44,6 +45,8 @@ import RelatedTags3D from "./components/RelatedTags3D";
 import Pagination from "./components/Pagination";
 import CookieConsent from "./components/CookieConsent";
 import PrivacyPolicy from "./components/PrivacyPolicy";
+import SharePanel from "./components/SharePanel";
+import { FEED_PATH, SITE_URL } from "./services/sharing";
 
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>(() => {
@@ -440,6 +443,9 @@ const App: React.FC = () => {
             <p className="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
               {t.subtitle}
             </p>
+            <div className="mx-auto mt-6 max-w-2xl">
+              <SharePanel label={t.shareSite} title="Radar BOE" text={t.shareSiteText} url={`${SITE_URL}/`} lang={lang} />
+            </div>
           </header>
         )}
 
@@ -961,7 +967,10 @@ const App: React.FC = () => {
 
         <footer className="mt-24 pt-12 border-t border-slate-800 text-center text-slate-500 text-sm">
           <p>&copy; 2026 Spanish BOE Transparency Auditor. {t.footerDesc}</p>
-          <div className="mt-4 flex justify-center gap-6">
+          <div className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-3">
+            <a href={FEED_PATH} className="inline-flex items-center gap-2 hover:text-blue-400 transition-colors">
+              <Rss size={16} aria-hidden="true" /> {t.followRss}
+            </a>
             <Link
               to="/privacy"
               className="hover:text-blue-400 transition-colors"
