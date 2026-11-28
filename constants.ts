@@ -83,6 +83,5 @@ export const STORAGE_KEYS = {
   AGENT_SESSION: 'boe_agent_session',
   USER_API_KEY: 'boe_user_api_key',
   GITHUB_TOKEN: 'boe_github_token',
-  COOKIE_CONSENT: 'cookie_consent',
-  AUDIT_HISTORY: 'boe_audit_history_v1'
+  COOKIE_CONSENT: 'cookie_consent'
 } as const;

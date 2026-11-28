@@ -43,16 +43,12 @@ export interface AuditHistoryItem {
   audit: BOEAuditResponse;
 }
 
-export interface AnalysisState {
-  loading: boolean;
-  error: string | null;
-  result: BOEAuditResponse | null;
-  rawXml?: string;
-  scrapingResults?: ScrapedLaw[];
-  isScraping?: boolean;
-}
+export type AnalysisState =
+  | { status: "loading" }
+  | { status: "error"; message: string }
+  | { status: "ready"; item: AuditHistoryItem; saveFailed: boolean };
 
 export type ImportDataPayload =
   | AuditHistoryItem[]
-  | { boe_id: string; title?: string; report: BOEAuditResponse }
-  | { boeId: string; title?: string; audit: BOEAuditResponse };
+  | { boeId: string; title?: string; timestamp?: number; audit: BOEAuditResponse }
+  | { boe_id: string; title?: string; timestamp?: string; report: BOEAuditResponse; tweeted?: boolean };

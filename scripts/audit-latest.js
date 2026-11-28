@@ -1,10 +1,10 @@
 
 import fs from 'fs';
-import { readFile, writeFile, readdir, unlink } from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI, Type } from "@google/genai";
 import { sendTweet } from './twitter-client.js';
+import { readAuditFiles, rebuildAuditIndex, writeAuditFile } from './audit-files.js';
 import dotenv from 'dotenv';
 
 // Standard __dirname for ESM
@@ -208,49 +208,30 @@ async function run() {
     const itemsToProcess = filteredItems.slice(offset, offset + limit);
     console.log(`🚀 Processing ${itemsToProcess.length} newest legislative items.`);
 
-    const files = await readdir(AUDITED_REPORTS_DIR);
-    const auditedMap = new Map(); // boe_id -> { filePath, tweeted }
-    for (const file of files) {
-      const match = file.match(/Audit_(BOE-A-\d+-\d+)_/);
-      if (match) {
-        const boeId = match[1];
-        const filePath = path.join(AUDITED_REPORTS_DIR, file);
-        try {
-          const content = JSON.parse(await readFile(filePath, 'utf8'));
-          // Keep the latest file if there are duplicates
-          if (!auditedMap.has(boeId) || content.timestamp > auditedMap.get(boeId).timestamp) {
-            auditedMap.set(boeId, {
-              filePath,
-              tweeted: !!content.tweeted,
-              report: content.report,
-              timestamp: content.timestamp
-            });
-          }
-        } catch (e) { }
-      }
-    }
+    const reports = await readAuditFiles(AUDITED_REPORTS_DIR);
+    const auditedMap = new Map(reports.map(item => [item.boeId, item]));
 
-    const newAudits = [];
+    let newAudits = 0;
     let processedCount = 0;
     for (const item of itemsToProcess) {
       const existing = auditedMap.get(item.id);
 
-      if (existing && existing.tweeted) {
+      if (existing && existing.audit.tweet_sent) {
         console.log(`⏩ Skipping ${item.id} (already audited and tweeted)`);
         continue;
       }
 
-      if (existing && !existing.tweeted) {
+      if (existing && !existing.audit.tweet_sent) {
         console.log(`🐦 Audit exists for ${item.id} but not tweeted yet. Attempting tweet...`);
-        if (existing.report && existing.report.resumen_tweet) {
+        if (existing.audit && existing.audit.resumen_tweet) {
           const shortUrl = await shortenUrl(`https://radarboe.es/a/${item.id}`);
-          const tweetText = `${existing.report.resumen_tweet}\n\n${shortUrl}`;
+          const tweetText = `${existing.audit.resumen_tweet}\n\n${shortUrl}`;
           try {
             await sendTweet(tweetText);
-            // Update the file to mark as tweeted
-            const content = JSON.parse(await readFile(existing.filePath, 'utf8'));
-            content.tweeted = true;
-            await writeFile(existing.filePath, JSON.stringify(content, null, 2));
+            await writeAuditFile(AUDITED_REPORTS_DIR, {
+              ...existing,
+              audit: { ...existing.audit, tweet_sent: true },
+            }, existing.filename);
             console.log(`✅ Marked ${item.id} as tweeted.`);
           } catch (tweetErr) {
             console.error(`❌ Error sending tweet for existing audit ${item.id}: ${tweetErr.message}`);
@@ -270,11 +251,6 @@ async function run() {
         const itemXmlResponse = await fetchWithHeaders(`https://www.boe.es/diario_boe/xml.php?id=${item.id}`);
         const itemXml = await itemXmlResponse.text();
         const audit = await analyzeBOE(itemXml);
-        const timestamp = Date.now();
-        const sanitizedId = item.id.replace(/[^a-zA-Z0-9_-]/g, '');
-        const fileName = `Audit_${sanitizedId}_${timestamp}.json`;
-        const filePath = path.join(AUDITED_REPORTS_DIR, fileName);
-
         let tweeted = false;
         if (audit.resumen_tweet) {
           const shortUrl = await shortenUrl(`https://radarboe.es/a/${item.id}`);
@@ -293,15 +269,14 @@ async function run() {
 
         const auditRecord = {
           boe_id: item.id,
-          timestamp: new Date(timestamp).toISOString(),
+          timestamp: new Date().toISOString(),
           title: item.titulo,
           report: audit,
           tweeted: tweeted
         };
-        await writeFile(filePath, JSON.stringify(auditRecord, null, 2));
-        console.log(`💾 Saved to ${fileName}`);
-
-        newAudits.push({ id: item.id, titulo: item.titulo, url_boe: `https://www.boe.es/buscar/doc.php?id=${item.id}`, transparencia: audit.nivel_transparencia, fecha_auditoria: auditRecord.timestamp });
+        const filename = await writeAuditFile(AUDITED_REPORTS_DIR, auditRecord);
+        console.log(`💾 Saved to ${filename}`);
+        newAudits++;
 
         processedCount++;
       } catch (err) {
@@ -309,42 +284,10 @@ async function run() {
       }
     }
 
-    if (newAudits.length > 0) {
+    if (newAudits > 0) {
       console.log("🔄 Updating index...");
-      const indexFiles = files.filter(f => f.startsWith('BOE_Audit_Index_'));
-
-      const readPromises = indexFiles.map(async (f) => {
-        try {
-          const contents = await readFile(path.join(AUDITED_REPORTS_DIR, f), 'utf8');
-          if (contents.trim()) {
-            const data = JSON.parse(contents);
-            return Array.isArray(data) ? data : [];
-          }
-        } catch (e) { }
-        return [];
-      });
-
-      const results = await Promise.all(readPromises);
-      let currentIndex = [];
-      for (const data of results) {
-        currentIndex = currentIndex.concat(data);
-      }
-
-      const seen = new Set();
-      const mergedIndex = [...newAudits, ...currentIndex].filter(item => {
-        if (!item.id || seen.has(item.id)) return false;
-        seen.add(item.id);
-        return true;
-      });
-      mergedIndex.sort((a, b) => new Date(b.fecha_auditoria).getTime() - new Date(a.fecha_auditoria).getTime());
-      const newIndexName = `BOE_Audit_Index_${Date.now()}.json`;
-      await writeFile(path.join(AUDITED_REPORTS_DIR, newIndexName), JSON.stringify(mergedIndex, null, 2));
-      for (const f of indexFiles) {
-        try {
-          await unlink(path.join(AUDITED_REPORTS_DIR, f));
-        } catch (e) { }
-      }
-      console.log(`✨ Process finished. ${newAudits.length} new audits added.`);
+      await rebuildAuditIndex(AUDITED_REPORTS_DIR, await readAuditFiles(AUDITED_REPORTS_DIR));
+      console.log(`✨ Process finished. ${newAudits} new audits added.`);
     } else {
       console.log("💤 No new audits needed.");
     }

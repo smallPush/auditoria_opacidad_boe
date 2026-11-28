@@ -2,6 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { readAuditFiles } from './audit-files.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,37 +23,8 @@ const staticRoutes = [
   { path: '/privacy', changefreq: 'monthly', priority: '0.3' },
 ];
 
-function getAuditEntries() {
-  if (!fs.existsSync(AUDITED_REPORTS_DIR)) return [];
-  const files = fs.readdirSync(AUDITED_REPORTS_DIR);
-  const entriesMap = new Map();
-  const today = new Date().toISOString().split('T')[0];
-
-  files.forEach(file => {
-    const match = file.match(/^Audit_(BOE-[A-Z]-\d+-\d+)_/);
-    if (match && !entriesMap.has(match[1])) {
-      let lastmod = today;
-      try {
-        const fullPath = path.join(AUDITED_REPORTS_DIR, file);
-        const raw = fs.readFileSync(fullPath, 'utf8');
-        const parsed = JSON.parse(raw);
-        if (parsed?.timestamp) {
-          const parsedDate = new Date(parsed.timestamp);
-          if (!Number.isNaN(parsedDate.getTime())) {
-            lastmod = parsedDate.toISOString().split('T')[0];
-          }
-        }
-      } catch {
-        // Fallback to today on parse error
-      }
-      entriesMap.set(match[1], { id: match[1], lastmod });
-    }
-  });
-  return Array.from(entriesMap.values());
-}
-
-function generateSitemap() {
-  const auditEntries = getAuditEntries();
+async function generateSitemap() {
+  const reports = fs.existsSync(AUDITED_REPORTS_DIR) ? await readAuditFiles(AUDITED_REPORTS_DIR) : [];
   const today = new Date().toISOString().split('T')[0];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -71,10 +43,10 @@ function generateSitemap() {
   });
 
   // Dynamic audit routes
-  auditEntries.forEach(entry => {
+  reports.sort((a, b) => a.filename < b.filename ? -1 : a.filename > b.filename ? 1 : 0).forEach(item => {
     xml += `  <url>
-    <loc>${BASE_URL}/audit/${entry.id}</loc>
-    <lastmod>${entry.lastmod}</lastmod>
+    <loc>${BASE_URL}/audit/${item.boeId}</loc>
+    <lastmod>${new Date(item.timestamp).toISOString().slice(0, 10)}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -84,7 +56,7 @@ function generateSitemap() {
   xml += `</urlset>`;
 
   fs.writeFileSync(targetFile, xml);
-  console.log(`✅ Sitemap generated at ${targetFile} with ${auditEntries.length} audit pages and ${staticRoutes.length} static routes.`);
+  console.log(`✅ Sitemap generated at ${targetFile} with ${reports.length} audit pages and ${staticRoutes.length} static routes.`);
 }
 
-generateSitemap();
+await generateSitemap();

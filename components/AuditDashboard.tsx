@@ -34,14 +34,17 @@ import {
 } from "lucide-react";
 import { translations, Language } from "../translations";
 import { postTweet } from "../services/twitterService";
-import { saveAuditToDB } from "../services/supabaseService";
+import { toAuditDocument } from "../services/auditCatalog.js";
 
 interface Props {
   data: BOEAuditResponse;
   boeId: string;
   title: string;
   lang: Language;
+  timestamp?: number;
   isLoggedIn?: boolean;
+  showDownload?: boolean;
+  onSave?: (item: AuditHistoryItem) => Promise<void>;
   history?: AuditHistoryItem[];
   onSelectAudit?: (boeId: string) => void;
 }
@@ -79,7 +82,10 @@ const AuditDashboard: React.FC<Props> = ({
   boeId,
   title,
   lang,
+  timestamp,
   isLoggedIn,
+  showDownload,
+  onSave,
   history,
   onSelectAudit,
 }) => {
@@ -226,13 +232,17 @@ const AuditDashboard: React.FC<Props> = ({
   };
 
   const handlePostTweet = async () => {
-    if (tweetSent) return;
+    if (tweetSent || !onSave) return;
     setIsPostingTweet(true);
     try {
       await postTweet(data, radarUrl);
-      const updatedData = { ...data, tweet_sent: true };
-      await saveAuditToDB(boeId, title, updatedData);
       setTweetSent(true);
+      try {
+        await onSave({ boeId, title, timestamp: timestamp ?? Date.now(), audit: { ...data, tweet_sent: true } });
+      } catch (error) {
+        console.error("Failed to save tweet status:", error);
+        alert(t.tweetFileSaveFailed);
+      }
     } catch (err: unknown) {
       console.error(err);
       const errorMessage = err instanceof Error ? err.message : String(err);
@@ -249,12 +259,9 @@ const AuditDashboard: React.FC<Props> = ({
   };
 
   const handleDownloadJson = () => {
+    const reportTimestamp = timestamp ?? Date.now();
     const jsonString = JSON.stringify(
-      {
-        boe_id: boeId,
-        timestamp: new Date().toISOString(),
-        report: data,
-      },
+      toAuditDocument({ boeId, title, timestamp: reportTimestamp, audit: { ...data, tweet_sent: tweetSent } }),
       null,
       2,
     );
@@ -262,7 +269,7 @@ const AuditDashboard: React.FC<Props> = ({
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = `Audit_${boeId}_${new Date().getTime()}.json`;
+    link.download = `Audit_${boeId}_${reportTimestamp}.json`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -442,7 +449,7 @@ const AuditDashboard: React.FC<Props> = ({
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div
-          className={`${isLoggedIn ? "lg:col-span-2" : "lg:col-span-3"} bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl`}
+          className={`${isLoggedIn || showDownload ? "lg:col-span-2" : "lg:col-span-3"} bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl`}
         >
           <h3 className="text-2xl font-bold mb-6 border-b border-slate-800 pb-4 flex items-center gap-3">
             <TrendingDown className="text-amber-400" />
@@ -453,7 +460,7 @@ const AuditDashboard: React.FC<Props> = ({
           </p>
         </div>
 
-        {isLoggedIn && (
+        {(isLoggedIn || showDownload) && (
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col">
             <h3 className="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-400">
               <FileJson size={20} />
@@ -613,7 +620,7 @@ const AuditDashboard: React.FC<Props> = ({
             </button>
           </div>
 
-          {isLoggedIn && (
+          {isLoggedIn && onSave && (
             <div className="pt-2 border-t border-slate-800">
               <button
                 onClick={handlePostTweet}

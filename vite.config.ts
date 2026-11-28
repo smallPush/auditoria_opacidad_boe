@@ -2,6 +2,7 @@ import path from 'path';
 import { createHash } from 'node:crypto';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
+import { readAuditFiles, saveAuditFiles } from './scripts/audit-files.js';
 
 export default defineConfig(({ mode }) => {
   const env = { ...process.env, ...loadEnv(mode, '.', '') };
@@ -32,30 +33,14 @@ export default defineConfig(({ mode }) => {
           const outputDir = path.resolve(__dirname, 'dist');
           const reportsDir = path.resolve(__dirname, 'audited_reports');
           const indexHtml = await fs.readFile(path.join(outputDir, 'index.html'), 'utf8');
-          const files = await fs.readdir(reportsDir);
-
-          const auditMetaMap = new Map<string, { title: string; score: number; summary: string; timestamp?: string }>();
-          for (const file of files) {
-            const match = file.match(/^Audit_(BOE-[A-Z]-\d+-\d+)_/);
-            if (match && !auditMetaMap.has(match[1])) {
-              try {
-                const raw = await fs.readFile(path.join(reportsDir, file), 'utf8');
-                const parsed = JSON.parse(raw);
-                if (parsed?.report) {
-                  auditMetaMap.set(match[1], {
-                    title: parsed.title || match[1],
-                    score: parsed.report.nivel_transparencia ?? 50,
-                    summary: (parsed.report.resumen_ciudadano || '').slice(0, 200),
-                    timestamp: parsed.timestamp,
-                  });
-                }
-              } catch {
-                // Ignore parse errors on individual files
-              }
-            }
-          }
-
-          const auditIds = Array.from(auditMetaMap.keys());
+          const reports = await readAuditFiles(reportsDir);
+          const auditMetaMap = new Map(reports.map(item => [item.boeId, {
+            title: item.title,
+            score: item.audit.nivel_transparencia,
+            summary: item.audit.resumen_ciudadano.slice(0, 200),
+            timestamp: new Date(item.timestamp).toISOString(),
+          }]));
+          const auditIds = [...auditMetaMap.keys()];
           const routes = [
             'history',
             'tags',
@@ -101,17 +86,17 @@ export default defineConfig(({ mode }) => {
                     name: 'Radar BOE - Civic Intelligence Lab',
                     url: 'https://radarboe.es/',
                   },
-                });
+                }).replace(/</g, '\\u003c');
 
                 routeHtml = routeHtml
                   .replace(/<title>.*?<\/title>/, `<title>${escapedTitle}</title>`)
-                  .replace(/<meta name="description" content=".*?">/, `<meta name="description" content="${pageDesc}">`)
+                  .replace(/<meta name="description" content=".*?">/, () => `<meta name="description" content="${pageDesc}">`)
                   .replace(/<meta property="og:type" content=".*?">/, '<meta property="og:type" content="article">')
-                  .replace(/<meta property="og:title" content=".*?">/, `<meta property="og:title" content="${escapedTitle}">`)
-                  .replace(/<meta property="og:description" content=".*?">/, `<meta property="og:description" content="${pageDesc}">`)
-                  .replace(/<meta name="twitter:title" content=".*?">/, `<meta name="twitter:title" content="${escapedTitle}">`)
-                  .replace(/<meta name="twitter:description" content=".*?">/, `<meta name="twitter:description" content="${pageDesc}">`)
-                  .replace('</head>', `    <script id="dynamic-article-schema" type="application/ld+json">${articleSchema}</script>\n</head>`);
+                  .replace(/<meta property="og:title" content=".*?">/, () => `<meta property="og:title" content="${escapedTitle}">`)
+                  .replace(/<meta property="og:description" content=".*?">/, () => `<meta property="og:description" content="${pageDesc}">`)
+                  .replace(/<meta name="twitter:title" content=".*?">/, () => `<meta name="twitter:title" content="${escapedTitle}">`)
+                  .replace(/<meta name="twitter:description" content=".*?">/, () => `<meta name="twitter:description" content="${pageDesc}">`)
+                  .replace('</head>', () => `    <script id="dynamic-article-schema" type="application/ld+json">${articleSchema}</script>\n</head>`);
               }
             }
 
@@ -177,83 +162,34 @@ export default defineConfig(({ mode }) => {
       {
         name: 'save-audit-bridge',
         configureServer(server) {
-          server.middlewares.use(async (req, res, next) => {
-            if (req.url === '/api/save-audit' && req.method === 'POST') {
-              if (req.headers['x-bridge-secret'] !== bridgeSecret) {
-                res.statusCode = 403;
-                res.end(JSON.stringify({ error: 'Unauthorized' }));
-                return;
-              }
-              let body = '';
-              req.on('data', chunk => { body += chunk; });
-              req.on('end', async () => {
-                try {
-                  const data = JSON.parse(body);
-                  const boeId = String(data.boeId).replace(/[^a-zA-Z0-9_-]/g, '');
-                  const title = data.title;
-                  const audit = data.audit;
-
-                  const fs = await import('fs/promises');
-                  const path = await import('path');
-                  const reportsDir = path.resolve(__dirname, 'audited_reports');
-
-                  const timestamp = Date.now();
-                  const fileName = `Audit_${boeId}_${timestamp}.json`;
-                  const filePath = path.join(reportsDir, fileName);
-                  const auditRecord = {
-                    boe_id: boeId,
-                    timestamp: new Date(timestamp).toISOString(),
-                    title: title || boeId,
-                    report: audit
-                  };
-
-                  await fs.writeFile(filePath, JSON.stringify(auditRecord, null, 2));
-
-                  // Update Index
-                  const files = await fs.readdir(reportsDir);
-                  const indexFiles = files.filter(f => f.startsWith('BOE_Audit_Index_'));
-
-                  const indexContents = await Promise.all(indexFiles.map(async f => {
-                    try {
-                      const data = await fs.readFile(path.join(reportsDir, f), 'utf8');
-                      const parsed = JSON.parse(data);
-                      return Array.isArray(parsed) ? parsed : [];
-                    } catch (e) {
-                      return [];
-                    }
-                  }));
-
-                  const currentIndex = indexContents.flat();
-
-                  const entry = {
-                    id: boeId,
-                    titulo: title || boeId,
-                    url_boe: `https://www.boe.es/buscar/doc.php?id=${boeId}`,
-                    transparencia: audit.nivel_transparencia,
-                    fecha_auditoria: auditRecord.timestamp
-                  };
-
-                  const seen = new Set();
-                  const updatedIndex = [entry, ...currentIndex].filter(item => {
-                    if (seen.has(item.id)) return false;
-                    seen.add(item.id);
-                    return true;
-                  }).sort((a, b) => new Date(b.fecha_auditoria).getTime() - new Date(a.fecha_auditoria).getTime());
-
-                  const newIndexName = `BOE_Audit_Index_${Date.now()}.json`;
-                  await fs.writeFile(path.join(reportsDir, newIndexName), JSON.stringify(updatedIndex, null, 2));
-                  await Promise.all(indexFiles.map(f => fs.unlink(path.join(reportsDir, f))));
-
-                  res.statusCode = 200;
-                  res.end(JSON.stringify({ success: true }));
-                } catch (err) {
-                  res.statusCode = 500;
-                  res.end(JSON.stringify({ error: err.message }));
-                }
-              });
-            } else {
+          const reportsDir = path.resolve(__dirname, 'audited_reports');
+          let pending = Promise.resolve();
+          server.middlewares.use((req, res, next) => {
+            if (req.url !== '/api/save-audit' || req.method !== 'POST') {
               next();
+              return;
             }
+
+            res.setHeader('Content-Type', 'application/json');
+            if (req.headers['x-bridge-secret'] !== bridgeSecret) {
+              res.statusCode = 403;
+              res.end(JSON.stringify({ error: 'Unauthorized' }));
+              return;
+            }
+
+            let body = '';
+            req.on('data', chunk => body += chunk);
+            req.on('end', async () => {
+              const save = pending.then(() => saveAuditFiles(reportsDir, JSON.parse(body)));
+              pending = save.then(() => undefined, () => undefined);
+              try {
+                const reports = (await save).map(({ filename, ...item }) => item);
+                res.end(JSON.stringify({ reports }));
+              } catch (err) {
+                res.statusCode = 500;
+                res.end(JSON.stringify({ error: err instanceof Error ? err.message : String(err) }));
+              }
+            });
           });
         }
       }
@@ -264,8 +200,6 @@ export default defineConfig(({ mode }) => {
           ? createHash('sha256').update(env.AGENT_PASSWORD).digest('hex')
           : ''
       ),
-      'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(env.SUPABASE_URL || env.VITE_SUPABASE_URL || ""),
-      'import.meta.env.VITE_SUPABASE_ANON_KEY': JSON.stringify(env.SUPABASE_ANON_KEY || env.VITE_SUPABASE_ANON_KEY || ""),
       'import.meta.env.VITE_GOOGLE_ANALYTICS_ID': JSON.stringify(gaId),
       'import.meta.env.VITE_BRIDGE_SECRET': JSON.stringify(bridgeSecret)
     },

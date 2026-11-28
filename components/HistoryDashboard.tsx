@@ -8,7 +8,7 @@ import Pagination from './Pagination';
 
 interface Props {
   history: AuditHistoryItem[];
-  onImport: (data: ImportDataPayload) => void;
+  onImport?: (data: ImportDataPayload) => void;
   lang: Language;
   isLoggedIn?: boolean;
   githubToken?: string;
@@ -131,7 +131,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
     reader.onload = (event) => {
       try {
         const json = JSON.parse(event.target?.result as string) as ImportDataPayload;
-        onImport(json);
+        onImport?.(json);
       } catch (err) {
         alert(t.importError);
       }
@@ -290,11 +290,13 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
               <FileJson size={12} />
               {t.exportAllJson}
             </button>
-            <label className="cursor-pointer bg-purple-600/10 hover:bg-purple-600 text-purple-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-purple-600/20 flex items-center gap-1.5">
-              <Upload size={12} />
-              {t.importJson}
-              <input type="file" accept=".json" onChange={handleImport} className="hidden" />
-            </label>
+            {onImport && (
+              <label className="cursor-pointer bg-purple-600/10 hover:bg-purple-600 text-purple-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-purple-600/20 flex items-center gap-1.5">
+                <Upload size={12} />
+                {t.importJson}
+                <input type="file" accept=".json" onChange={handleImport} className="hidden" />
+              </label>
+            )}
             <div className="flex-1"></div>
             <button
               onClick={handleBulkAudit}

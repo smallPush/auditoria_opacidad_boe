@@ -1,124 +1,136 @@
 import React, { useEffect } from "react";
-import { useParams, useNavigate } from "react-router-dom";
-import { AlertCircle, ArrowLeft } from "lucide-react";
-import { AnalysisState, AuditHistoryItem } from "../types";
-import { Language, Translations } from "../translations";
+import { useParams, useNavigate, Link } from "react-router-dom";
+import { AlertCircle, ArrowLeft, ExternalLink, KeyRound } from "lucide-react";
+import type { AnalysisState, AuditHistoryItem } from "../types";
+import type { Language, Translations } from "../translations";
 import AuditDashboard from "./AuditDashboard";
 import SEO from "./SEO";
 
 interface AuditTriggerProps {
   performAudit: (boeId: string) => void;
-  state: AnalysisState;
+  auditStates: Partial<Record<string, AnalysisState>>;
   t: Translations;
   isLoggedIn: boolean;
-  searchId: string;
+  hasApiKey: boolean;
+  openCredentials: () => void;
+  onSave?: (item: AuditHistoryItem) => Promise<void>;
   lang: Language;
-  resetState: () => void;
   history: AuditHistoryItem[];
   isHistoryLoaded: boolean;
 }
 
 const AuditTrigger: React.FC<AuditTriggerProps> = ({
-  performAudit,
-  state,
-  t,
-  isLoggedIn,
-  searchId,
-  lang,
-  resetState,
-  history,
-  isHistoryLoaded,
+  performAudit, auditStates, t, isLoggedIn, hasApiKey, openCredentials,
+  onSave, lang, history, isHistoryLoaded,
 }) => {
   const { boeId } = useParams<{ boeId: string }>();
   const navigate = useNavigate();
-
-  const currentItem = history.find((h) => h.boeId === (boeId || searchId));
-  const title = currentItem?.title || boeId || "BOE Document";
+  const published = history.find(item => item.boeId === boeId);
+  const state = boeId ? auditStates[boeId] : undefined;
+  const item = published ?? (state?.status === "ready" ? state.item : undefined);
+  const autoGenerate = isHistoryLoaded && hasApiKey && !published && !state;
 
   useEffect(() => {
-    if (boeId && isHistoryLoaded) {
-      performAudit(boeId);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [boeId, isLoggedIn, isHistoryLoaded]);
+    if (boeId && autoGenerate) performAudit(boeId);
+  }, [boeId, autoGenerate, performAudit]);
 
-  if (state.error) {
+  if (!boeId) return null;
+
+  if (item) {
+    const { audit, title, timestamp } = item;
+    const keywords = [
+      "BOE", boeId, "Auditoría", "Transparencia", ...audit.banderas_rojas,
+      audit.tipologia, audit.comunidad_autonoma,
+    ].filter((keyword): keyword is string => Boolean(keyword));
+
     return (
-      <div className="bg-red-950/20 border border-red-900/50 p-8 rounded-3xl flex flex-col items-center gap-4 text-red-200 mt-8">
-        <AlertCircle className="text-red-500" size={64} />
-        <h3 className="font-bold text-2xl">{t.errorTitle}</h3>
-        <p className="text-slate-400">{state.error}</p>
-        <button
-          onClick={() => boeId && performAudit(boeId)}
-          className="bg-slate-800 hover:bg-slate-700 px-10 py-3 rounded-xl font-bold"
+      <div className="space-y-6">
+        <SEO
+          title={`${t.auditPageTitle} ${boeId} - ${title}`}
+          description={audit.resumen_tweet || audit.resumen_ciudadano.substring(0, 160)}
+          keywords={keywords}
+          canonicalPath={`/audit/${boeId}`}
+          type="article"
+        />
+        <Link
+          to="/"
+          className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 px-6 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition-all"
         >
-          {t.retryBtn}
-        </button>
+          <ArrowLeft size={18} /> {t.backToHome}
+        </Link>
+        {!published && (
+          <p role="status" className="rounded-xl border border-amber-900/60 bg-amber-950/20 p-4 text-amber-200">
+            {state?.status === "ready" && state.saveFailed ? t.auditFileSaveFailed : t.auditPendingPublication}
+          </p>
+        )}
+        <AuditDashboard
+          key={boeId}
+          data={audit}
+          boeId={boeId}
+          title={title}
+          timestamp={timestamp}
+          lang={lang}
+          isLoggedIn={isLoggedIn}
+          showDownload={!published}
+          onSave={onSave}
+          history={history}
+          onSelectAudit={id => navigate(`/audit/${id}`)}
+        />
       </div>
     );
   }
 
-  if (state.loading || !isHistoryLoaded) {
+  if (!isHistoryLoaded || autoGenerate || state?.status === "loading") {
     return (
-      <div className="flex flex-col items-center justify-center py-24 space-y-6">
-        <div className="w-16 h-16 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin"></div>
+      <div role="status" className="flex flex-col items-center justify-center py-24 space-y-6">
+        <div aria-hidden="true" className="w-16 h-16 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin" />
         <div className="text-center space-y-2">
-          <h2 className="text-2xl font-bold">
-            {!isHistoryLoaded ? "Cargando historial..." : t.decodingOpacity}
-          </h2>
-          <p className="text-slate-400 max-w-md mx-auto">
-            {!isHistoryLoaded
-              ? "Verificando auditorías previas"
-              : t.processingGemini}
-          </p>
+          <h2 className="text-2xl font-bold">{!isHistoryLoaded ? t.loadingAuditHistory : t.decodingOpacity}</h2>
+          {isHistoryLoaded && <p className="text-slate-400 max-w-md mx-auto">{t.processingGemini}</p>}
         </div>
       </div>
     );
   }
 
-  if (state.result) {
-    const keywords = [
-      "BOE",
-      searchId,
-      "Auditoría",
-      "Transparencia",
-      ...(state.result.banderas_rojas || []),
-      state.result.tipologia,
-      state.result.comunidad_autonoma,
-    ].filter((k): k is string => !!k);
-
+  if (state?.status === "error" && hasApiKey) {
     return (
-      <div className="space-y-6">
-        <SEO
-          title={`Auditoría ${boeId || searchId} - ${title}`}
-          description={
-            state.result.resumen_tweet ||
-            state.result.resumen_ciudadano.substring(0, 160)
-          }
-          keywords={keywords}
-          canonicalPath={`/audit/${boeId || searchId}`}
-          type="article"
-        />
+      <div className="bg-red-950/20 border border-red-900/50 p-8 rounded-3xl flex flex-col items-center gap-4 text-red-200 mt-8">
+        <AlertCircle className="text-red-500" size={64} />
+        <h2 className="font-bold text-2xl">{t.errorTitle}</h2>
+        <p role="alert" className="text-slate-400">{state.message}</p>
         <button
-          onClick={() => navigate("/")}
-          className="flex items-center gap-2 bg-slate-900 border border-slate-800 px-6 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition-all"
+          onClick={() => performAudit(boeId)}
+          className="bg-slate-800 hover:bg-slate-700 px-10 py-3 rounded-xl font-bold"
         >
-          <ArrowLeft size={18} /> {t.backToHome}
+          {t.retryBtn}
         </button>
-        <AuditDashboard
-          data={state.result}
-          boeId={searchId}
-          title={title}
-          lang={lang}
-          isLoggedIn={isLoggedIn}
-          history={history}
-          onSelectAudit={(id) => navigate(`/audit/${id}`)}
-        />
+        <button onClick={openCredentials} className="text-sm text-slate-300 underline">
+          {t.configureAuditKey}
+        </button>
       </div>
     );
   }
 
-  return null;
+  return (
+    <section aria-labelledby="audit-unavailable" className="rounded-3xl border border-slate-800 bg-slate-900/50 p-6 sm:p-8">
+      <p className="mb-2 text-sm font-mono text-slate-400">{boeId}</p>
+      <h2 id="audit-unavailable" className="text-2xl font-bold text-white">{t.auditUnavailable}</h2>
+      <p className="mt-2 text-slate-400">{t.auditUnavailableHelp}</p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <button onClick={openCredentials} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-3 font-bold text-white hover:bg-blue-500">
+          <KeyRound size={16} /> {t.configureAuditKey}
+        </button>
+        <a
+          href={`https://www.boe.es/buscar/doc.php?id=${encodeURIComponent(boeId)}`}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-2 rounded-xl border border-slate-700 px-4 py-3 font-bold text-slate-200 hover:bg-slate-800"
+        >
+          <ExternalLink size={16} /> {t.viewOriginal}
+        </a>
+      </div>
+    </section>
+  );
 };
 
 export default AuditTrigger;

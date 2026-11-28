@@ -1,6 +1,6 @@
 import { describe, it, expect, mock, beforeEach } from "bun:test";
 
-const expectedError = "La API Key de Gemini no es válida o falta. Por favor, revisa tu archivo .env (GEMINI_API_KEY).";
+const expectedError = "La clave de Gemini falta o no es válida. Revisa la clave en el formulario de acceso.";
 
 let mockResponseText = JSON.stringify({
   nivel_transparencia: 80,

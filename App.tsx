@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import {
   Routes,
   Route,
@@ -27,16 +27,13 @@ import {
   AnalysisState,
   ScrapedLaw,
   AuditHistoryItem,
-  BOEAuditResponse,
   ImportDataPayload,
 } from "./types";
 import { analyzeBOE } from "./services/geminiService";
-import { escapeXml } from "./services/xmlUtils";
 import { translations, Language } from "./translations";
-import { getAuditHistory, saveAuditToDB } from "./services/supabaseService";
+import { canSaveAuditFiles, getAuditHistory, getFeaturedAudits, saveAuditFiles } from "./services/auditReportService";
 import { fetchLatestBOEArticles } from "./services/boeService";
 
-import AuditDashboard from "./components/AuditDashboard";
 import HistoryDashboard from "./components/HistoryDashboard";
 import Navbar from "./components/Navbar";
 import GoogleAnalytics from "./components/GoogleAnalytics";
@@ -78,13 +75,8 @@ const App: React.FC = () => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  const [state, setState] = useState<AnalysisState>({
-    loading: false,
-    error: null,
-    result: null,
-    scrapingResults: undefined,
-    isScraping: false,
-  });
+  const [auditStates, setAuditStates] = useState<Partial<Record<string, AnalysisState>>>({});
+  const pendingAudits = useRef(new Map<string, symbol>());
 
   const t = translations[lang];
   const requiredPasswordHash = import.meta.env.VITE_AGENT_PASSWORD_HASH;
@@ -137,10 +129,9 @@ const App: React.FC = () => {
     }
   };
 
-  const loadHistory = async () => {
+  const loadHistory = () => {
     try {
-      const data = await getAuditHistory();
-      setHistory(data);
+      setHistory(getAuditHistory());
     } catch (err) {
       console.error("Failed to load history:", err);
       setHistory([]);
@@ -194,6 +185,8 @@ const App: React.FC = () => {
     localStorage.removeItem(STORAGE_KEYS.AGENT_SESSION);
     localStorage.removeItem(STORAGE_KEYS.USER_API_KEY);
     localStorage.removeItem(STORAGE_KEYS.GITHUB_TOKEN);
+    pendingAudits.current.clear();
+    setAuditStates({});
     resetState();
   };
 
@@ -201,143 +194,80 @@ const App: React.FC = () => {
     navigate(`/audit/${boeId}`);
   };
 
-  const performAudit = async (boeId: string, customTitle?: string) => {
-    const cached = history.find((item) => item.boeId === boeId);
-    if (cached) {
-      setSearchId(boeId);
-      setState((prev) => ({
-        ...prev,
-        loading: false,
-        error: null,
-        result: cached.audit,
-      }));
-      return;
-    }
-
-    if (!isLoggedIn && !userApiKey) {
-      setShowLogin(true);
-      return;
-    }
-
-    setSearchId(boeId);
-    setState((prev) => ({
-      ...prev,
-      loading: true,
-      error: null,
-      result: null,
-      scrapingResults: undefined,
-    }));
-    try {
-      let xmlText = "";
-      let docTitle =
-        customTitle || (lang === "es" ? "Documento BOE" : "Gazette Document");
-
-      try {
-        const response = await fetch(
-          `https://www.boe.es/diario_boe/xml.php?id=${boeId}`,
-        );
-        if (!response.ok) throw new Error("CORS Blocked");
-        xmlText = await response.text();
-        const parser = new DOMParser();
-        const xmlDoc = parser.parseFromString(xmlText, "text/xml");
-        const titleNode = xmlDoc.querySelector("titulo");
-        if (titleNode) docTitle = titleNode.textContent || docTitle;
-      } catch (e) {
-        xmlText = `<boe><diario id="BOE-S-2024"><titulo>BOE</titulo><item id="${escapeXml(boeId)}"><titulo>${escapeXml(docTitle)}</titulo><texto>Contenido simulado para auditoría...</texto></item></diario></boe>`;
+  const savePublishedFiles = useCallback(async (data: ImportDataPayload) => {
+    const saved = await saveAuditFiles(data);
+    setHistory(previous => {
+      const byId = new Map(previous.map(item => [item.boeId, item]));
+      for (const item of saved) {
+        const current = byId.get(item.boeId);
+        if (!current || item.timestamp >= current.timestamp) byId.set(item.boeId, item);
       }
+      return [...byId.values()].sort((a, b) => b.timestamp - a.timestamp || a.boeId.localeCompare(b.boeId));
+    });
+  }, []);
+
+  const performAudit = useCallback(async (boeId: string) => {
+    if (!userApiKey || pendingAudits.current.has(boeId)) return;
+
+    const request = Symbol();
+    pendingAudits.current.set(boeId, request);
+    const update = (state: AnalysisState) => {
+      if (pendingAudits.current.get(boeId) === request) {
+        setAuditStates(previous => ({ ...previous, [boeId]: state }));
+      }
+    };
+
+    update({ status: "loading" });
+    try {
+      const response = await fetch(
+        `https://www.boe.es/diario_boe/xml.php?id=${encodeURIComponent(boeId)}`,
+      );
+      if (!response.ok) throw new Error(t.boeDocumentLoadError);
+      const xmlText = await response.text();
+      const xml = new DOMParser().parseFromString(xmlText, "text/xml");
+      const title = xml.querySelector("titulo")?.textContent?.trim();
+      if (!title || xml.querySelector("parsererror")) throw new Error(t.boeDocumentLoadError);
 
       const audit = await analyzeBOE(xmlText, lang, userApiKey);
-      await saveAuditToDB(boeId, docTitle, audit);
-      await loadHistory();
-
-      setState((prev) => ({
-        ...prev,
-        loading: false,
-        error: null,
-        result: audit,
-      }));
-    } catch (error: unknown) {
-      const errorMessage =
-        error instanceof Error ? error.message : "Error during analysis";
-      setState((prev) => ({ ...prev, loading: false, error: errorMessage }));
+      const item = { boeId, title, audit, timestamp: Date.now() };
+      let saveFailed = false;
+      if (canSaveAuditFiles) {
+        try {
+          await savePublishedFiles(item);
+        } catch (error) {
+          console.error("Failed to save audit file:", error);
+          saveFailed = true;
+        }
+      }
+      update({ status: "ready", item, saveFailed });
+    } catch (error) {
+      update({
+        status: "error",
+        message: error instanceof Error ? error.message : t.errorTitle,
+      });
+    } finally {
+      if (pendingAudits.current.get(boeId) === request) pendingAudits.current.delete(boeId);
     }
-  };
+  }, [lang, savePublishedFiles, t, userApiKey]);
 
   const handleImportData = async (data: ImportDataPayload) => {
     try {
-      if (Array.isArray(data)) {
-        // Bulk import of AuditHistoryItem[]
-        const promises = [];
-        for (const item of data) {
-          if (
-            item &&
-            typeof item === "object" &&
-            "boeId" in item &&
-            "title" in item &&
-            "audit" in item
-          ) {
-            promises.push(
-              saveAuditToDB(
-                item.boeId as string,
-                item.title as string,
-                item.audit as BOEAuditResponse,
-              ),
-            );
-          }
-        }
-        await Promise.all(promises);
-      } else if (
-        data &&
-        typeof data === "object" &&
-        "boe_id" in data &&
-        "report" in data
-      ) {
-        // Single report import from Download format
-        await saveAuditToDB(
-          data.boe_id,
-          data.title || data.boe_id,
-          data.report,
-        );
-      } else if (
-        data &&
-        typeof data === "object" &&
-        "boeId" in data &&
-        "audit" in data
-      ) {
-        // Single AuditHistoryItem import
-        await saveAuditToDB(data.boeId, data.title || data.boeId, data.audit);
-      } else {
-        throw new Error("Invalid Format");
-      }
-
-      await loadHistory();
+      await savePublishedFiles(data);
       alert(t.importSuccess);
-    } catch (err: unknown) {
-      console.error(
-        "Import failed",
-        err instanceof Error ? err.message : String(err),
-      );
+    } catch (error) {
+      console.error("Import failed:", error);
       alert(t.importError);
     }
   };
 
-  const resetState = () => {
-    setState({
-      loading: false,
-      error: null,
-      result: null,
-      scrapingResults: undefined,
-      isScraping: false,
-    });
-    setSearchId("");
-  };
+  const resetState = () => setSearchId("");
 
   const getCurrentView = () => {
     if (location.pathname === "/") return "home";
     if (location.pathname === "/history") return "history";
     if (location.pathname === "/tags") return "tags";
     if (location.pathname === "/related-tags") return "related-tags";
-    if (location.pathname.startsWith("/audit/")) return "audit";
+    if (location.pathname.startsWith("/audit/") || location.pathname.startsWith("/a/")) return "audit";
     return "home";
   };
 
@@ -360,22 +290,14 @@ const App: React.FC = () => {
     );
   }, [history]);
 
-  const topAlerts = useMemo(() => {
-    return [...history]
-      .filter((h) => h.audit && typeof h.audit.nivel_transparencia === "number")
-      .sort(
-        (a, b) =>
-          (a.audit.nivel_transparencia ?? 100) -
-          (b.audit.nivel_transparencia ?? 100),
-      )
-      .slice(0, 3);
-  }, [history]);
+  const featuredAudits = useMemo(() => getFeaturedAudits(history), [history]);
 
-  const LoginOverlay = () => (
+  const renderLoginOverlay = () => (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-300">
       <div className="w-full max-w-md bg-slate-900 border border-slate-800 p-8 md:p-12 rounded-[2.5rem] shadow-2xl text-center space-y-8 relative animate-in zoom-in duration-300">
         <button
           onClick={() => setShowLogin(false)}
+          aria-label={t.closeCredentialForm}
           className="absolute top-6 right-6 text-slate-500 hover:text-white transition-colors"
         >
           <ArrowLeft size={24} />
@@ -611,79 +533,77 @@ const App: React.FC = () => {
                   </div>
                 </section>
 
-                {/* SECTION: FEATURED CIVIC ALERTS */}
-                {topAlerts.length > 0 && (
-                  <section className="w-full max-w-4xl mx-auto">
-                    <div className="bg-gradient-to-r from-red-950/20 via-slate-900/50 to-slate-900/50 border border-red-900/30 rounded-3xl p-6 md:p-8 shadow-2xl">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
-                        <div>
-                          <h3 className="text-xl font-black text-white flex items-center gap-2">
-                            <AlertTriangle className="text-red-400" size={22} />
-                            {t.featuredAlerts}
-                          </h3>
-                          <p className="text-xs text-slate-400 mt-1">
-                            {t.featuredAlertsDesc}
-                          </p>
-                        </div>
-                        <button
-                          onClick={() => navigate("/history?min=0&max=33")}
-                          className="text-xs font-bold text-red-400 hover:text-red-300 flex items-center gap-1 self-start sm:self-auto bg-red-950/40 border border-red-900/50 py-1.5 px-3 rounded-xl transition-all"
-                        >
-                          {t.viewAllCritical} ({opacityCounts.critical}) →
-                        </button>
+                {/* Featured published audits */}
+                <section aria-labelledby="featured-audits" className="w-full max-w-4xl mx-auto">
+                  <div className="bg-gradient-to-r from-red-950/20 via-slate-900/50 to-slate-900/50 border border-red-900/30 rounded-3xl p-6 md:p-8 shadow-2xl">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                      <div>
+                        <h2 id="featured-audits" className="text-xl font-black text-white flex items-center gap-2">
+                          <AlertTriangle className="text-red-400" size={22} />
+                          {t.featuredAlerts}
+                        </h2>
+                        <p className="text-xs text-slate-400 mt-1">
+                          {t.featuredAlertsDesc}
+                        </p>
                       </div>
-
-                      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        {topAlerts.map((item) => {
-                          const flag =
-                            item.audit.banderas_rojas?.[0] ||
-                            (item.audit as any).banderas_red_flags?.[0];
-                          const formattedDate = item.timestamp
-                            ? new Date(item.timestamp).toLocaleDateString(
-                                lang === "es" ? "es-ES" : "en-US",
-                              )
-                            : "";
-                          return (
-                            <Link
-                              key={item.boeId}
-                              to={`/audit/${item.boeId}`}
-                              className="bg-slate-950/60 hover:bg-slate-900/80 border border-red-900/20 hover:border-red-500/40 p-4 rounded-2xl transition-all flex flex-col justify-between group block"
-                            >
-                              <div>
-                                <div className="flex items-center justify-between gap-2 mb-2">
-                                  <span className="font-mono text-[10px] text-slate-400">
-                                    {item.boeId}
-                                  </span>
-                                  <span className="text-xs font-black px-2 py-0.5 rounded-md bg-red-950/60 text-red-400 border border-red-900/50">
-                                    {item.audit.nivel_transparencia}%{" "}
-                                    {t.transparencyLevel}
-                                  </span>
-                                </div>
-                                <h4 className="text-sm font-bold text-slate-200 line-clamp-2 group-hover:text-white leading-snug mb-2">
-                                  {item.title}
-                                </h4>
-                                {flag && (
-                                  <p className="text-[11px] text-red-300/80 line-clamp-1 flex items-center gap-1">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-red-500 inline-block flex-shrink-0"></span>
-                                    {flag}
-                                  </p>
-                                )}
-                              </div>
-                              <div className="pt-3 mt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
-                                <span className="text-[10px] text-slate-500 font-mono">
-                                  {formattedDate}
-                                </span>
-                                <span className="font-bold text-blue-400 group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
-                                  {t.viewAudit} →
-                                </span>
-                              </div>
-                            </Link>
-                          );
-                        })}
-                      </div>
+                      <Link
+                        to="/history"
+                        className="text-xs font-bold text-red-400 hover:text-red-300 flex items-center gap-1 self-start sm:self-auto bg-red-950/40 border border-red-900/50 py-1.5 px-3 rounded-xl transition-all"
+                      >
+                        {t.viewAuditHistory} →
+                      </Link>
                     </div>
-                  </section>
-                )}
+
+                    {featuredAudits.length === 0 && (
+                      <p role="status" className="text-sm text-slate-400">
+                        {isHistoryLoaded ? t.noPublishedAudits : t.loadingAuditHistory}
+                      </p>
+                    )}
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      {featuredAudits.map((item) => {
+                        const excerpt = item.audit.banderas_rojas[0] || item.audit.resumen_ciudadano;
+                        const formattedDate = item.timestamp
+                          ? new Date(item.timestamp).toLocaleDateString(
+                              lang === "es" ? "es-ES" : "en-US",
+                            )
+                          : "";
+                        return (
+                          <Link
+                            key={item.boeId}
+                            to={`/audit/${item.boeId}`}
+                            className="bg-slate-950/60 hover:bg-slate-900/80 border border-red-900/20 hover:border-red-500/40 p-4 rounded-2xl transition-all flex flex-col justify-between group block"
+                          >
+                            <div>
+                              <div className="flex items-center justify-between gap-2 mb-2">
+                                <span className="font-mono text-[10px] text-slate-400">
+                                  {item.boeId}
+                                </span>
+                                <span className="text-xs font-black px-2 py-0.5 rounded-md bg-red-950/60 text-red-400 border border-red-900/50">
+                                  {item.audit.nivel_transparencia}%{" "}
+                                  {t.transparencyLevel}
+                                </span>
+                              </div>
+                              <h4 className="text-sm font-bold text-slate-200 line-clamp-2 group-hover:text-white leading-snug mb-2">
+                                {item.title}
+                              </h4>
+                              <p className="text-xs text-slate-400 line-clamp-2">
+                                {excerpt}
+                              </p>
+                            </div>
+                            <div className="pt-3 mt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+                              <span className="text-[10px] text-slate-500 font-mono">
+                                {formattedDate}
+                              </span>
+                              <span className="font-bold text-blue-400 group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                                {t.viewAudit} →
+                              </span>
+                            </div>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </section>
 
                 {/* SECTION 2: CONTENT GRID */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -965,7 +885,7 @@ const App: React.FC = () => {
                 <div className="bg-slate-900/20 border border-slate-800 rounded-3xl min-h-[500px]">
                   <HistoryDashboard
                     history={history}
-                    onImport={handleImportData}
+                    onImport={canSaveAuditFiles ? handleImportData : undefined}
                     lang={lang}
                     isLoggedIn={isLoggedIn}
                     githubToken={githubToken}
@@ -1015,39 +935,26 @@ const App: React.FC = () => {
             }
           />
 
-          <Route
-            path="/audit/:boeId"
-            element={
-              <AuditTrigger
-                performAudit={performAudit}
-                state={state}
-                t={t}
-                isLoggedIn={isLoggedIn}
-                searchId={searchId}
-                lang={lang}
-                resetState={resetState}
-                history={history}
-                isHistoryLoaded={isHistoryLoaded}
-              />
-            }
-          />
-
-          <Route
-            path="/a/:boeId"
-            element={
-              <AuditTrigger
-                performAudit={performAudit}
-                state={state}
-                t={t}
-                isLoggedIn={isLoggedIn}
-                searchId={searchId}
-                lang={lang}
-                resetState={resetState}
-                history={history}
-                isHistoryLoaded={isHistoryLoaded}
-              />
-            }
-          />
+          {["/audit/:boeId", "/a/:boeId"].map(path => (
+            <Route
+              key={path}
+              path={path}
+              element={
+                <AuditTrigger
+                  performAudit={performAudit}
+                  auditStates={auditStates}
+                  t={t}
+                  isLoggedIn={isLoggedIn}
+                  hasApiKey={Boolean(userApiKey)}
+                  openCredentials={() => setShowLogin(true)}
+                  onSave={canSaveAuditFiles ? savePublishedFiles : undefined}
+                  lang={lang}
+                  history={history}
+                  isHistoryLoaded={isHistoryLoaded}
+                />
+              }
+            />
+          ))}
 
           <Route path="/privacy" element={<PrivacyPolicy t={t} />} />
         </Routes>
@@ -1063,7 +970,7 @@ const App: React.FC = () => {
             </Link>
           </div>
         </footer>
-        {showLogin && <LoginOverlay />}
+        {showLogin && renderLoginOverlay()}
         <CookieConsent t={t} />
       </div>
     </div>

@@ -20,18 +20,24 @@ To prevent excessive API usage or error loops, the application implements a stri
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js 22.
 
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Run the app:
    `npm run dev`
+3. Enter your Gemini key in the app to generate a manual audit. Published reports can be read without a key.
+
+### Publish an audit report
+
+The public history is built from `audited_reports/Audit_*.json`. If a document has several report files, the site uses the latest valid audit. The scheduled audit writes the report and updates the index.
+
+For manual audits on the public site, download the JSON from the analysis. To add it to the public history, run the app locally, sign in, and import the JSON from the history page. The local bridge writes the report and rebuilds the index. Include the resulting files under `audited_reports/` in the next deployment.
 
 ## Automated Auditing Script
 
-The project includes a Node.js script to automatically audit the latest BOE publications without manual intervention.
+The project includes a Node.js script to automatically audit the latest BOE publications. For local CLI runs, set `GEMINI_API_KEY` in `.env`.
 
 ### How to run:
 Standard run (audits today's/yesterday's latest 20 items):

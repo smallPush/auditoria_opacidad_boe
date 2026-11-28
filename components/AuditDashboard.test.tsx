@@ -5,7 +5,6 @@ import AuditDashboard from "./AuditDashboard";
 import { translations } from "../translations";
 import { BOEAuditResponse } from "../types";
 import * as twitterService from "../services/twitterService";
-import * as supabaseService from "../services/supabaseService";
 
 // Mock recharts
 mock.module("recharts", () => ({
@@ -51,7 +50,7 @@ describe("AuditDashboard Component - Error Paths", () => {
     const postTweetSpy = spyOn(twitterService, "postTweet").mockRejectedValueOnce(
       new Error("Network failure")
     );
-    const saveAuditSpy = spyOn(supabaseService, "saveAuditToDB");
+    const saveAudit = mock(async () => {});
 
     render(
       <AuditDashboard
@@ -60,6 +59,7 @@ describe("AuditDashboard Component - Error Paths", () => {
         title="Test Title"
         lang="es"
         isLoggedIn={true}
+        onSave={saveAudit}
       />
     );
 
@@ -72,10 +72,9 @@ describe("AuditDashboard Component - Error Paths", () => {
 
     expect(consoleErrorMock).toHaveBeenCalled();
     expect(alertMock).toHaveBeenCalledWith("Error posting tweet: Network failure");
-    expect(saveAuditSpy).not.toHaveBeenCalled();
+    expect(saveAudit).not.toHaveBeenCalled();
 
     postTweetSpy.mockRestore();
-    saveAuditSpy.mockRestore();
   });
 
   test("renders citizen feedback and registers vote", () => {

@@ -8,9 +8,8 @@
 
 ## Architecture
 - This is a flat Vite React app, not a `src/` layout. Entrypoints are `index.tsx` and `App.tsx`; imports use the `@/*` alias mapped to the repo root.
-- Routing uses `HashRouter`, and production Vite `base` is `./` for GitHub Pages compatibility.
-- Bundled audit history comes from `audited_reports/Audit_*.json` and `audited_reports/BOE_Audit_Index_*.json` via `import.meta.glob` in `services/supabaseService.ts`.
-- Local/remote history merge order is remote Supabase > bundled `audited_reports` > browser `localStorage`.
+- Routing uses `BrowserRouter`, and Vite generates clean route pages for GitHub Pages.
+- Published audit history comes from `audited_reports/Audit_*.json` via `import.meta.glob` in `services/auditReportService.ts`. The newest valid report per BOE ID is shared by the browser, build metadata, indexes, and sitemap.
 
 ## Environment And Side Effects
 - Browser Gemini calls intentionally require a user-provided API key; `services/geminiService.ts` does not fall back to `VITE_GEMINI_API_KEY` to avoid exposing server keys.
@@ -18,6 +17,7 @@
 - `scripts/audit-latest.js` can call Gemini, write new files under `audited_reports/`, update the index file, shorten URLs, and attempt to post tweets.
 - `scripts/twitter-client.js` may rewrite `.env` with refreshed Twitter tokens; do not run tweet/audit flows casually.
 - In Vite dev only, `vite.config.ts` provides `/api/save-audit` and `/api/post-tweet` bridge endpoints guarded by `VITE_BRIDGE_SECRET` or the dev fallback secret.
+- In production, a manual audit is available to download as JSON. To publish it, import it through Vite dev and include the file in the next deploy.
 
 ## Generated Data And Deploy
 - `npm run sitemap` writes `public/sitemap.xml` from `audited_reports`; deploy runs it before building.
