@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25030",
+  "title": "Ley 14/2026, de 21 de octubre, de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación y del Consejo General de las Cámaras Oficiales de Comercio, Industria, Servicios y Navegación de Cataluña.",
+  "timestamp": "2026-11-28T19:56:02.662Z",
+  "report": {
+    "nivel_transparencia": 5.5,
+    "analisis_critico": "La Ley 14/2026 establece un blindaje institucional de las Cámaras de Comercio en Cataluña mediante un sistema de doble financiación. Lo más alarmante es el concepto de 'recurso público estable' consignado anualmente sin métricas de rendimiento específicas definidas en el texto, lo que abre la puerta a 'gastos fantasma' bajo el paraguas de 'funciones institucionales'. Además, la exención de presentar avales o fianzas para recibir subvenciones (Disposición Adicional Quinta) supone un privilegio desproporcionado frente a cualquier otra entidad civil o empresarial, reduciendo el control sobre el dinero público.",
+    "resumen_ciudadano": "Esta ley reorganiza las Cámaras de Comercio en Cataluña, convirtiéndolas en socios privilegiados del Gobierno autonómico. Destaca que todas las empresas quedan inscritas automáticamente y que las Cámaras recibirán dinero fijo de los presupuestos públicos cada año. También se les permite recibir ayudas públicas sin tener que presentar las garantías económicas que se le exigen al resto de ciudadanos o pymes.",
+    "resumen_tweet": "🚨 Nueva Ley de Cámaras en Cataluña: ¿Financiación pública garantizada sin controles claros? 💸 Se exime a estas entidades de presentar avales para recibir subvenciones. ¿Transparencia o privilegio? 🏛️ #BOE #Opacidad #Transparencia #Cataluña",
+    "banderas_red_flags": [
+      "Financiación pública estable sin indicadores de cumplimiento",
+      "Exención de cauciones y fianzas para subvenciones",
+      "Adscripción universal de empresas de oficio",
+      "Voto ponderado que favorece a grandes contribuyentes en el Consejo General",
+      "Contabilidad diferenciada con riesgo de opacidad en el trasvase de fondos"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Grandes corporaciones con peso en los plenos camerales",
+        "Estructuras burocráticas de las 13 cámaras catalanas",
+        "Élites empresariales con acceso directo a la interlocución gubernamental"
+      ],
+      "perdedores": [
+        "Contribuyentes (por la asignación presupuestaria fija)",
+        "Pymes y autónomos (inscritos forzosamente sin peso real en la toma de decisiones)",
+        "Otras asociaciones empresariales que compiten por fondos sin los mismos privilegios legales"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Legislación sobre Corporaciones de Derecho Público",
+    "banderas_rojas": [
+      "Financiación pública estable sin indicadores de cumplimiento",
+      "Exención de cauciones y fianzas para subvenciones",
+      "Adscripción universal de empresas de oficio",
+      "Voto ponderado que favorece a grandes contribuyentes en el Consejo General",
+      "Contabilidad diferenciada con riesgo de opacidad en el trasvase de fondos"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
