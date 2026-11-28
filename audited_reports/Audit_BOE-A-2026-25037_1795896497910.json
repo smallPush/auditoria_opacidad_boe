@@ -1,0 +1,37 @@
+{
+  "boe_id": "BOE-A-2026-25037",
+  "title": "Resolución de 12 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas que han superado la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Subinspectores Laborales, Escala de Empleo y Seguridad Social, convocado por Resolución de 23 de diciembre de 2025.",
+  "timestamp": "2026-11-28T20:08:17.910Z",
+  "report": {
+    "nivel_transparencia": 0.85,
+    "analisis_critico": "La resolución presenta una transparencia técnica adecuada al desglosar puntuaciones por examen, lo cual permite la fiscalización de méritos. Sin embargo, persiste la 'barrera de clase' en el acceso a la escala A2: el sistema de funcionario en prácticas remite a una normativa de 1986 (RD 456/1986), lo que implica una precariedad temporal que solo pueden costear quienes tienen colchón financiero familiar. No se detectan 'gastos fantasma' directos, pero sí una inercia administrativa que delega la responsabilidad de la veracidad documental en el aspirante bajo amenaza de anulación, sin proactividad de la Administración en la consulta de datos de oficio.",
+    "resumen_ciudadano": "El Ministerio de Trabajo publica el listado de los 53 nuevos subinspectores laborales que han superado la oposición. Los seleccionados tienen 20 días para presentar su documentación y pasarán a ser funcionarios en prácticas antes de su nombramiento definitivo. El proceso destaca por una alta presencia femenina en los primeros puestos del ranking.",
+    "resumen_tweet": "📝 Publicada la lista de nuevos Subinspectores Laborales en el #BOE. Aunque hay transparencia en notas, el acceso a la función pública sigue lastrado por normativas de 1986 y costes de preparación. ¿Igualdad de oportunidades real? 🧐 #Transparencia",
+    "banderas_red_flags": [
+      "Remisión a retribuciones basadas en un Real Decreto de 1986",
+      "Exigencia de copias auténticas en papel/digital en lugar de verificación de oficio",
+      "Plazo estricto de 20 días que penaliza errores burocráticos menores"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aspirantes seleccionados (predominio femenino en el top 10)",
+        "Academias privadas de preparación de oposiciones",
+        "Ministerio de Trabajo (refuerzo de plantilla)"
+      ],
+      "perdedores": [
+        "Opositores de rentas bajas sin capacidad de costear años de estudio",
+        "Aspirantes en reserva por el sistema de cupos limitados",
+        "Ciudadanía (por la lentitud desde la convocatoria de 2025 hasta la resolución de 2026)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos y Empleo Público",
+    "banderas_rojas": [
+      "Remisión a retribuciones basadas en un Real Decreto de 1986",
+      "Exigencia de copias auténticas en papel/digital en lugar de verificación de oficio",
+      "Plazo estricto de 20 días que penaliza errores burocráticos menores"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
