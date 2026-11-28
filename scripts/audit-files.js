@@ -3,7 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { readdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { normalizeAuditDocument, selectAuditFiles, toAuditDocument } from '../services/auditCatalog.js';
 
-export async function readAuditFiles(directory) {
+export async function readAuditFiles(directory, options = {}) {
   const files = {};
   for (const filename of await readdir(directory)) {
     if (!filename.startsWith('Audit_') || !filename.endsWith('.json')) continue;
@@ -13,7 +13,7 @@ export async function readAuditFiles(directory) {
       if (!(error instanceof SyntaxError)) throw error;
     }
   }
-  return selectAuditFiles(files);
+  return selectAuditFiles(files, options);
 }
 
 async function writeJson(directory, filename, data) {

@@ -1,4 +1,6 @@
-const boeIdPattern = /^BOE-[A-Z]-\d+-\d+$/;
+import { normalizePublicationDate } from './boePublication.js';
+
+export const boeIdPattern = /^BOE-[A-Z]-\d+-\d+$/;
 const nonEmpty = value => typeof value === 'string' && value.trim().length > 0;
 const isStringList = value => Array.isArray(value) && value.every(item => typeof item === 'string');
 
@@ -18,10 +20,14 @@ export function normalizeAuditDocument(document) {
   }
 
   const flags = report.banderas_rojas ?? report.banderas_red_flags;
+  const publicationDate = normalizePublicationDate(document.publicationDate);
+  const department = nonEmpty(document.department) ? document.department.trim() : undefined;
   return {
     boeId,
     title: nonEmpty(document.title) ? document.title : boeId,
     timestamp,
+    ...(publicationDate && { publicationDate }),
+    ...(department && { department }),
     audit: {
       ...report,
       banderas_rojas: isStringList(flags) ? flags : [],
@@ -31,19 +37,29 @@ export function normalizeAuditDocument(document) {
   };
 }
 
-export function selectAuditFiles(files) {
+export function selectAuditFiles(files, { includeRevisions = false } = {}) {
   const selected = new Map();
   for (const [filename, document] of Object.entries(files)) {
     const item = normalizeAuditDocument(document);
     if (!item) continue;
 
-    const previous = selected.get(item.boeId);
+    const key = includeRevisions ? `${item.boeId}:${item.timestamp}` : item.boeId;
+    const previous = selected.get(key);
     if (!previous || item.timestamp > previous.timestamp ||
         (item.timestamp === previous.timestamp && filename < previous.filename)) {
-      selected.set(item.boeId, { ...item, filename });
+      selected.set(key, { ...item, filename });
     }
   }
   return [...selected.values()].sort((a, b) => b.timestamp - a.timestamp || a.boeId.localeCompare(b.boeId));
+}
+
+/** @param {import('../types').AuditHistoryItem} item @returns {import('../types').AuditListing} */
+export function toAuditListing({ boeId, title, timestamp, publicationDate, department, audit }) {
+  const { nivel_transparencia, resumen_ciudadano, banderas_rojas, comunidad_autonoma, tipologia } = audit;
+  return {
+    boeId, title, timestamp, publicationDate, department,
+    audit: { nivel_transparencia, resumen_ciudadano, banderas_rojas, comunidad_autonoma, tipologia },
+  };
 }
 
 /** @param {import('../types').AuditHistoryItem} item */
@@ -52,6 +68,8 @@ export function toAuditDocument(item) {
     boe_id: item.boeId,
     title: item.title,
     timestamp: new Date(item.timestamp).toISOString(),
+    ...(item.publicationDate && { publicationDate: item.publicationDate }),
+    ...(item.department && { department: item.department }),
     report: item.audit,
     tweeted: item.audit.tweet_sent === true,
   };

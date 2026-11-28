@@ -1,15 +1,18 @@
 import React from 'react';
-import { AuditHistoryItem, ImportDataPayload } from '../types';
+import { AuditListing, ImportDataPayload } from '../types';
 import { ChevronRight, BarChart3, ExternalLink, Download, Upload, FileJson, Search, Filter, Tag, MapPin, Zap } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { GITHUB_REPO, GITHUB_WORKFLOW } from '../constants';
 import { translations, Language } from '../translations';
 import { shortenText, SITE_URL } from '../services/sharing';
+import { getAuditArchive } from '../services/auditReportService';
+import { normalizeSearch } from '../services/auditSearch';
+import { normalizePublicationDate } from '../services/boePublication.js';
 import Pagination from './Pagination';
 import SharePanel from './SharePanel';
 
 interface Props {
-  history: AuditHistoryItem[];
+  history: AuditListing[];
   onImport?: (data: ImportDataPayload) => void;
   lang: Language;
   isLoggedIn?: boolean;
@@ -27,6 +30,10 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
   const searchTerm = searchParams.get('q') ?? '';
   const minTransparency = readScore(searchParams.get('min'), 0);
   const maxTransparency = readScore(searchParams.get('max'), 100);
+  const publicationFrom = normalizePublicationDate(searchParams.get('from')) ?? '';
+  const publicationTo = normalizePublicationDate(searchParams.get('to')) ?? '';
+  const department = searchParams.get('department')?.trim() ?? '';
+  const departmentKey = normalizeSearch(department);
   const selectedTags = React.useMemo(() => {
     const tags = searchParams.getAll('tag').filter(Boolean);
     return tags.length ? tags : (searchParams.get('tags') ?? '').split(',').filter(Boolean);
@@ -34,17 +41,21 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
   const [isTagDropdownOpen, setIsTagDropdownOpen] = React.useState(false);
   const tagDropdownRef = React.useRef<HTMLDivElement>(null);
   const [currentPage, setCurrentPage] = React.useState(1);
+  const [archiveStatus, setArchiveStatus] = React.useState<'idle' | 'loading' | 'error'>('idle');
   const itemsPerPage = 8;
 
   const historyUrl = new URL('/history', SITE_URL);
-  if (searchTerm.trim()) historyUrl.searchParams.set('q', searchTerm.trim());
+  if (searchTerm.trim()) historyUrl.searchParams.set('q', searchTerm);
   if (minTransparency !== 0) historyUrl.searchParams.set('min', String(minTransparency));
   if (maxTransparency !== 100) historyUrl.searchParams.set('max', String(maxTransparency));
   selectedTags.forEach(tag => historyUrl.searchParams.append('tag', tag));
+  if (publicationFrom) historyUrl.searchParams.set('from', publicationFrom);
+  if (publicationTo) historyUrl.searchParams.set('to', publicationTo);
+  if (department) historyUrl.searchParams.set('department', department);
 
   React.useEffect(() => {
     setCurrentPage(1); // Reset to page 1 when filters change
-  }, [searchTerm, minTransparency, maxTransparency, selectedTags]);
+  }, [searchTerm, minTransparency, maxTransparency, selectedTags, publicationFrom, publicationTo, department]);
 
   React.useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -56,7 +67,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  const handleFilterChange = (key: 'q' | 'min' | 'max' | 'tag', values: string[], replace = false) => {
+  const handleFilterChange = (key: 'q' | 'min' | 'max' | 'tag' | 'from' | 'to' | 'department', values: string[], replace = false) => {
     const newParams = new URLSearchParams(searchParams);
     newParams.delete(key);
     if (key === 'tag') newParams.delete('tags');
@@ -80,13 +91,29 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
     return Array.from(tags).sort();
   }, [history]);
 
+  const departments = React.useMemo(() => {
+    const values = new Map<string, string>();
+    for (const item of history) {
+      if (item?.department) values.set(normalizeSearch(item.department), item.department);
+    }
+    return [...values.entries()].sort(([, a], [, b]) => a.localeCompare(b, 'es'));
+  }, [history]);
+
+  const searchableHistory = React.useMemo(() => history
+    .filter(item => item?.audit)
+    .map(item => ({
+      item,
+      fields: [item.title, item.boeId, item.audit.resumen_ciudadano].map(value => normalizeSearch(value ?? '')),
+      department: normalizeSearch(item.department ?? ''),
+    })), [history]);
+
   const filteredHistory = React.useMemo(() => {
-    const term = searchTerm.trim().toLowerCase();
-    return history.filter(item => {
-      if (!item || !item.audit) return false;
-      const title = (item.title || '').toLowerCase();
-      const boeId = (item.boeId || '').toLowerCase();
-      const matchesSearch = title.includes(term) || boeId.includes(term);
+    const term = normalizeSearch(searchTerm.trim());
+    return searchableHistory.filter(({ item, fields, department }) => {
+      if (!fields.some(field => field.includes(term))) return false;
+      if (departmentKey && departmentKey !== department) return false;
+      if (publicationFrom && (!item.publicationDate || item.publicationDate < publicationFrom)) return false;
+      if (publicationTo && (!item.publicationDate || item.publicationDate > publicationTo)) return false;
 
       const nivel = typeof item.audit.nivel_transparencia === 'number' ? item.audit.nivel_transparencia : 0;
       const matchesTransparency = nivel >= minTransparency && nivel <= maxTransparency;
@@ -100,18 +127,25 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
         (tipologia && selectedTags.includes(tipologia)) ||
         banderas.some(flag => typeof flag === 'string' && selectedTags.includes(flag));
 
-      return matchesSearch && matchesTransparency && matchesTag;
-    });
-  }, [history, searchTerm, minTransparency, maxTransparency, selectedTags]);
+      return matchesTransparency && matchesTag;
+    }).map(({ item }) => item);
+  }, [searchableHistory, searchTerm, minTransparency, maxTransparency, selectedTags, departmentKey, publicationFrom, publicationTo]);
 
-  const handleExportAll = () => {
-    const blob = new Blob([JSON.stringify(history, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = `BOE_Audit_Full_History_${new Date().getTime()}.json`;
-    link.click();
-    URL.revokeObjectURL(url);
+  const handleExportAll = async () => {
+    setArchiveStatus('loading');
+    try {
+      const archive = await getAuditArchive();
+      const blob = new Blob([JSON.stringify(archive, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `BOE_Audit_Full_History_${Date.now()}.json`;
+      link.click();
+      URL.revokeObjectURL(url);
+      setArchiveStatus('idle');
+    } catch {
+      setArchiveStatus('error');
+    }
   };
 
   const handleImport = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -187,7 +221,8 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" size={16} />
             <input
               type="text"
-              placeholder={t.searchPlaceholder}
+              placeholder={t.historySearchPlaceholder}
+              aria-label={t.historySearchPlaceholder}
               className="w-full bg-slate-950 border border-slate-800 rounded-xl py-2 pl-10 pr-4 text-sm outline-none focus:border-blue-500 transition-all"
               value={searchTerm}
               onChange={(e) => handleFilterChange('q', [e.target.value], true)}
@@ -263,6 +298,29 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
           </div>
         </div>
 
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_auto_auto]">
+          <label className="min-w-0 space-y-1 text-xs font-medium text-slate-300 sm:col-span-2 lg:col-span-1">
+            <span>{t.publicationDepartment}</span>
+            <select value={departmentKey}
+              onChange={event => handleFilterChange('department', [departments.find(([key]) => key === event.target.value)?.[1] ?? ''])}
+              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200">
+              <option value="">{t.allDepartments}</option>
+              {departmentKey && !departments.some(([key]) => key === departmentKey) && <option value={departmentKey}>{department}</option>}
+              {departments.map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+            </select>
+          </label>
+          <label className="space-y-1 text-xs font-medium text-slate-300">
+            <span>{t.publicationFrom}</span>
+            <input type="date" value={publicationFrom} onChange={event => handleFilterChange('from', [event.target.value])}
+              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200 [color-scheme:dark]" />
+          </label>
+          <label className="space-y-1 text-xs font-medium text-slate-300">
+            <span>{t.publicationTo}</span>
+            <input type="date" value={publicationTo} onChange={event => handleFilterChange('to', [event.target.value])}
+              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200 [color-scheme:dark]" />
+          </label>
+        </div>
+
         <SharePanel
           label={historyUrl.search ? t.shareHistory : t.shareAllHistory}
           title={`${t.historyTitle} · Radar BOE`}
@@ -283,11 +341,11 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             </button>
             <button
               onClick={handleExportAll}
-              disabled={history.length === 0}
+              disabled={history.length === 0 || archiveStatus === 'loading'}
               className="bg-blue-600/10 hover:bg-blue-600 disabled:opacity-30 text-blue-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-blue-600/20 flex items-center gap-1.5"
             >
               <FileJson size={12} />
-              {t.exportAllJson}
+              {archiveStatus === 'loading' ? t.loadingPage : t.exportAllJson}
             </button>
             {onImport && (
               <label className="cursor-pointer bg-purple-600/10 hover:bg-purple-600 text-purple-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-purple-600/20 flex items-center gap-1.5">
@@ -307,6 +365,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             </button>
           </div>
         )}
+        {archiveStatus === 'error' && <p role="alert" className="text-sm text-red-300">{t.auditArchiveLoadFailed}</p>}
       </div>
 
       <div className="space-y-3 overflow-y-auto pr-2 custom-scrollbar flex-1 min-h-[400px]">
@@ -352,9 +411,17 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             </div>
 
             <Link to={`/audit/${item.boeId}`} className="text-left group/btn">
-              <h3 className="font-bold text-slate-200 line-clamp-2 text-sm leading-snug mb-4 group-hover/btn:text-blue-400 transition-colors">
+              <h3 className="font-bold text-slate-200 line-clamp-2 text-sm leading-snug mb-2 group-hover/btn:text-blue-400 transition-colors">
                 {item.title}
               </h3>
+              {(item.publicationDate || item.department) && (
+                <p className="mb-3 text-xs text-slate-400">
+                  {[
+                    item.publicationDate && t.publishedOn(new Date(item.publicationDate).toLocaleDateString(lang, { timeZone: 'UTC' })),
+                    item.department,
+                  ].filter(Boolean).join(' · ')}
+                </p>
+              )}
 
               <div className="w-full bg-slate-950 h-1.5 rounded-full overflow-hidden mb-3 border border-slate-800/50">
                 <div

@@ -10,12 +10,15 @@ const mockHistory: AuditHistoryItem[] = [
   {
     boeId: "BOE-A-2024-1001",
     title: "Real Decreto 1/2024 de Transparencia Digital",
+    publicationDate: "2023-11-14",
+    department: "MINISTERIO DE CIENCIA",
     audit: {
       nivel_transparencia: 85,
       resumen_ciudadano: "Regulación de transparencia",
       analisis_critico: "Buen nivel de apertura",
       resumen_tweet: "Transparencia alta",
       banderas_rojas: [],
+      vencedores_vencidos: { ganadores: [], perdedores: [] },
       comunidad_autonoma: "Estatal",
       tipologia: "Real Decreto",
     },
@@ -24,12 +27,15 @@ const mockHistory: AuditHistoryItem[] = [
   {
     boeId: "BOE-A-2024-2002",
     title: "Resolución de Contratación Opaca",
+    publicationDate: "2024-03-08",
+    department: "Ministerio de Justicia",
     audit: {
       nivel_transparencia: 20,
-      resumen_ciudadano: "Contrato sin concurso",
+      resumen_ciudadano: "Adjudicación sin concurso",
       analisis_critico: "Opacidad crítica",
       resumen_tweet: "Opaco",
       banderas_rojas: ["Falta de licitación"],
+      vencedores_vencidos: { ganadores: [], perdedores: [] },
       comunidad_autonoma: "Madrid",
       tipologia: "Resolución, contratación",
     },
@@ -80,11 +86,13 @@ describe("HistoryDashboard Component", () => {
       </MemoryRouter>
     );
 
-    const searchInput = screen.getByPlaceholderText(translations.es.searchPlaceholder);
-    fireEvent.change(searchInput, { target: { value: "Contratación" } });
+    const searchInput = screen.getByRole("textbox", { name: translations.es.historySearchPlaceholder });
+    for (const value of ["Contratación", "CONTRATACION", "boe-a-2024-2002", "  ADJUDICACION SIN CONCURSO  "]) {
+      fireEvent.change(searchInput, { target: { value } });
 
-    expect(screen.queryByText("Real Decreto 1/2024 de Transparencia Digital")).toBeNull();
-    expect(screen.getByText("Resolución de Contratación Opaca")).toBeDefined();
+      expect(screen.queryByText("Real Decreto 1/2024 de Transparencia Digital")).toBeNull();
+      expect(screen.getByText("Resolución de Contratación Opaca")).toBeDefined();
+    }
   });
 
   test("filters items by URL search params", () => {
@@ -106,13 +114,13 @@ describe("HistoryDashboard Component", () => {
 
   test("reopens a shared search and shares changes to its filters", () => {
     render(
-      <MemoryRouter initialEntries={["/history?q=Contrataci%C3%B3n+Opaca&min=10&max=85&tag=Resoluci%C3%B3n%2C+contrataci%C3%B3n&utm_source=test"]}>
+      <MemoryRouter initialEntries={["/history?q=CONTRATACION+OPACA&min=10&max=85&tag=Resoluci%C3%B3n%2C+contrataci%C3%B3n&utm_source=test"]}>
         <HistoryDashboard history={mockHistory} lang="es" />
       </MemoryRouter>
     );
 
-    const searchInput = screen.getByPlaceholderText<HTMLInputElement>(translations.es.searchPlaceholder);
-    expect(searchInput.value).toBe("Contratación Opaca");
+    const searchInput = screen.getByRole<HTMLInputElement>("textbox", { name: translations.es.historySearchPlaceholder });
+    expect(searchInput.value).toBe("CONTRATACION OPACA");
     expect(screen.queryByText("BOE-A-2024-1001")).toBeNull();
     expect(screen.getByText("BOE-A-2024-2002")).toBeDefined();
 
@@ -136,9 +144,29 @@ describe("HistoryDashboard Component", () => {
       </MemoryRouter>
     );
 
-    const searchInput = screen.getByPlaceholderText(translations.es.searchPlaceholder);
+    const searchInput = screen.getByRole("textbox", { name: translations.es.historySearchPlaceholder });
     fireEvent.change(searchInput, { target: { value: "Inexistente" } });
 
     expect(screen.getByText(translations.es.noAuditsFound)).toBeDefined();
+  });
+
+  test("restores and shares official publication filters", () => {
+    const params = new URLSearchParams({ from: "2024-03-01", to: "2024-03-31", department: "MINISTERIO DE JUSTICIA" });
+    render(
+      <MemoryRouter initialEntries={[`/history?${params}`]}>
+        <HistoryDashboard history={mockHistory} lang="es" />
+      </MemoryRouter>
+    );
+
+    expect(screen.getByLabelText<HTMLInputElement>(translations.es.publicationFrom).value).toBe("2024-03-01");
+    expect(screen.getByLabelText<HTMLSelectElement>(translations.es.publicationDepartment).value).toBe("ministerio de justicia");
+    expect(screen.queryByText("BOE-A-2024-1001")).toBeNull();
+    expect(screen.getByText("BOE-A-2024-2002")).toBeDefined();
+    fireEvent.click(screen.getByText(translations.es.shareHistory));
+    const share = new URL(screen.getByRole("link", { name: translations.es.shareLinkedIn }).getAttribute("href")!);
+    expect(new URL(share.searchParams.get("url")!).searchParams.toString()).toBe(params.toString());
+
+    fireEvent.change(screen.getByLabelText(translations.es.publicationTo), { target: { value: "2024-03-07" } });
+    expect(screen.queryByText("BOE-A-2024-2002")).toBeNull();
   });
 });

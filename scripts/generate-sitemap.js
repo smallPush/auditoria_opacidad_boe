@@ -10,6 +10,7 @@ const __dirname = path.dirname(__filename);
 const BASE_URL = process.env.SITE_URL || 'https://radarboe.es';
 const AUDITED_REPORTS_DIR = path.join(__dirname, '../audited_reports');
 const OUTPUT_FILE = path.join(__dirname, '../public/sitemap.xml'); // Assuming public folder exists for Vite, or root if not.
+const topics = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/audit-topics.json'), 'utf8'));
 
 // Check if public folder exists, if not, put in root
 const publicDir = path.join(__dirname, '../public');
@@ -21,6 +22,7 @@ const staticRoutes = [
   { path: '/tags', changefreq: 'weekly', priority: '0.7' },
   { path: '/related-tags', changefreq: 'weekly', priority: '0.7' },
   { path: '/privacy', changefreq: 'monthly', priority: '0.3' },
+  ...topics.map(({ slug }) => ({ path: `/temas/${slug}`, changefreq: 'daily', priority: '0.7' })),
 ];
 
 async function generateSitemap() {

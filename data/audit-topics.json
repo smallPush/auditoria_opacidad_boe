@@ -1,0 +1,6 @@
+[
+  {"slug":"contratacion", "es":"Contratación", "en":"Procurement", "terms":["contratacion publica", "contratacion administrativa", "contrato publico", "contratos publicos", "contratos del sector publico", "licitacion", "licitaciones", "contrato de servicios", "contrato de obras", "recursos contractuales", "pliego de clausulas"]},
+  {"slug":"subvenciones", "es":"Subvenciones", "en":"Grants", "terms":["subvencion", "subvenciones", "ayuda publica", "ayudas publicas", "ayudas directas"]},
+  {"slug":"vivienda", "es":"Vivienda", "en":"Housing", "terms":["vivienda", "viviendas", "alquiler de vivienda", "alquiler de viviendas", "alquiler social", "alquiler residencial", "arrendamiento urbano", "arrendamientos urbanos"]},
+  {"slug":"sanidad", "es":"Sanidad", "en":"Health care", "terms":["sanidad", "sanitaria", "sanitario", "salud publica", "hospital", "hospitales", "hospitalaria", "hospitalario"]}
+]

@@ -7,7 +7,7 @@ import {
   Tooltip,
   TooltipProps,
 } from "recharts";
-import { BOEAuditResponse, AuditHistoryItem } from "../types";
+import { BOEAuditResponse, AuditHistoryItem, AuditListing } from "../types";
 import {
   AlertTriangle,
   Info,
@@ -33,7 +33,15 @@ import { translations, Language } from "../translations";
 import { postTweet } from "../services/twitterService";
 import { toAuditDocument } from "../services/auditCatalog.js";
 import { auditPath, copyText, shortenText, SITE_URL } from "../services/sharing";
+import pilotEvidence from "../data/audit-evidence.json";
 import SharePanel from "./SharePanel";
+
+const auditEvidence: Partial<Record<string, {
+  timestamp: number;
+  flag: string;
+  location: string;
+  quote: string;
+}>> = pilotEvidence;
 
 interface Props {
   data: BOEAuditResponse;
@@ -44,7 +52,7 @@ interface Props {
   isLoggedIn?: boolean;
   isPublished?: boolean;
   onSave?: (item: AuditHistoryItem) => Promise<void>;
-  history?: AuditHistoryItem[];
+  history?: AuditListing[];
   onSelectAudit?: (boeId: string) => void;
 }
 
@@ -153,8 +161,12 @@ const AuditDashboard: React.FC<Props> = ({
   ];
 
   const COLORS = ["#22c55e", "#ef4444"];
-  const boeUrl = `https://www.boe.es/buscar/doc.php?id=${boeId}`;
+  const boeUrl = `https://www.boe.es/buscar/doc.php?id=${encodeURIComponent(boeId)}`;
   const radarUrl = `${SITE_URL}${auditPath(boeId)}`;
+  const pilotEntry = isPublished ? auditEvidence[boeId] : undefined;
+  const citation = pilotEntry && pilotEntry.timestamp === timestamp && data.banderas_rojas.includes(pilotEntry.flag)
+    ? pilotEntry
+    : undefined;
 
   const handleFeedback = (type: string) => {
     setFeedbackGiven(type);
@@ -358,14 +370,29 @@ const AuditDashboard: React.FC<Props> = ({
             <AlertTriangle />
             {t.redFlags}
           </h3>
+          {citation && <p className="mb-4 text-sm text-slate-300">{t.auditEvidenceIntro}</p>}
           <ul className="space-y-3">
             {data.banderas_rojas.map((flag, idx) => (
               <li
                 key={idx}
                 className="flex gap-3 items-start bg-red-950/20 border border-red-900/30 p-3 rounded-lg"
               >
-                <span className="text-red-500 mt-1">•</span>
-                <span className="text-slate-300 text-sm">{flag}</span>
+                <span className="text-red-500 mt-1" aria-hidden="true">•</span>
+                <div className="min-w-0 text-sm">
+                  <p className="text-slate-300">{flag}</p>
+                  {citation?.flag === flag && (
+                    <figure className="mt-3 border-l-2 border-slate-600 pl-3">
+                      <blockquote cite={boeUrl} lang="es" className="leading-relaxed text-slate-200">
+                        «{citation.quote}»
+                      </blockquote>
+                      <figcaption className="mt-2">
+                        <a href={boeUrl} target="_blank" rel="noopener noreferrer" className="rounded text-blue-300 underline underline-offset-2 hover:text-blue-200 focus-visible:outline focus-visible:outline-2">
+                          {t.auditSourceQuote} · <span lang="es">{citation.location}</span>
+                        </a>
+                      </figcaption>
+                    </figure>
+                  )}
+                </div>
               </li>
             ))}
           </ul>

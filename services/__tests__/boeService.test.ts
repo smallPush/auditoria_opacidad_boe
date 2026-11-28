@@ -1,5 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'bun:test';
-import { getLatestBOEUrls, fetchAndParseBOE, fetchLatestBOEArticles } from '../boeService';
+import { describe, it, expect, afterEach } from 'bun:test';
+import { getLatestBOEUrls, fetchAndParseBOE, fetchLatestBOEEdition, cacheBoeEdition, readCachedBoeEdition } from '../boeService';
+import { STORAGE_KEYS } from '../../constants';
 
 const SAMPLE_BOE_XML = `<?xml version="1.0" encoding="utf-8"?>
 <response>
@@ -31,6 +32,7 @@ describe('boeService', () => {
 
   afterEach(() => {
     global.fetch = originalFetch;
+    window.localStorage.removeItem(STORAGE_KEYS.LAST_BOE_EDITION);
   });
 
   describe('getLatestBOEUrls', () => {
@@ -50,6 +52,10 @@ describe('boeService', () => {
       const fixedDate = new Date('2026-11-15T12:00:00Z');
       const urls = getLatestBOEUrls(fixedDate, 3);
       expect(urls).toHaveLength(3);
+    });
+
+    it('starts with the publication day in Madrid', () => {
+      expect(getLatestBOEUrls(new Date('2026-11-27T23:30:00Z'), 1)[0]).toEndWith('/20261128');
     });
   });
 
@@ -86,7 +92,7 @@ describe('boeService', () => {
     });
   });
 
-  describe('fetchLatestBOEArticles', () => {
+  describe('fetchLatestBOEEdition', () => {
     it('returns articles from the first successful sumario', async () => {
       let callCount = 0;
       global.fetch = ((url: string) => {
@@ -102,18 +108,30 @@ describe('boeService', () => {
         }));
       }) as any;
 
-      const articles = await fetchLatestBOEArticles();
-      expect(articles).toHaveLength(1);
-      expect(articles[0].id).toBe('BOE-A-2026-23823');
+      const edition = await fetchLatestBOEEdition(new Date('2026-11-15T12:00:00Z'));
+      expect(edition?.publicationDate).toBe('2026-11-14');
+      expect(edition?.fetchedAt).toBeGreaterThan(0);
+      expect(edition?.articles[0].id).toBe('BOE-A-2026-23823');
       expect(callCount).toBe(2); // Stops as soon as articles are found
     });
 
-    it('returns empty array if all URLs fail', async () => {
+    it('returns no edition if all URLs fail', async () => {
       global.fetch = (() =>
         Promise.resolve(new Response('Not found', { status: 404 }))) as any;
 
-      const articles = await fetchLatestBOEArticles();
-      expect(articles).toEqual([]);
+      expect(await fetchLatestBOEEdition()).toBeNull();
     });
+  });
+
+  it('retains the last valid edition and rejects corrupt cached data', () => {
+    expect(readCachedBoeEdition()).toBeNull();
+    const edition = { publicationDate: '2026-11-28', fetchedAt: Date.now(), articles: [
+      { id: 'BOE-A-2026-25038', titulo: 'Resolución', departamento: 'Ministerio', seccion: 'II' },
+    ] };
+    cacheBoeEdition(edition);
+    cacheBoeEdition({ ...edition, publicationDate: '2026-11-27' });
+    expect(readCachedBoeEdition()).toEqual(edition);
+    window.localStorage.setItem(STORAGE_KEYS.LAST_BOE_EDITION, JSON.stringify({ ...edition, articles: [{}] }));
+    expect(readCachedBoeEdition()).toBeNull();
   });
 });

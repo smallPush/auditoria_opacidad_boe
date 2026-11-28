@@ -9,7 +9,7 @@
 ## Architecture
 - This is a flat Vite React app, not a `src/` layout. Entrypoints are `index.tsx` and `App.tsx`; imports use the `@/*` alias mapped to the repo root.
 - Routing uses `BrowserRouter`, and Vite generates clean route pages for GitHub Pages.
-- Published audit history comes from `audited_reports/Audit_*.json` via `import.meta.glob` in `services/auditReportService.ts`. The newest valid report per BOE ID is shared by the browser, build metadata, indexes, and sitemap.
+- Published audit history comes from `audited_reports/Audit_*.json`. Vite builds a search catalog, individual report JSON files, and an archive under `/audit-data/`. Dev serves equivalent data from local reports. The newest valid report per BOE ID is shared by the browser, build metadata, indexes, and sitemap.
 
 ## Environment And Side Effects
 - Browser Gemini calls intentionally require a user-provided API key; `services/geminiService.ts` does not fall back to `VITE_GEMINI_API_KEY` to avoid exposing server keys.

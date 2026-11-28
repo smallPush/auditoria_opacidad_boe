@@ -31,6 +31,39 @@ describe("AuditDashboard Component - Error Paths", () => {
     mock.restore();
   });
 
+  test("links the official excerpt only to its published finding and revision", () => {
+    const finding = "Justificación críptica y vaga (circunstancias de gestión)";
+    const data: BOEAuditResponse = {
+      nivel_transparencia: 4,
+      resumen_ciudadano: "Resumen de la resolución",
+      analisis_critico: "Análisis de la prórroga",
+      resumen_tweet: "",
+      banderas_rojas: ["Otro hallazgo", finding],
+      vencedores_vencidos: { ganadores: [], perdedores: [] },
+    };
+    const props = { data, boeId: "BOE-A-2026-25038", title: "Resolución", lang: "es" as const };
+    const timestamp = 1795852906395;
+    const { rerender } = render(<AuditDashboard {...props} timestamp={timestamp} />);
+
+    const linkName = /Cita del BOE.*tercer párrafo/;
+    const sourceLink = screen.getByRole("link", { name: linkName });
+    expect(sourceLink.getAttribute("href")).toBe("https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25038");
+    expect(sourceLink.closest("li")?.textContent).toContain(finding);
+    expect(sourceLink.closest("li")?.querySelector("blockquote")?.textContent).toContain("circunstancias de gestión");
+    expect(screen.getByText(translations.es.transparencyDesc)).toBeDefined();
+
+    rerender(<AuditDashboard {...props} timestamp={timestamp + 1} />);
+    expect(screen.queryByRole("link", { name: linkName })).toBeNull();
+    expect(screen.getByText(finding)).toBeDefined();
+
+    rerender(<AuditDashboard {...props} timestamp={timestamp} data={{ ...data, banderas_rojas: ["Hallazgo revisado"] }} />);
+    expect(screen.queryByRole("link", { name: linkName })).toBeNull();
+    expect(screen.getByText("Hallazgo revisado")).toBeDefined();
+
+    rerender(<AuditDashboard {...props} timestamp={timestamp} isPublished={false} />);
+    expect(screen.queryByRole("link", { name: linkName })).toBeNull();
+  });
+
   test("handles error when postTweet fails", async () => {
     const mockData: BOEAuditResponse = {
       nivel_transparencia: 50,

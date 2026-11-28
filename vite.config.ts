@@ -2,7 +2,11 @@ import path from 'path';
 import { createHash } from 'node:crypto';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
-import { readAuditFiles, saveAuditFiles } from './scripts/audit-files.js';
+import { saveAuditFiles } from './scripts/audit-files.js';
+import { readWebAuditFiles } from './scripts/audit-web-data';
+import { toAuditListing } from './services/auditCatalog.js';
+import { auditDataPath, AUDIT_ARCHIVE_PATH, AUDIT_CATALOG_PATH, AUDIT_DATA_PATH } from './services/auditDataPaths';
+import { AUDIT_TOPICS, latestTopicAudits, topicFeedPath, topicPagePath, type AuditTopic } from './services/auditTopics';
 import { auditPath, FEED_PATH, shortenText, SITE_URL } from './services/sharing';
 import { escapeXml } from './services/xmlUtils';
 import type { AuditHistoryItem } from './types';
@@ -10,8 +14,15 @@ import type { AuditHistoryItem } from './types';
 const reportsDir = path.resolve(__dirname, 'audited_reports');
 const escapeFeedText = (text: string) => escapeXml(text.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uD800-\uDFFF\uFFFE\uFFFF]/gu, ''));
 
-function buildAuditFeed(reports: AuditHistoryItem[]): string {
-  const items = reports.slice(0, 30).map(({ boeId, title, timestamp, audit }) => {
+function buildAuditFeed(reports: AuditHistoryItem[], topic?: AuditTopic): string {
+  const title = `Radar BOE · ${topic?.es ?? 'Auditorías recientes'}`;
+  const pagePath = topic ? topicPagePath(topic.slug) : '/history';
+  const feedPath = topic ? topicFeedPath(topic.slug) : FEED_PATH;
+  const description = topic
+    ? `Últimas auditorías de Radar BOE sobre ${topic.es.toLowerCase()}.`
+    : 'Últimas auditorías de transparencia del Boletín Oficial del Estado.';
+  const selection = topic ? latestTopicAudits(reports, topic) : reports.slice(0, 30);
+  const items = selection.map(({ boeId, title, timestamp, audit }) => {
     const url = `${SITE_URL}${auditPath(boeId)}`;
     const summary = `${audit.nivel_transparencia} % de transparencia. ${shortenText(audit.resumen_ciudadano, 280)}`;
     // RSS readers may interpret the description as HTML after parsing the XML.
@@ -28,10 +39,10 @@ function buildAuditFeed(reports: AuditHistoryItem[]): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Radar BOE · Auditorías recientes</title>
-    <link>${SITE_URL}/history</link>
-    <atom:link href="${SITE_URL}${FEED_PATH}" rel="self" type="application/rss+xml" />
-    <description>Últimas auditorías de transparencia del Boletín Oficial del Estado.</description>
+    <title>${escapeFeedText(title)}</title>
+    <link>${SITE_URL}${pagePath}</link>
+    <atom:link href="${SITE_URL}${feedPath}" rel="self" type="application/rss+xml" />
+    <description>${escapeFeedText(description)}</description>
     <language>es</language>
 ${items.join('\n')}
   </channel>
@@ -73,12 +84,34 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       {
+        name: 'audit-data-dev',
+        configureServer(server) {
+          server.middlewares.use(async (req, res, next) => {
+            const pathname = req.url?.split('?')[0];
+            if (!pathname?.startsWith(`${AUDIT_DATA_PATH}/`) || !['GET', 'HEAD'].includes(req.method ?? '')) return next();
+            try {
+              const items = await readWebAuditFiles(reportsDir);
+              const data = pathname === AUDIT_CATALOG_PATH ? items.map(toAuditListing)
+                : pathname === AUDIT_ARCHIVE_PATH ? items.map(({ revisions, ...item }) => item)
+                : items.find(item => pathname === auditDataPath(item.boeId));
+              res.statusCode = data === undefined ? 404 : 200;
+              res.setHeader('Content-Type', 'application/json; charset=utf-8');
+              res.end(req.method === 'HEAD' ? undefined : JSON.stringify(data ?? null));
+            } catch (error) {
+              next(error);
+            }
+          });
+        },
+      },
+      {
         name: 'audit-feed-dev',
         configureServer(server) {
           server.middlewares.use(async (req, res, next) => {
-            if (!['GET', 'HEAD'].includes(req.method ?? '') || req.url?.split('?')[0] !== FEED_PATH) return next();
+            const pathname = req.url?.split('?')[0];
+            const topic = AUDIT_TOPICS.find(candidate => topicFeedPath(candidate.slug) === pathname);
+            if (!['GET', 'HEAD'].includes(req.method ?? '') || (pathname !== FEED_PATH && !topic)) return next();
             try {
-              const feed = buildAuditFeed(await readAuditFiles(reportsDir));
+              const feed = buildAuditFeed(await readWebAuditFiles(reportsDir), topic);
               res.setHeader('Content-Type', 'application/rss+xml; charset=utf-8');
               res.end(req.method === 'HEAD' ? undefined : feed);
             } catch (error) {
@@ -94,8 +127,20 @@ export default defineConfig(({ mode }) => {
           const fs = await import('node:fs/promises');
           const outputDir = path.resolve(__dirname, 'dist');
           const indexHtml = await fs.readFile(path.join(outputDir, 'index.html'), 'utf8');
-          const reports = await readAuditFiles(reportsDir);
+          const reports = await readWebAuditFiles(reportsDir);
+          const writeData = (pathname: string, data: unknown) => fs.writeFile(path.join(outputDir, pathname.slice(1)), JSON.stringify(data));
+          await fs.mkdir(path.join(outputDir, AUDIT_DATA_PATH.slice(1)), { recursive: true });
+          await Promise.all([
+            writeData(AUDIT_CATALOG_PATH, reports.map(toAuditListing)),
+            writeData(AUDIT_ARCHIVE_PATH, reports.map(({ revisions, ...item }) => item)),
+            ...reports.map(item => writeData(auditDataPath(item.boeId), item)),
+          ]);
           await fs.writeFile(path.join(outputDir, FEED_PATH.slice(1)), buildAuditFeed(reports));
+          await fs.mkdir(path.join(outputDir, 'feeds'), { recursive: true });
+          await Promise.all(AUDIT_TOPICS.map(topic => fs.writeFile(
+            path.join(outputDir, topicFeedPath(topic.slug).slice(1)), buildAuditFeed(reports, topic),
+          )));
+          const topicRoutes = new Map(AUDIT_TOPICS.map(topic => [topicPagePath(topic.slug).slice(1), topic]));
           const auditMap = new Map(reports.map(item => [item.boeId, item]));
           const auditIds = [...auditMap.keys()];
           const routes = [
@@ -103,6 +148,7 @@ export default defineConfig(({ mode }) => {
             'tags',
             'related-tags',
             'privacy',
+            ...topicRoutes.keys(),
             ...auditIds.flatMap(id => [`audit/${id}`, `a/${id}`]),
           ];
 
@@ -120,6 +166,14 @@ export default defineConfig(({ mode }) => {
             if (route === 'history') {
               routeHtml = applyPreview(routeHtml, 'Historial de auditorías | Radar BOE',
                 'Consulta y filtra las auditorías de transparencia del Boletín Oficial del Estado.');
+            }
+
+            const topic = topicRoutes.get(route);
+            if (topic) {
+              const title = `${topic.es} | Radar BOE`;
+              routeHtml = applyPreview(routeHtml, title, `Últimas auditorías de Radar BOE sobre ${topic.es.toLowerCase()}.`)
+                .replace('title="Radar BOE · Auditorías recientes" href="/feed.xml"',
+                  () => `title="${escapeXml(title)}" href="${topicFeedPath(topic.slug)}"`);
             }
 
             const item = auditIdMatch ? auditMap.get(auditIdMatch[1]) : undefined;

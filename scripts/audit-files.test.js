@@ -3,6 +3,8 @@ import { mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { readAuditFiles, saveAuditFiles, writeAuditFile } from './audit-files.js';
+import { readBoePublication } from '../services/boePublication.js';
+import { readWebAuditFiles } from './audit-web-data';
 
 const report = {
   nivel_transparencia: 28,
@@ -58,4 +60,28 @@ test('can still import a single report without a date', async () => {
   const [item] = await saveAuditFiles(directory, { boe_id: id, report });
   expect(item.boeId).toBe(id);
   expect(item.timestamp).toBeGreaterThan(0);
+  expect(item.publicationDate).toBeUndefined();
+});
+
+test('keeps the official publication metadata separate from the audit timestamp', async () => {
+  const publication = readBoePublication('<metadatos><fecha_publicacion>20260718</fecha_publicacion><departamento codigo="4">Ciencia &amp; Educación</departamento></metadatos>');
+  await writeAuditFile(directory, { boeId: id, timestamp, audit: report, ...publication });
+  const [item] = await readAuditFiles(directory);
+  expect(item).toMatchObject({ timestamp, publicationDate: '2026-07-18', department: 'Ciencia & Educación' });
+  expect(readBoePublication('<metadatos><fecha_publicacion>20260230</fecha_publicacion></metadatos>').publicationDate).toBeUndefined();
+});
+
+test('exposes meaningful report revisions and omits changes only to social posting', async () => {
+  const revised = { ...report, nivel_transparencia: 40, resumen_ciudadano: 'Resumen corregido' };
+  await writeAuditFile(directory, { boeId: id, timestamp, audit: report });
+  await writeAuditFile(directory, { boeId: id, timestamp: timestamp + 1000, audit: revised });
+  await writeAuditFile(directory, { boeId: id, timestamp: timestamp + 2000, audit: { ...revised, tweet_sent: true, resumen_tweet: 'Nuevo mensaje' } });
+
+  const [document] = await readWebAuditFiles(directory);
+  expect(document.audit.tweet_sent).toBe(true);
+  expect(document.revisions).toEqual([{
+    timestamp: timestamp + 1000,
+    sections: ['score', 'summary'],
+    score: { from: 28, to: 40 },
+  }]);
 });

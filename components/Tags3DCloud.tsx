@@ -4,11 +4,11 @@ import { Text, OrbitControls, Float, Stars } from '@react-three/drei';
 import * as THREE from 'three';
 import { useNavigate } from 'react-router-dom';
 import { Search } from 'lucide-react';
-import { AuditHistoryItem } from '../types';
+import { AuditListing } from '../types';
 import { translations, Language } from '../translations';
 
 interface Tags3DCloudProps {
-  history: AuditHistoryItem[];
+  history: AuditListing[];
   lang: Language;
 }
 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useRef, lazy, Suspense } from "react";
 import {
   Routes,
   Route,
@@ -23,30 +23,35 @@ import {
   AlertTriangle,
   Rss,
 } from "lucide-react";
-import { BOE_SOURCES, STORAGE_KEYS } from "./constants";
+import { STORAGE_KEYS } from "./constants";
 import {
   AnalysisState,
-  ScrapedLaw,
   AuditHistoryItem,
+  AuditListing,
   ImportDataPayload,
 } from "./types";
-import { analyzeBOE } from "./services/geminiService";
 import { translations, Language } from "./translations";
 import { canSaveAuditFiles, getAuditHistory, getFeaturedAudits, saveAuditFiles } from "./services/auditReportService";
-import { fetchLatestBOEArticles } from "./services/boeService";
+import { cacheBoeEdition, fetchLatestBOEEdition, readCachedBoeEdition, type BoeEdition } from "./services/boeService";
+import { readBoePublication } from "./services/boePublication.js";
+import { toAuditListing } from "./services/auditCatalog.js";
+import { normalizeSearch, resolveAuditSearch } from "./services/auditSearch";
+import { AUDIT_TOPICS, topicPagePath } from "./services/auditTopics";
 
-import HistoryDashboard from "./components/HistoryDashboard";
 import Navbar from "./components/Navbar";
 import GoogleAnalytics from "./components/GoogleAnalytics";
-import AuditTrigger from "./components/AuditTrigger";
 import SEO from "./components/SEO";
-import Tags3DCloud from "./components/Tags3DCloud";
-import RelatedTags3D from "./components/RelatedTags3D";
 import Pagination from "./components/Pagination";
 import CookieConsent from "./components/CookieConsent";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import SharePanel from "./components/SharePanel";
 import { FEED_PATH, SITE_URL } from "./services/sharing";
+
+const HistoryDashboard = lazy(() => import("./components/HistoryDashboard"));
+const AuditTrigger = lazy(() => import("./components/AuditTrigger"));
+const Tags3DCloud = lazy(() => import("./components/Tags3DCloud"));
+const RelatedTags3D = lazy(() => import("./components/RelatedTags3D"));
+const AuditTopicPage = lazy(() => import("./components/AuditTopicPage"));
 
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>(() => {
@@ -68,13 +73,19 @@ const App: React.FC = () => {
   const [tempApiKey, setTempApiKey] = useState("");
   const [loginError, setLoginError] = useState(false);
   const [searchId, setSearchId] = useState("");
-  const [history, setHistory] = useState<AuditHistoryItem[]>([]);
-  const [isHistoryLoaded, setIsHistoryLoaded] = useState(false);
-  const [latestArticles, setLatestArticles] = useState<ScrapedLaw[]>([]);
+  const [officialSearchUrl, setOfficialSearchUrl] = useState("");
+  const [history, setHistory] = useState<AuditListing[]>([]);
+  const [historyStatus, setHistoryStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [historyAttempt, setHistoryAttempt] = useState(0);
+  const [auditDataVersion, setAuditDataVersion] = useState(0);
+  const [radar, setRadar] = useState<{ edition: BoeEdition | null; status: "loading" | "ready" | "stale" }>(
+    () => ({ edition: readCachedBoeEdition(), status: "loading" }),
+  );
+  const radarRequest = useRef(false);
+  const isFetchingLatest = radar.status === "loading";
   const [radarPage, setRadarPage] = useState(1);
   const [radarSearchQuery, setRadarSearchQuery] = useState("");
   const radarItemsPerPage = 5;
-  const [isFetchingLatest, setIsFetchingLatest] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -83,65 +94,65 @@ const App: React.FC = () => {
 
   const t = translations[lang];
   const requiredPasswordHash = import.meta.env.VITE_AGENT_PASSWORD_HASH;
+  const historyNotice = (
+    <div role="status" className="flex flex-wrap items-center gap-3 p-4 text-sm text-slate-300">
+      {historyStatus === "error" ? t.auditCatalogLoadFailed : t.loadingAuditHistory}
+      {historyStatus === "error" && (
+        <button type="button" className="text-blue-300 underline" onClick={() => setHistoryAttempt(attempt => attempt + 1)}>
+          {t.retryBtn}
+        </button>
+      )}
+    </div>
+  );
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEYS.PREF_LANG, lang);
   }, [lang]);
 
   useEffect(() => {
-    loadHistory();
-    fetchLatestBOE();
-  }, []);
+    const controller = new AbortController();
+    setHistoryStatus("loading");
+    getAuditHistory(controller.signal).then(records => {
+      if (controller.signal.aborted) return;
+      setHistory(records);
+      setHistoryStatus("ready");
+    }).catch(error => {
+      if (controller.signal.aborted) return;
+      console.error("Failed to load history:", error);
+      setHistoryStatus("error");
+    });
+    return () => controller.abort();
+  }, [historyAttempt]);
 
-  const filteredArticles = latestArticles.filter(
-    (art) =>
-      art.titulo.toLowerCase().includes(radarSearchQuery.toLowerCase()) ||
-      art.id.toLowerCase().includes(radarSearchQuery.toLowerCase()),
+  const radarTerm = normalizeSearch(radarSearchQuery.trim());
+  const filteredArticles = (radar.edition?.articles ?? []).filter(article =>
+    normalizeSearch(article.titulo).includes(radarTerm) || normalizeSearch(article.id).includes(radarTerm),
   );
 
-  const fetchLatestBOE = async () => {
-    setIsFetchingLatest(true);
+  const fetchLatestBOE = useCallback(async () => {
+    if (radarRequest.current) return;
+    radarRequest.current = true;
+    setRadar(current => ({ ...current, status: "loading" }));
     try {
-      const foundArticles = await fetchLatestBOEArticles();
-
-      if (foundArticles.length > 0) {
-        setLatestArticles(foundArticles);
-      } else {
-        console.warn("Using sources as fallback");
-        setLatestArticles(
-          BOE_SOURCES.map((s) => ({
-            id: s.id,
-            titulo: s.title,
-            departamento: s.category,
-            seccion: "I",
-          })),
-        );
-      }
-    } catch (err) {
-      console.warn("Error fetching latest BOE, using fallback:", err);
-      setLatestArticles(
-        BOE_SOURCES.map((s) => ({
-          id: s.id,
-          titulo: s.title,
-          departamento: s.category,
-          seccion: "I",
-        })),
-      );
+      const edition = await fetchLatestBOEEdition();
+      setRadar(current => edition && (!current.edition || edition.publicationDate >= current.edition.publicationDate)
+        ? { edition, status: "ready" }
+        : { ...current, status: "stale" });
+    } catch {
+      setRadar(current => ({ ...current, status: "stale" }));
     } finally {
-      setIsFetchingLatest(false);
+      radarRequest.current = false;
     }
-  };
+  }, []);
 
-  const loadHistory = () => {
-    try {
-      setHistory(getAuditHistory());
-    } catch (err) {
-      console.error("Failed to load history:", err);
-      setHistory([]);
-    } finally {
-      setIsHistoryLoaded(true);
-    }
-  };
+  useEffect(() => {
+    if (location.pathname === "/") void fetchLatestBOE();
+  }, [location.pathname, fetchLatestBOE]);
+
+  useEffect(() => {
+    if (radar.edition) cacheBoeEdition(radar.edition);
+    setRadarPage(1);
+  }, [radar.edition]);
 
   const toggleLang = () => setLang((l) => (l === "es" ? "en" : "es"));
 
@@ -197,16 +208,25 @@ const App: React.FC = () => {
     navigate(`/audit/${boeId}`);
   };
 
+  const submitHomeSearch = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const result = resolveAuditSearch(searchId);
+    if (!result) return;
+    if ('path' in result) navigate(result.path);
+    else setOfficialSearchUrl(result.officialUrl);
+  };
+
   const savePublishedFiles = useCallback(async (data: ImportDataPayload) => {
     const saved = await saveAuditFiles(data);
     setHistory(previous => {
       const byId = new Map(previous.map(item => [item.boeId, item]));
       for (const item of saved) {
         const current = byId.get(item.boeId);
-        if (!current || item.timestamp >= current.timestamp) byId.set(item.boeId, item);
+        if (!current || item.timestamp >= current.timestamp) byId.set(item.boeId, toAuditListing({ ...current, ...item }));
       }
       return [...byId.values()].sort((a, b) => b.timestamp - a.timestamp || a.boeId.localeCompare(b.boeId));
     });
+    setAuditDataVersion(version => version + 1);
   }, []);
 
   const performAudit = useCallback(async (boeId: string) => {
@@ -231,8 +251,9 @@ const App: React.FC = () => {
       const title = xml.querySelector("titulo")?.textContent?.trim();
       if (!title || xml.querySelector("parsererror")) throw new Error(t.boeDocumentLoadError);
 
+      const { analyzeBOE } = await import("./services/geminiService");
       const audit = await analyzeBOE(xmlText, lang, userApiKey);
-      const item = { boeId, title, audit, timestamp: Date.now() };
+      const item = { boeId, title, audit, timestamp: Date.now(), ...readBoePublication(xmlText) };
       let saveFailed = false;
       if (canSaveAuditFiles) {
         try {
@@ -263,7 +284,10 @@ const App: React.FC = () => {
     }
   };
 
-  const resetState = () => setSearchId("");
+  const resetState = () => {
+    setSearchId("");
+    setOfficialSearchUrl("");
+  };
 
   const getCurrentView = () => {
     if (location.pathname === "/") return "home";
@@ -449,6 +473,7 @@ const App: React.FC = () => {
           </header>
         )}
 
+        <Suspense fallback={<p role="status" className="p-4 text-slate-300">{t.loadingPage}</p>}>
         <Routes>
           <Route
             path="/"
@@ -483,24 +508,30 @@ const App: React.FC = () => {
                         {t.smartSearchSubtitle}
                       </p>
                     </div>
-                    <div className="flex flex-col gap-3">
+                    <form className="flex flex-col gap-3" onSubmit={submitHomeSearch}>
                       <input
-                        type="text"
+                        type="search"
                         placeholder={t.searchPlaceholder}
-                        className="w-full bg-slate-950 border border-slate-800 rounded-2xl py-5 px-6 outline-none text-white text-lg focus:border-blue-500 transition-all font-mono placeholder:text-slate-700"
+                        aria-label={t.searchPlaceholder}
+                        className="w-full bg-slate-950 border border-slate-800 rounded-2xl py-5 px-6 outline-none text-white text-base focus:border-blue-500 transition-all placeholder:text-slate-500"
                         value={searchId}
-                        onChange={(e) => setSearchId(e.target.value)}
-                        onKeyDown={(e) =>
-                          e.key === "Enter" && searchId && handleAudit(searchId)
-                        }
+                        onChange={(e) => { setSearchId(e.target.value); setOfficialSearchUrl(""); }}
                       />
                       <button
-                        onClick={() => handleAudit(searchId)}
-                        disabled={!searchId}
+                        type="submit"
+                        disabled={!searchId.trim()}
                         className="w-full bg-blue-600 hover:bg-blue-500 disabled:bg-slate-800 disabled:text-slate-600 text-white py-5 rounded-2xl font-black text-xl transition-all transform active:scale-[0.98] shadow-2xl shadow-blue-900/20"
                       >
-                        {t.analyzeBtn}
+                        {t.homeSearchButton}
                       </button>
+                      {officialSearchUrl && (
+                        <p role="status" className="text-sm text-slate-300">
+                          {t.officialSearchHint}{" "}
+                          <a href={officialSearchUrl} target="_blank" rel="noopener noreferrer" className="text-blue-300 underline">
+                            {t.viewOfficial}
+                          </a>
+                        </p>
+                      )}
 
                       {/* Quick filter pills */}
                       <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
@@ -508,14 +539,11 @@ const App: React.FC = () => {
                           {t.popularFilters}:
                         </span>
                         {[
-                          { label: "💰 Subvenciones", q: "subvenci" },
                           {
                             label: "🚨 Menor transparencia",
                             action: () => navigate("/history?min=0&max=33"),
                           },
                           { label: "🏛️ Decretos", q: "decreto" },
-                          { label: "⚖️ Contratación", q: "contrat" },
-                          { label: "🏥 Sanidad", q: "salud" },
                         ].map((pill, i) => (
                           <button
                             key={i}
@@ -535,9 +563,20 @@ const App: React.FC = () => {
                           </button>
                         ))}
                       </div>
-                    </div>
+                    </form>
                   </div>
                 </section>
+
+                <nav aria-label={t.auditTopicsLabel} className="mx-auto flex w-full max-w-4xl flex-wrap items-center gap-2 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+                  <span className="flex items-center gap-2 px-2 text-sm font-bold text-slate-200">
+                    <Rss size={16} className="text-blue-300" aria-hidden="true" />{t.auditTopicsLabel}
+                  </span>
+                  {AUDIT_TOPICS.map(topic => (
+                    <Link key={topic.slug} to={topicPagePath(topic.slug)} className="rounded-full border border-slate-700 px-3 py-1.5 text-sm text-blue-300 hover:bg-slate-800">
+                      {topic[lang]}
+                    </Link>
+                  ))}
+                </nav>
 
                 {/* Featured published audits */}
                 <section aria-labelledby="featured-audits" className="w-full max-w-4xl mx-auto">
@@ -560,11 +599,9 @@ const App: React.FC = () => {
                       </Link>
                     </div>
 
-                    {featuredAudits.length === 0 && (
-                      <p role="status" className="text-sm text-slate-400">
-                        {isHistoryLoaded ? t.noPublishedAudits : t.loadingAuditHistory}
-                      </p>
-                    )}
+                    {featuredAudits.length === 0 && (historyStatus === "ready"
+                      ? <p role="status" className="text-sm text-slate-400">{t.noPublishedAudits}</p>
+                      : historyNotice)}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                       {featuredAudits.map((item) => {
                         const excerpt = item.audit.banderas_rojas[0] || item.audit.resumen_ciudadano;
@@ -694,7 +731,20 @@ const App: React.FC = () => {
                       </div>
                     </div>
 
+                    {radar.edition && (
+                      <div className="space-y-1 text-xs text-slate-300">
+                        <p>{t.radarEditionDate}{" "}<time dateTime={radar.edition.publicationDate}>
+                          {new Date(radar.edition.publicationDate).toLocaleDateString(lang, { timeZone: "UTC", dateStyle: "long" })}
+                        </time></p>
+                        <p>{t.radarLastChecked}{" "}<time dateTime={new Date(radar.edition.fetchedAt).toISOString()}>
+                          {new Date(radar.edition.fetchedAt).toLocaleString(lang, { dateStyle: "short", timeStyle: "short" })}
+                        </time></p>
+                        {radar.status === "stale" && <p role="status" className="pt-2 text-amber-300">{t.radarSavedEdition}</p>}
+                      </div>
+                    )}
+
                     {/* Search Input for Radar */}
+                    {radar.edition && (
                     <div className="relative">
                       <Search
                         className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500"
@@ -711,15 +761,20 @@ const App: React.FC = () => {
                         }}
                       />
                     </div>
+                    )}
 
                     <div className="space-y-3 max-h-[700px] overflow-y-auto pr-2 custom-scrollbar">
-                      {isFetchingLatest ? (
-                        <div className="py-16 flex flex-col items-center justify-center gap-3 text-slate-500">
+                      {isFetchingLatest && !radar.edition ? (
+                        <div role="status" className="py-16 flex flex-col items-center justify-center gap-3 text-slate-500">
                           <Loader2 className="animate-spin text-blue-500" size={32} />
                           <span className="text-xs font-mono text-slate-400">
                             {t.loadingArticles}
                           </span>
                         </div>
+                      ) : !radar.edition ? (
+                        <p role="status" className="rounded-xl border border-slate-800 p-4 text-sm text-slate-300">
+                          {t.radarUnavailable}
+                        </p>
                       ) : filteredArticles.length === 0 ? (
                         <div className="text-center py-12 text-slate-500 italic">
                           {radarSearchQuery
@@ -889,13 +944,13 @@ const App: React.FC = () => {
                 </div>
 
                 <div className="bg-slate-900/20 border border-slate-800 rounded-3xl min-h-[500px]">
-                  <HistoryDashboard
+                  {historyStatus === "ready" ? <HistoryDashboard
                     history={history}
                     onImport={canSaveAuditFiles ? handleImportData : undefined}
                     lang={lang}
                     isLoggedIn={isLoggedIn}
                     githubToken={githubToken}
-                  />
+                  /> : historyNotice}
                 </div>
               </div>
             }
@@ -906,7 +961,7 @@ const App: React.FC = () => {
             element={
               <div className="space-y-8 animate-in fade-in duration-500">
                  <SEO
-                   title={`${t.tagsTitle || "Universo 3D"} - ${t.title}`}
+                   title={`${t.tagsMenu} - ${t.title}`}
                    description="Visualización 3D interactiva de los conceptos y banderas rojas detectados en el BOE."
                    canonicalPath="/tags"
                   keywords={[
@@ -917,7 +972,7 @@ const App: React.FC = () => {
                     "React Three Fiber",
                   ]}
                 />
-                <Tags3DCloud history={history} lang={lang} />
+                {historyStatus === "ready" ? <Tags3DCloud history={history} lang={lang} /> : historyNotice}
               </div>
             }
           />
@@ -932,11 +987,11 @@ const App: React.FC = () => {
                    canonicalPath="/related-tags"
                   keywords={["BOE", "Grafo", "3D", "Relaciones", "Datos"]}
                 />
-                <RelatedTags3D
+                {historyStatus === "ready" ? <RelatedTags3D
                   history={history}
                   lang={lang}
-                  isHistoryLoaded={isHistoryLoaded}
-                />
+                  isHistoryLoaded
+                /> : historyNotice}
               </div>
             }
           />
@@ -956,14 +1011,21 @@ const App: React.FC = () => {
                   onSave={canSaveAuditFiles ? savePublishedFiles : undefined}
                   lang={lang}
                   history={history}
-                  isHistoryLoaded={isHistoryLoaded}
+                  auditDataVersion={auditDataVersion}
+                  isCatalogLoading={historyStatus === "loading"}
                 />
               }
             />
           ))}
 
+          {AUDIT_TOPICS.map(topic => (
+            <Route key={topic.slug} path={topicPagePath(topic.slug)} element={historyStatus === "ready"
+              ? <AuditTopicPage topic={topic} lang={lang} history={history} />
+              : historyNotice} />
+          ))}
           <Route path="/privacy" element={<PrivacyPolicy t={t} />} />
         </Routes>
+        </Suspense>
 
         <footer className="mt-24 pt-12 border-t border-slate-800 text-center text-slate-500 text-sm">
           <p>&copy; 2026 Spanish BOE Transparency Auditor. {t.footerDesc}</p>

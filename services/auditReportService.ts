@@ -1,16 +1,38 @@
 /// <reference types="vite/client" />
-import type { AuditHistoryItem, ImportDataPayload } from "../types";
-import { selectAuditFiles } from "./auditCatalog.js";
+import type { AuditHistoryItem, AuditListing, ImportDataPayload, PublishedAudit } from "../types";
+import { boeIdPattern } from "./auditCatalog.js";
+import { auditDataPath, AUDIT_ARCHIVE_PATH, AUDIT_CATALOG_PATH } from "./auditDataPaths";
 
 export const canSaveAuditFiles = import.meta.env.DEV === true;
 
-export function getAuditHistory(): AuditHistoryItem[] {
-  if (typeof import.meta.env.DEV !== "boolean") return [];
-  const reports = import.meta.glob("../audited_reports/Audit_*.json", {
-    eager: true,
-    import: "default",
-  });
-  return selectAuditFiles(reports).map(({ filename, ...item }) => item);
+async function requestAuditData(url: string, signal?: AbortSignal) {
+  return fetch(url, { signal, headers: { Accept: 'application/json' }, cache: 'no-cache' });
+}
+
+export async function getAuditHistory(signal?: AbortSignal): Promise<AuditListing[]> {
+  const response = await requestAuditData(AUDIT_CATALOG_PATH, signal);
+  if (!response.ok) throw new Error(`Could not load the audit catalog (${response.status})`);
+  const data = await response.json();
+  if (!Array.isArray(data)) throw new Error('Invalid audit catalog');
+  return data;
+}
+
+export async function getAuditDetail(boeId: string, signal?: AbortSignal): Promise<PublishedAudit | null> {
+  if (!boeIdPattern.test(boeId)) return null;
+  const response = await requestAuditData(auditDataPath(boeId), signal);
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`Could not load the audit report (${response.status})`);
+  const data = await response.json();
+  if (data?.boeId !== boeId || !data.audit) throw new Error('Invalid audit report');
+  return data;
+}
+
+export async function getAuditArchive(): Promise<AuditHistoryItem[]> {
+  const response = await requestAuditData(AUDIT_ARCHIVE_PATH);
+  if (!response.ok) throw new Error(`Could not load the audit archive (${response.status})`);
+  const data = await response.json();
+  if (!Array.isArray(data)) throw new Error('Invalid audit archive');
+  return data;
 }
 
 export async function saveAuditFiles(data: ImportDataPayload): Promise<AuditHistoryItem[]> {
@@ -31,8 +53,8 @@ export async function saveAuditFiles(data: ImportDataPayload): Promise<AuditHist
   return (await response.json()).reports;
 }
 
-export function getFeaturedAudits(history: AuditHistoryItem[]): AuditHistoryItem[] {
-  const byDate = (a: AuditHistoryItem, b: AuditHistoryItem) =>
+export function getFeaturedAudits<T extends AuditListing>(history: T[]): T[] {
+  const byDate = (a: T, b: T) =>
     b.timestamp - a.timestamp || a.boeId.localeCompare(b.boeId);
   const seen = new Set<string>();
   const [latest, ...rest] = [...history].sort(byDate).filter(item => {

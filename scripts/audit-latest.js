@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 import { GoogleGenAI, Type } from "@google/genai";
 import { sendTweet } from './twitter-client.js';
 import { readAuditFiles, rebuildAuditIndex, writeAuditFile } from './audit-files.js';
+import { readBoePublication } from '../services/boePublication.js';
 import dotenv from 'dotenv';
 
 // Standard __dirname for ESM
@@ -271,6 +272,7 @@ async function run() {
           boe_id: item.id,
           timestamp: new Date().toISOString(),
           title: item.titulo,
+          ...readBoePublication(itemXml),
           report: audit,
           tweeted: tweeted
         };

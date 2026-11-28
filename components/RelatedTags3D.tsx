@@ -25,11 +25,11 @@ import {
   ChevronUp,
   Loader2
 } from 'lucide-react';
-import { AuditHistoryItem } from '../types';
+import { AuditListing } from '../types';
 import { translations, Language } from '../translations';
 
 export interface RelatedTags3DProps {
-  history: AuditHistoryItem[];
+  history: AuditListing[];
   lang: Language;
   isHistoryLoaded?: boolean;
 }
@@ -470,7 +470,8 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
         'flag' | 'tipologia' | 'comunidad' | 'other'
       >();
 
-      const audit = item.audit || {};
+      const audit = item.audit;
+      if (!audit) return;
       const score = typeof audit.nivel_transparencia === 'number' ? audit.nivel_transparencia : 50;
 
       if (audit.banderas_rojas && Array.isArray(audit.banderas_rojas)) {

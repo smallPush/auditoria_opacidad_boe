@@ -7,13 +7,6 @@ export interface BOEAuditIndexItem {
   fecha_auditoria: string;
 }
 
-export interface BOEArticle {
-  id: string;
-  title: string;
-  url: string;
-  category: string;
-}
-
 export interface BOEAuditResponse {
   nivel_transparencia: number;
   analisis_critico: string;
@@ -36,11 +29,33 @@ export interface ScrapedLaw {
   seccion: string;
 }
 
-export interface AuditHistoryItem {
+export interface AuditPublication {
+  publicationDate?: string;
+  department?: string;
+}
+
+export interface AuditListing extends AuditPublication {
   boeId: string;
   timestamp: number;
   title: string;
+  audit: Pick<BOEAuditResponse,
+    'nivel_transparencia' | 'resumen_ciudadano' | 'banderas_rojas' | 'comunidad_autonoma' | 'tipologia'>;
+}
+
+export interface AuditHistoryItem extends AuditListing {
   audit: BOEAuditResponse;
+}
+
+export type AuditRevisionSection = 'title' | 'score' | 'summary' | 'analysis' | 'findings' | 'impact' | 'classification';
+
+export interface AuditRevision {
+  timestamp: number;
+  sections: AuditRevisionSection[];
+  score?: { from: number; to: number };
+}
+
+export interface PublishedAudit extends AuditHistoryItem {
+  revisions: AuditRevision[];
 }
 
 export type AnalysisState =
@@ -50,5 +65,5 @@ export type AnalysisState =
 
 export type ImportDataPayload =
   | AuditHistoryItem[]
-  | { boeId: string; title?: string; timestamp?: number; audit: BOEAuditResponse }
-  | { boe_id: string; title?: string; timestamp?: string; report: BOEAuditResponse; tweeted?: boolean };
+  | (AuditPublication & { boeId: string; title?: string; timestamp?: number; audit: BOEAuditResponse })
+  | (AuditPublication & { boe_id: string; title?: string; timestamp?: string; report: BOEAuditResponse; tweeted?: boolean });
