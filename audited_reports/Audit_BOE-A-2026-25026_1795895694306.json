@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25026",
+  "title": "Real Decreto 1061/2026, de 26 de noviembre, por el que se regula la concesión directa de una subvención a la Comunidad Autónoma de Aragón para la financiación de inversiones en la provincia de Teruel que favorezcan la generación de actividad económica en dicha provincia.",
+  "timestamp": "2026-11-28T19:54:54.306Z",
+  "report": {
+    "nivel_transparencia": 4,
+    "analisis_critico": "El Real Decreto 1061/2026 perpetúa el uso de la 'concesión directa' (dedazo legal) bajo el pretexto de una excepcionalidad que, según el propio texto, se repite desde 1992. Aunque se justifica por la exclusión de Aragón del Fondo de Compensación Interterritorial, el mecanismo evita la concurrencia competitiva. La redacción del Artículo 4 es extremadamente laxa, permitiendo financiar desde infraestructuras hasta 'proyectos estratégicos' o 'recuperación de memoria democrática', lo que convierte al fondo en un cheque en blanco de 43 millones de euros con una trazabilidad difusa hasta que el gasto ya ha sido ejecutado.",
+    "resumen_ciudadano": "El Gobierno entrega 43 millones de euros directamente al Gobierno de Aragón para inversiones en Teruel sin que otras entidades o empresas puedan competir por esos fondos en igualdad de condiciones. Este fondo (FITE) busca compensar la despoblación y falta de infraestructuras, pero su gestión permite que el gobierno regional elija los proyectos con gran discrecionalidad y margen de modificación hasta el año 2029.",
+    "resumen_tweet": "🚨 ¡43M€ 'a dedo' para Teruel! El Gobierno usa la concesión directa para evitar el concurso público. Con categorías tan amplias que cabe casi cualquier gasto, la opacidad está servida hasta 2029. 🧐📉 #BOE #Opacidad #Transparencia #Teruel #FITE",
+    "banderas_red_flags": [
+      "Concesión directa sin concurrencia competitiva",
+      "Categorías de gasto excesivamente amplias y genéricas",
+      "Posibilidad de modificar o suprimir proyectos discrecionalmente",
+      "Justificación de excepcionalidad basada en una práctica recurrente desde 1992",
+      "Mecanismos de control interno (regional) sobre el control externo (estatal)"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Gobierno de la Comunidad Autónoma de Aragón (gestión discrecional)",
+        "Grandes contratistas de infraestructuras y servicios",
+        "Administraciones locales seleccionadas por el gobierno regional"
+      ],
+      "perdedores": [
+        "Pequeñas empresas y startups (sin acceso a concurso público nacional)",
+        "Contribuyentes (por falta de auditoría previa sobre la eficiencia del gasto)",
+        "Otras provincias españolas con retos demográficos similares pero sin fondos ad hoc"
+      ]
+    },
+    "comunidad_autonoma": "Aragón",
+    "tipologia": "Subvención de Concesión Directa / Desarrollo Territorial",
+    "banderas_rojas": [
+      "Concesión directa sin concurrencia competitiva",
+      "Categorías de gasto excesivamente amplias y genéricas",
+      "Posibilidad de modificar o suprimir proyectos discrecionalmente",
+      "Justificación de excepcionalidad basada en una práctica recurrente desde 1992",
+      "Mecanismos de control interno (regional) sobre el control externo (estatal)"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
