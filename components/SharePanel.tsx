@@ -10,12 +10,12 @@ interface Props {
   url: string;
   lang: Language;
   xText?: string;
+  editorial?: boolean;
 }
 
-const actionClass = "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-2 text-sm font-semibold text-slate-100 transition-colors hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400";
-
-export default function SharePanel({ label, title, text, url, lang, xText }: Props) {
+export default function SharePanel({ label, title, text, url, lang, xText, editorial = false }: Props) {
   const t = translations[lang];
+  const actionClass = editorial ? "home-button" : "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-2 text-sm font-semibold text-slate-100 transition-colors hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400";
   const [feedback, setFeedback] = useState<{ url: string; message: string; manual?: string }>();
   const manualField = useRef<HTMLTextAreaElement>(null);
   const currentFeedback = feedback?.url === url ? feedback : undefined;
@@ -55,14 +55,14 @@ export default function SharePanel({ label, title, text, url, lang, xText }: Pro
   };
 
   return (
-    <details className="group rounded-xl border border-slate-800 bg-slate-900/70 text-left">
-      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-blue-300 hover:bg-slate-800/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 [&::-webkit-details-marker]:hidden">
+    <details className={editorial ? "home-share group" : "group rounded-xl border border-slate-800 bg-slate-900/70 text-left"}>
+      <summary className={editorial ? "home-text-action" : "flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-blue-300 hover:bg-slate-800/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 [&::-webkit-details-marker]:hidden"}>
         <Share2 size={16} aria-hidden="true" />
         {label}
         <ChevronDown size={16} className="ml-auto group-open:rotate-180" aria-hidden="true" />
       </summary>
-      <div className="space-y-3 border-t border-slate-800 px-4 py-4">
-        <p className="whitespace-pre-line text-sm leading-relaxed text-slate-300">{text}</p>
+      <div className={editorial ? "home-share-body space-y-3" : "space-y-3 border-t border-slate-800 px-4 py-4"}>
+        <p className={editorial ? "whitespace-pre-line text-sm leading-relaxed" : "whitespace-pre-line text-sm leading-relaxed text-slate-300"}>{text}</p>
         <div className="flex flex-wrap gap-2">
           <button type="button" className={actionClass} onClick={() => handleCopy(url, t.linkCopied)}>
             <Link2 size={16} aria-hidden="true" /> {t.copyDirectLink}
@@ -84,10 +84,10 @@ export default function SharePanel({ label, title, text, url, lang, xText }: Pro
             </button>
           )}
         </div>
-        <p role="status" className={currentFeedback ? "text-sm text-slate-300" : "sr-only"}>{currentFeedback?.message}</p>
+        <p role="status" className={currentFeedback ? (editorial ? "text-sm" : "text-sm text-slate-300") : "sr-only"}>{currentFeedback?.message}</p>
         {manual && (
           <textarea ref={manualField} readOnly value={manual} rows={3} aria-label={t.shareCopyManually}
-            className="w-full rounded-lg border border-slate-700 bg-slate-950 p-2 text-sm text-white" />
+            className={editorial ? "w-full text-sm" : "w-full rounded-lg border border-slate-700 bg-slate-950 p-2 text-sm text-white"} />
         )}
       </div>
     </details>

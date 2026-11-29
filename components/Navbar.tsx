@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { Zap, History, Globe, LogOut, ShieldCheck, Menu, X, User, Box, Share2 } from 'lucide-react';
+import React, { useRef, useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { Zap, History, Globe, LogOut, ShieldCheck, Menu, X, Box, Share2 } from 'lucide-react';
 import { Language, Translations } from '../translations';
 
 interface NavbarProps {
@@ -12,7 +12,60 @@ interface NavbarProps {
     handleLogout: () => void;
     setShowLogin: (show: boolean) => void;
     t: Translations;
+    editorial?: boolean;
     currentView: 'home' | 'history' | 'audit' | 'tags' | 'related-tags';
+}
+
+function HomeNavbar({ resetState, lang, toggleLang, isLoggedIn, userApiKey, handleLogout, setShowLogin, t }: NavbarProps) {
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const menuButton = useRef<HTMLButtonElement>(null);
+    const links = [
+        { path: '/', label: t.home },
+        { path: '/history', label: t.historyMenu },
+        { path: '/related-tags', label: t.networkMenu },
+        { path: '/privacy', label: t.privacyPolicy },
+    ];
+    const closeNavigation = () => {
+        resetState();
+        setIsMenuOpen(false);
+    };
+    const languageButton = <button type="button" className="home-language" onClick={toggleLang} aria-label={t.homeChangeLanguage}>
+        {lang === 'es' ? 'EN' : 'ES'}
+    </button>;
+
+    return (
+        <header className="home-nav">
+            <nav className="home-shell home-nav-layout" aria-label={t.homeNavigation} onKeyDown={event => {
+                if (event.key === 'Escape' && isMenuOpen) {
+                    setIsMenuOpen(false);
+                    menuButton.current?.focus();
+                }
+            }}>
+                <Link className="home-wordmark" to="/" onClick={closeNavigation}>Radar <span>BOE</span></Link>
+                <div className="home-mobile-language">{languageButton}</div>
+                <button type="button" className="home-menu-toggle" ref={menuButton} onClick={() => setIsMenuOpen(open => !open)}
+                    aria-expanded={isMenuOpen} aria-controls="home-menu" aria-label={t.homeMenu}>
+                    {isMenuOpen ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
+                </button>
+                <div className="home-menu" id="home-menu" data-expanded={isMenuOpen}>
+                    <ul>
+                        {links.map(({ path, label }) => (
+                            <li key={path}>
+                                <Link to={path} onClick={closeNavigation} aria-current={path === '/' ? 'page' : undefined}>{label}</Link>
+                            </li>
+                        ))}
+                    </ul>
+                    <div className="home-desktop-language">{languageButton}</div>
+                    <div className="home-session">
+                        {userApiKey && !isLoggedIn && <span>{t.homeApiKeyActive}</span>}
+                        {isLoggedIn || userApiKey
+                            ? <button type="button" onClick={handleLogout}>{t.logoutBtn}</button>
+                            : <button type="button" onClick={() => setShowLogin(true)}>{t.homeSession}</button>}
+                    </div>
+                </div>
+            </nav>
+        </header>
+    );
 }
 
 const Navbar: React.FC<NavbarProps> = ({
@@ -208,4 +261,6 @@ const Navbar: React.FC<NavbarProps> = ({
     );
 };
 
-export default Navbar;
+export default function SiteNavbar(props: NavbarProps) {
+    return props.editorial ? <HomeNavbar {...props} /> : <Navbar {...props} />;
+}
