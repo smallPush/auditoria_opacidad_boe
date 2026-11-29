@@ -648,54 +648,59 @@ const App: React.FC = () => {
                   </div>
                 </section>
 
-                {/* SECTION 2: CONTENT GRID */}
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-                  {/* Left Column: Exploration (Narrower) */}
-                  <div className="lg:col-span-4 space-y-6">
-                    <div className="bg-slate-900/50 backdrop-blur-md border border-slate-800 p-6 rounded-3xl shadow-2xl h-full">
-                      <p className="text-sm font-bold text-slate-500 uppercase tracking-widest mb-6 text-center">
+                {/* SECTION 2: EXPLORATION AND LATEST RADAR */}
+                <div className="w-full max-w-4xl mx-auto space-y-8">
+                  <section aria-labelledby="explore-opacity-title">
+                    <div className="bg-slate-900/50 backdrop-blur-md border border-slate-800 p-4 sm:p-5 rounded-2xl">
+                      <h2 id="explore-opacity-title" className="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">
                         {t.exploreByOpacity}
-                      </p>
-                      <div className="grid grid-cols-1 gap-4">
+                      </h2>
+                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                         <button
+                          type="button"
                           onClick={() => navigate("/history?min=0&max=33")}
-                          className="flex items-center justify-between p-4 rounded-xl bg-red-900/10 border border-red-900/20 hover:bg-red-900/20 transition-all group"
+                          className="flex items-center justify-between gap-3 p-4 rounded-xl bg-red-900/10 border border-red-900/20 hover:bg-red-900/20 transition-all group text-left"
                         >
                           <span className="text-sm font-bold text-red-400">
-                            {t.opacityCritical} (0-33%)
+                            {t.opacityCritical}
+                            <span className="block mt-1 text-xs font-normal text-slate-400">0–33%</span>
                           </span>
-                          <span className="text-sm font-black text-red-500/70 font-mono uppercase tracking-tighter group-hover:text-red-400">
+                          <span className="text-xl font-bold text-red-400 font-mono tabular-nums">
                             {opacityCounts.critical}
                           </span>
                         </button>
                         <button
+                          type="button"
                           onClick={() => navigate("/history?min=34&max=66")}
-                          className="flex items-center justify-between p-4 rounded-xl bg-amber-900/10 border border-amber-900/20 hover:bg-amber-900/20 transition-all group"
+                          className="flex items-center justify-between gap-3 p-4 rounded-xl bg-amber-900/10 border border-amber-900/20 hover:bg-amber-900/20 transition-all group text-left"
                         >
                           <span className="text-sm font-bold text-amber-400">
-                            {t.opacityWarning} (34-66%)
+                            {t.opacityWarning}
+                            <span className="block mt-1 text-xs font-normal text-slate-400">34–66%</span>
                           </span>
-                          <span className="text-sm font-black text-amber-500/70 font-mono uppercase tracking-tighter group-hover:text-amber-400">
+                          <span className="text-xl font-bold text-amber-400 font-mono tabular-nums">
                             {opacityCounts.warning}
                           </span>
                         </button>
                         <button
+                          type="button"
                           onClick={() => navigate("/history?min=67&max=100")}
-                          className="flex items-center justify-between p-4 rounded-xl bg-emerald-900/10 border border-emerald-900/20 hover:bg-emerald-600/10 transition-all group"
+                          className="flex items-center justify-between gap-3 p-4 rounded-xl bg-emerald-900/10 border border-emerald-900/20 hover:bg-emerald-600/10 transition-all group text-left"
                         >
                           <span className="text-sm font-bold text-emerald-400">
-                            {t.opacityTransparent} (67-100%)
+                            {t.opacityTransparent}
+                            <span className="block mt-1 text-xs font-normal text-slate-400">67–100%</span>
                           </span>
-                          <span className="text-sm font-black text-emerald-500/70 font-mono uppercase tracking-tighter group-hover:text-emerald-400">
+                          <span className="text-xl font-bold text-emerald-400 font-mono tabular-nums">
                             {opacityCounts.transparent}
                           </span>
                         </button>
                       </div>
                     </div>
-                  </div>
+                  </section>
 
-                  {/* Right Column: Latest Radar (Wider) */}
-                  <div className="lg:col-span-8 space-y-6">
+                  {/* Latest radar follows the compact exploration controls. */}
+                  <div className="space-y-6">
                     <div className="flex items-center justify-between border-b border-slate-800 pb-4">
                       <div>
                         <h2 className="text-2xl font-bold flex items-center gap-2 text-white">
