@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25029",
+  "title": "Real Decreto 1074/2026, de 26 de noviembre, por el que se regula el procedimiento de reconocimiento académico y profesional de las titulaciones universitarias oficiales obtenidas en sistemas universitarios extranjeros.",
+  "timestamp": "2026-11-29T07:13:17.286Z",
+  "publicationDate": "2026-11-28",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 4,
+    "analisis_critico": "El Real Decreto 1074/2026 intenta solventar un colapso administrativo histórico mediante la centralización en la nueva Oficina Nacional (ONR-NARIC) y el uso de inteligencia artificial. Se detecta una opacidad significativa en el desglose presupuestario para la 'robotización' mencionada. La norma prioriza la 'necesidad del mercado laboral' sobre la garantía de un proceso humano individualizado, delegando en algoritmos la validación de derechos académicos. Además, el texto reconoce implícitamente el fracaso de planes de choque previos al citar un 'stock considerable de solicitudes no resueltas' que aún asfixia el sistema.",
+    "resumen_ciudadano": "Se crea una nueva oficina central y se implementará inteligencia artificial para acelerar la homologación de títulos universitarios extranjeros en España. El objetivo es cubrir la falta de profesionales en sectores clave, agilizando trámites que actualmente tardan años, aunque se pierde detalle sobre quién controlará los algoritmos de decisión.",
+    "resumen_tweet": "🚨 Nuevo sistema de homologaciones en el #BOE. Se crea la ONR-NARIC y se usará IA para limpiar el colapso de títulos extranjeros 🤖 ¿Justicia algorítmica o eficiencia? Mucha tecnología pero sin presupuesto detallado. #Opacidad #Transparencia #España",
+    "banderas_red_flags": [
+      "Automatización de resoluciones mediante IA sin protocolos de auditoría pública",
+      "Falta de memoria económica detallada para la nueva infraestructura tecnológica",
+      "Reconocimiento de ineficacia estructural previa (stock acumulado de expedientes)",
+      "Discrecionalidad en los 'acuerdos de reconocimiento recíproco' con otros países"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Empresas de servicios (necesidad de mano de obra cualificada)",
+        "Consultoras tecnológicas (implementación de IA y robotización)",
+        "Administración Central (concentración de competencias)"
+      ],
+      "perdedores": [
+        "Solicitantes de países sin convenios de reciprocidad",
+        "Cuerpos técnicos de evaluación humana (sustituidos por procesos automatizados)",
+        "Transparencia presupuestaria (gastos de implementación no detallados)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Administrativa / Educativa",
+    "banderas_rojas": [
+      "Automatización de resoluciones mediante IA sin protocolos de auditoría pública",
+      "Falta de memoria económica detallada para la nueva infraestructura tecnológica",
+      "Reconocimiento de ineficacia estructural previa (stock acumulado de expedientes)",
+      "Discrecionalidad en los 'acuerdos de reconocimiento recíproco' con otros países"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
