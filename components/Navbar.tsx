@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Zap, History, Globe, LogOut, ShieldCheck, Menu, X, User, Box, Share2 } from 'lucide-react';
+import { Zap, History, Globe, LogOut, ShieldCheck, Menu, X, Box, Share2, Radar } from 'lucide-react';
 import { Language, Translations } from '../translations';
 
 interface NavbarProps {
@@ -36,34 +36,32 @@ const Navbar: React.FC<NavbarProps> = ({
     };
 
     return (
-        <nav className="fixed top-0 left-0 right-0 z-[100] bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/50">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav className="fixed top-0 left-0 right-0 z-[100] bg-canvas border-b border-line">
+            <div className="max-w-6xl mx-auto px-5 sm:px-8">
                 <div className="flex items-center justify-between h-20">
                     {/* Logo & Badge */}
                     <div className="flex items-center gap-4">
-                        <div className="flex items-center gap-2 group cursor-pointer" onClick={() => handleNavClick('/')}>
-                            <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-900/20 group-hover:scale-110 transition-transform">
-                                <ShieldCheck className="text-white" size={24} />
+                        <button type="button" className="flex items-center gap-2.5 text-left" onClick={() => handleNavClick('/')} aria-label="Radar BOE">
+                            <Radar className="text-accent" size={30} strokeWidth={1.5} aria-hidden="true" />
+                            <div>
+                                <span className="block font-editorial text-2xl text-ink leading-none">Radar <span className="text-accent">BOE</span></span>
+                                <span className="hidden xl:block mt-1.5 text-xs text-muted">{lang === 'es' ? 'Observatorio ciudadano' : 'Civic observatory'}</span>
                             </div>
-                            <div className="hidden sm:block">
-                                <h1 className="text-lg font-black text-white leading-none">Civic Auditor</h1>
-                                <p className="text-[10px] font-bold text-blue-400 tracking-tighter uppercase">Agent #0412</p>
-                            </div>
-                        </div>
+                        </button>
                     </div>
 
                     {/* Desktop Navigation */}
-                    <div className="hidden md:flex items-center gap-1 bg-slate-900/50 p-1 rounded-xl border border-slate-800">
+                    <div className="hidden lg:flex items-center gap-1">
                         <button
                             onClick={() => handleNavClick('/')}
-                            className={`px-5 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${currentView === 'home' ? 'bg-blue-600 text-white shadow-lg shadow-blue-900/40' : 'text-slate-400 hover:text-white hover:bg-slate-800'}`}
+                            className={`px-3 py-2 border-b-2 rounded-none text-sm font-medium transition-colors flex items-center gap-2 ${currentView === 'home' ? 'border-accent text-accent' : 'border-transparent text-muted hover:text-accent hover:border-line'}`}
                         >
                             <Zap size={16} />
                             {t.home}
                         </button>
                         <button
                             onClick={() => handleNavClick('/history')}
-                            className={`px-5 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${currentView === 'history' ? 'bg-purple-600 text-white shadow-lg shadow-purple-900/40' : 'text-slate-400 hover:text-white hover:bg-slate-800'}`}
+                            className={`px-3 py-2 border-b-2 rounded-none text-sm font-medium transition-colors flex items-center gap-2 ${currentView === 'history' ? 'border-accent text-accent' : 'border-transparent text-muted hover:text-accent hover:border-line'}`}
                         >
                             <History size={16} />
                             {t.historyMenu}
@@ -71,7 +69,7 @@ const Navbar: React.FC<NavbarProps> = ({
 
                         <button
                             onClick={() => handleNavClick('/related-tags')}
-                            className={`px-5 py-2 rounded-lg text-sm font-bold transition-all flex items-center gap-2 ${currentView === 'related-tags' ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-900/40' : 'text-slate-400 hover:text-white hover:bg-slate-800'}`}
+                            className={`px-3 py-2 border-b-2 rounded-none text-sm font-medium transition-colors flex items-center gap-2 ${currentView === 'related-tags' ? 'border-accent text-accent' : 'border-transparent text-muted hover:text-accent hover:border-line'}`}
                         >
                             <Share2 size={16} />
                             {t.networkMenu}
@@ -79,7 +77,7 @@ const Navbar: React.FC<NavbarProps> = ({
 
                         <button
                             onClick={() => handleNavClick('/privacy')}
-                            className="px-5 py-2 rounded-lg text-sm font-bold text-slate-400 hover:text-white hover:bg-slate-800 transition-all flex items-center gap-2"
+                            className="px-3 py-2 border-b-2 border-transparent text-sm font-medium text-muted hover:text-accent hover:border-line transition-all flex items-center gap-2"
                         >
                             <ShieldCheck size={16} />
                             {t.privacyPolicy}
@@ -87,17 +85,17 @@ const Navbar: React.FC<NavbarProps> = ({
                     </div>
 
                     {/* Desktop Actions */}
-                    <div className="hidden md:flex items-center gap-3">
+                    <div className="hidden lg:flex items-center gap-3">
                         <button
                             onClick={toggleLang}
-                            className="bg-slate-900 border border-slate-700 w-10 h-10 rounded-xl flex items-center justify-center hover:bg-slate-800 transition-all text-blue-400"
+                            className="bg-paper border border-line w-10 h-10 rounded-md flex items-center justify-center hover:bg-surface transition-all text-accent"
                             title={lang.toUpperCase()}
                         >
                             <Globe size={18} />
                         </button>
 
                         {userApiKey && !isLoggedIn && (
-                            <div className="bg-emerald-900/20 border border-emerald-900/30 px-3 py-2 rounded-xl flex items-center gap-2 text-[10px] font-bold text-emerald-400">
+                            <div className="bg-success/10 border border-success/30 px-3 py-2 rounded-md flex items-center gap-2 text-xs font-semibold text-success">
                                 <Box size={14} />
                                 <span>CUSTOM API KEY</span>
                             </div>
@@ -106,7 +104,7 @@ const Navbar: React.FC<NavbarProps> = ({
                         {isLoggedIn || userApiKey ? (
                             <button
                                 onClick={handleLogout}
-                                className="bg-red-900/10 border border-red-900/30 px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-red-900/20 transition-all text-sm font-bold text-red-400"
+                                className="bg-danger/10 border border-danger/30 px-4 py-2 rounded-md flex items-center gap-2 hover:bg-danger/10 transition-all text-sm font-semibold text-danger"
                             >
                                 <LogOut size={16} />
                                 <span className="hidden lg:inline">{t.logoutBtn}</span>
@@ -114,7 +112,7 @@ const Navbar: React.FC<NavbarProps> = ({
                         ) : (
                             <button
                                 onClick={() => setShowLogin(true)}
-                                className="bg-blue-600 hover:bg-blue-500 px-5 py-2 rounded-xl flex items-center gap-2 transition-all text-sm font-bold text-white shadow-lg shadow-blue-900/20"
+                                className="border border-line hover:border-accent px-3 py-2 rounded-sm flex items-center gap-2 transition-colors text-sm font-medium text-ink"
                             >
                                 <ShieldCheck size={16} />
                                 {t.loginTitle}
@@ -123,16 +121,19 @@ const Navbar: React.FC<NavbarProps> = ({
                     </div>
 
                     {/* Mobile menu button */}
-                    <div className="md:hidden flex items-center gap-2">
+                    <div className="lg:hidden flex items-center gap-2">
                         <button
                             onClick={toggleLang}
-                            className="bg-slate-900 border border-slate-700 w-10 h-10 rounded-xl flex items-center justify-center text-blue-400"
+                            className="bg-paper border border-line w-10 h-10 rounded-md flex items-center justify-center text-accent"
+                            aria-label={lang === 'es' ? 'Cambiar idioma' : 'Switch language'}
                         >
-                            <span className="text-xs font-black">{lang.toUpperCase()}</span>
+                            <span className="text-xs font-semibold">{lang.toUpperCase()}</span>
                         </button>
                         <button
                             onClick={() => setIsMenuOpen(!isMenuOpen)}
-                            className="p-2 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+                            className="p-2 rounded-md text-muted hover:text-ink hover:bg-surface transition-colors"
+                            aria-label={lang === 'es' ? 'Menú de navegación' : 'Navigation menu'}
+                            aria-expanded={isMenuOpen}
                         >
                             {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
                         </button>
@@ -142,18 +143,18 @@ const Navbar: React.FC<NavbarProps> = ({
 
             {/* Mobile Menu */}
             {isMenuOpen && (
-                <div className="md:hidden bg-slate-950 border-b border-slate-800 animate-in slide-in-from-top duration-300">
+                <div className="lg:hidden bg-canvas border-b border-line animate-in slide-in-from-top duration-300">
                     <div className="px-4 pt-2 pb-6 space-y-3">
                         <button
                             onClick={() => handleNavClick('/')}
-                            className={`w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 ${currentView === 'home' ? 'bg-blue-600/10 text-blue-400 border border-blue-600/20' : 'text-slate-400'}`}
+                            className={`w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 ${currentView === 'home' ? 'bg-accent/10 text-accent border border-accent/20' : 'text-muted'}`}
                         >
                             <Zap size={20} />
                             {t.home}
                         </button>
                         <button
                             onClick={() => handleNavClick('/history')}
-                            className={`w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 ${currentView === 'history' ? 'bg-purple-600/10 text-purple-400 border border-purple-600/20' : 'text-slate-400'}`}
+                            className={`w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 ${currentView === 'history' ? 'bg-accent/10 text-accent border border-accent/20' : 'text-muted'}`}
                         >
                             <History size={20} />
                             {t.historyMenu}
@@ -161,7 +162,7 @@ const Navbar: React.FC<NavbarProps> = ({
 
                         <button
                             onClick={() => handleNavClick('/related-tags')}
-                            className={`w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 ${currentView === 'related-tags' ? 'bg-indigo-600/10 text-indigo-400 border border-indigo-600/20' : 'text-slate-400'}`}
+                            className={`w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 ${currentView === 'related-tags' ? 'bg-accent/10 text-accent border border-accent/20' : 'text-muted'}`}
                         >
                             <Share2 size={20} />
                             {t.networkMenuMobile}
@@ -169,15 +170,15 @@ const Navbar: React.FC<NavbarProps> = ({
 
                         <button
                             onClick={() => handleNavClick('/privacy')}
-                            className="w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 text-slate-400"
+                            className="w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 text-muted"
                         >
                             <ShieldCheck size={20} />
                             {t.privacyPolicy}
                         </button>
 
-                        <div className="pt-4 border-t border-slate-800/50 space-y-3">
+                        <div className="pt-4 border-t border-line space-y-3">
                             {userApiKey && !isLoggedIn && (
-                                <div className="w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 text-emerald-400 bg-emerald-900/10 border border-emerald-900/20">
+                                <div className="w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 text-success bg-success/10 border border-success/20">
                                     <Box size={20} />
                                     <span>CUSTOM API KEY ACTIVE</span>
                                 </div>
@@ -186,7 +187,7 @@ const Navbar: React.FC<NavbarProps> = ({
                             {isLoggedIn || userApiKey ? (
                                 <button
                                     onClick={() => { handleLogout(); setIsMenuOpen(false); }}
-                                    className="w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 text-red-400 bg-red-900/10"
+                                    className="w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 text-danger bg-danger/10"
                                 >
                                     <LogOut size={20} />
                                     {t.logoutBtn}
@@ -194,7 +195,7 @@ const Navbar: React.FC<NavbarProps> = ({
                             ) : (
                                 <button
                                     onClick={() => { setShowLogin(true); setIsMenuOpen(false); }}
-                                    className="w-full p-4 rounded-2xl text-left font-bold flex items-center gap-3 text-white bg-blue-600 shadow-xl shadow-blue-900/20"
+                                    className="w-full p-4 rounded-md text-left font-semibold flex items-center gap-3 text-on-accent bg-accent"
                                 >
                                     <ShieldCheck size={20} />
                                     {t.loginTitle}

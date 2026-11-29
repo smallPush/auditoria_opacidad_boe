@@ -26,24 +26,24 @@ export default function AuditCorrections({ report, lang }: { report: PublishedAu
     title: `[${report.boeId}] ${t.reportAuditError}`,
     body: `**${t.auditPageTitle}** ${reportUrl}\n**${t.auditRevision}** ${reportDate}\n**${t.auditSection}** ${sectionLabel}\n\n${t.describeAuditError}\n`,
   });
-  const detailsClass = 'rounded-xl border border-slate-800 bg-slate-900/60 px-4 py-3';
+  const detailsClass = 'rounded-md border border-line bg-paper px-4 py-3';
 
   return (
     <div className="grid gap-3 sm:grid-cols-2">
       <details className={detailsClass}>
-        <summary className="cursor-pointer text-sm font-bold text-slate-200">
-          <Flag size={15} aria-hidden="true" className="mr-2 inline text-blue-300" />{t.reportAuditError}
+        <summary className="cursor-pointer text-sm font-semibold text-ink">
+          <Flag size={15} aria-hidden="true" className="mr-2 inline text-accent" />{t.reportAuditError}
         </summary>
-        <div className="mt-3 space-y-3 text-sm text-slate-300">
+        <div className="mt-3 space-y-3 text-sm text-ink">
           <label htmlFor={sectionId} className="block font-semibold">{t.auditSection}</label>
           <select id={sectionId} value={section} onChange={event => setSection(event.target.value as typeof section)}
-            className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2">
+            className="block w-full rounded-lg border border-line bg-canvas px-3 py-2">
             <option value="general">{t.auditGeneralSection}</option>
             {Object.entries(labels).map(([value, label]) => <option value={value} key={value}>{label}</option>)}
           </select>
           <p className="text-xs">{t.auditErrorGithubNote}</p>
           <a href={`https://github.com/${GITHUB_REPO}/issues/new?${draft}`} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-slate-800 px-3 py-2 font-semibold text-blue-300 hover:bg-slate-700">
+            className="inline-flex items-center gap-2 rounded-lg bg-surface px-3 py-2 font-semibold text-accent hover:bg-line">
             {t.openAuditErrorDraft} <ExternalLink size={14} aria-hidden="true" />
           </a>
         </div>
@@ -51,13 +51,13 @@ export default function AuditCorrections({ report, lang }: { report: PublishedAu
 
       {revisions.length > 0 && (
         <details className={detailsClass}>
-          <summary className="cursor-pointer text-sm font-bold text-slate-200">
-            <History size={15} aria-hidden="true" className="mr-2 inline text-blue-300" />{t.auditRevisionHistory}
+          <summary className="cursor-pointer text-sm font-semibold text-ink">
+            <History size={15} aria-hidden="true" className="mr-2 inline text-accent" />{t.auditRevisionHistory}
           </summary>
-          <ul className="mt-3 space-y-3 text-sm text-slate-300">
+          <ul className="mt-3 space-y-3 text-sm text-ink">
             {revisions.map(revision => (
-              <li key={revision.timestamp} className="border-t border-slate-800 pt-3">
-                <time dateTime={new Date(revision.timestamp).toISOString()} className="font-semibold text-slate-100">
+              <li key={revision.timestamp} className="border-t border-line pt-3">
+                <time dateTime={new Date(revision.timestamp).toISOString()} className="font-semibold text-ink">
                   {new Date(revision.timestamp).toLocaleString(lang, { dateStyle: 'medium', timeStyle: 'short' })}
                 </time>
                 <ul className="mt-1 list-inside list-disc">

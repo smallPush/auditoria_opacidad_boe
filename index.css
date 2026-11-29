@@ -1,3 +1,65 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --color-canvas: 245 242 235;
+    --color-paper: 255 253 250;
+    --color-surface: 235 230 220;
+    --color-ink: 37 43 50;
+    --color-muted: 93 100 107;
+    --color-line: 217 211 200;
+    --color-accent: 156 66 43;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+
+  h1, h2 {
+    @apply font-editorial;
+    text-wrap: balance;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  button, a, input, select, textarea, summary {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent;
+  }
+
+  input, textarea, select {
+    accent-color: rgb(var(--color-accent));
+  }
+
+  ::selection {
+    background: rgb(var(--color-accent) / 0.18);
+  }
+}
+
+@layer components {
+  .editorial-heading {
+    @apply font-editorial font-medium tracking-tight text-ink;
+  }
+
+  .section-label {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.14em] text-muted;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 5px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: rgb(var(--color-canvas)); }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: rgb(var(--color-line)); border-radius: 2px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgb(var(--color-muted)); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

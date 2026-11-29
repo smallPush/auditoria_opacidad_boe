@@ -12,7 +12,7 @@ interface Props {
   xText?: string;
 }
 
-const actionClass = "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-slate-700 bg-slate-800/70 px-3 py-2 text-sm font-semibold text-slate-100 transition-colors hover:bg-slate-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400";
+const actionClass = "inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-line bg-surface px-3 py-2 text-sm font-semibold text-ink transition-colors hover:bg-line focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent";
 
 export default function SharePanel({ label, title, text, url, lang, xText }: Props) {
   const t = translations[lang];
@@ -55,14 +55,14 @@ export default function SharePanel({ label, title, text, url, lang, xText }: Pro
   };
 
   return (
-    <details className="group rounded-xl border border-slate-800 bg-slate-900/70 text-left">
-      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-blue-300 hover:bg-slate-800/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 [&::-webkit-details-marker]:hidden">
+    <details className="group rounded-md border border-line bg-paper text-left">
+      <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-md px-4 py-3 text-sm font-semibold text-accent hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
         <Share2 size={16} aria-hidden="true" />
         {label}
         <ChevronDown size={16} className="ml-auto group-open:rotate-180" aria-hidden="true" />
       </summary>
-      <div className="space-y-3 border-t border-slate-800 px-4 py-4">
-        <p className="whitespace-pre-line text-sm leading-relaxed text-slate-300">{text}</p>
+      <div className="space-y-3 border-t border-line px-4 py-4">
+        <p className="whitespace-pre-line text-sm leading-relaxed text-ink">{text}</p>
         <div className="flex flex-wrap gap-2">
           <button type="button" className={actionClass} onClick={() => handleCopy(url, t.linkCopied)}>
             <Link2 size={16} aria-hidden="true" /> {t.copyDirectLink}
@@ -84,10 +84,10 @@ export default function SharePanel({ label, title, text, url, lang, xText }: Pro
             </button>
           )}
         </div>
-        <p role="status" className={currentFeedback ? "text-sm text-slate-300" : "sr-only"}>{currentFeedback?.message}</p>
+        <p role="status" className={currentFeedback ? "text-sm text-ink" : "sr-only"}>{currentFeedback?.message}</p>
         {manual && (
           <textarea ref={manualField} readOnly value={manual} rows={3} aria-label={t.shareCopyManually}
-            className="w-full rounded-lg border border-slate-700 bg-slate-950 p-2 text-sm text-white" />
+            className="w-full rounded-lg border border-line bg-canvas p-2 text-sm text-ink" />
         )}
       </div>
     </details>

@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Text, OrbitControls, Float, Stars } from '@react-three/drei';
+import { Text, OrbitControls, Float } from '@react-three/drei';
 import * as THREE from 'three';
 import { useNavigate } from 'react-router-dom';
 import { Search } from 'lucide-react';
@@ -29,7 +29,7 @@ const Tag = ({ text, count, position, onClick }: { text: string; count: number; 
       <Text
         position={position}
         fontSize={hovered ? 0.8 : 0.5}
-        color={hovered ? "#60a5fa" : "#94a3b8"}
+        color={hovered ? "#9C422B" : "#5D646B"}
         anchorX="center"
         anchorY="middle"
         onPointerOver={() => { document.body.style.cursor = 'pointer'; setHovered(true); }}
@@ -136,32 +136,32 @@ const Tags3DCloud: React.FC<Tags3DCloudProps> = ({ history, lang }) => {
 
   if (uniqueTags.length === 0) {
      return (
-        <div className="h-[600px] flex items-center justify-center text-slate-500">
+        <div className="h-[600px] flex items-center justify-center text-muted">
             {t.notEnoughDataTags}
         </div>
      )
   }
 
   return (
-    <div className="h-[80vh] w-full bg-slate-900/20 rounded-3xl border border-slate-800 overflow-hidden relative">
-      <div className="absolute top-4 left-4 z-10 bg-slate-900/80 p-4 rounded-xl backdrop-blur-md border border-slate-700 w-64 space-y-4">
+    <div className="h-[80vh] w-full bg-paper rounded-md border border-line overflow-hidden relative">
+      <div className="absolute top-4 left-4 z-10 bg-paper p-4 rounded-md border border-line w-64 space-y-4">
         <div>
-          <h3 className="text-xl font-bold text-white mb-1">{t.opacityUniverseTitle}</h3>
-          <p className="text-xs text-slate-400">{t.opacityUniverseSubtitle}</p>
+          <h3 className="text-xl font-semibold text-ink mb-1">{t.opacityUniverseTitle}</h3>
+          <p className="text-xs text-muted">{t.opacityUniverseSubtitle}</p>
         </div>
         
         <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" size={14} />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-muted" size={14} />
           <input 
             type="text" 
             placeholder={t.filterTagsPlaceholder} 
-            className="w-full bg-slate-950 border border-slate-700 rounded-lg py-2 pl-9 pr-3 text-xs text-white focus:border-blue-500 outline-none"
+            className="w-full bg-canvas border border-line rounded-lg py-2 pl-9 pr-3 text-xs text-ink focus:border-accent outline-none"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
         </div>
 
-        <p className="text-[10px] text-slate-500">
+        <p className="text-xs text-muted">
           {t.showingTagsCount(filteredTags.length, uniqueTags.length)}
           <br/>
           {t.controlsHint3d}
@@ -169,11 +169,10 @@ const Tags3DCloud: React.FC<Tags3DCloudProps> = ({ history, lang }) => {
       </div>
       
       <Canvas dpr={[1, 2]} camera={{ position: [0, 0, 20], fov: 60 }}>
-        <fog attach="fog" args={['#020617', 0, 40]} />
+        <color attach="background" args={['#F5F2EB']} />
+        <fog attach="fog" args={['#F5F2EB', 0, 40]} />
         <ambientLight intensity={0.5} />
         <pointLight position={[10, 10, 10]} />
-        
-        <Stars radius={100} depth={50} count={5000} factor={4} saturation={0} fade speed={1} />
         
         <WordCloud tags={filteredTags} onTagClick={handleTagClick} />
         

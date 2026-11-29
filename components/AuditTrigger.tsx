@@ -81,14 +81,14 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
         />
         <Link
           to="/"
-          className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 px-6 py-3 rounded-xl text-slate-300 hover:bg-slate-800 transition-all"
+          className="inline-flex items-center gap-2 bg-paper border border-line px-6 py-3 rounded-md text-ink hover:bg-surface transition-all"
         >
           <ArrowLeft size={18} /> {t.backToHome}
         </Link>
-        <h1 className="text-2xl font-black leading-tight text-white sm:text-3xl">{title}</h1>
+        <h1 className="text-2xl font-semibold leading-tight text-ink sm:text-3xl">{title}</h1>
         {published && <AuditCorrections key={boeId} report={published} lang={lang} />}
         {!published && (
-          <p role="status" className="rounded-xl border border-amber-900/60 bg-amber-950/20 p-4 text-amber-200">
+          <p role="status" className="rounded-md border border-warning/60 bg-warning/10 p-4 text-warning">
             {state?.status === "ready" && state.saveFailed ? t.auditFileSaveFailed : t.auditPendingPublication}
           </p>
         )}
@@ -112,10 +112,10 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
   if (!lookup || waitsForCatalog || autoGenerate || state?.status === "loading") {
     return (
       <div role="status" className="flex flex-col items-center justify-center py-24 space-y-6">
-        <div aria-hidden="true" className="w-16 h-16 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin" />
+        <div aria-hidden="true" className="w-16 h-16 border-4 border-accent/20 border-t-accent rounded-full animate-spin" />
         <div className="text-center space-y-2">
-          <h2 className="text-2xl font-bold">{!lookup || waitsForCatalog ? t.loadingPage : t.decodingOpacity}</h2>
-          {lookup && !waitsForCatalog && <p className="text-slate-400 max-w-md mx-auto">{t.processingGemini}</p>}
+          <h2 className="text-2xl font-semibold">{!lookup || waitsForCatalog ? t.loadingPage : t.decodingOpacity}</h2>
+          {lookup && !waitsForCatalog && <p className="text-muted max-w-md mx-auto">{t.processingGemini}</p>}
         </div>
       </div>
     );
@@ -123,9 +123,9 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
 
   if (reportLoadFailed) {
     return (
-      <section className="space-y-4 rounded-3xl border border-slate-800 bg-slate-900/50 p-6">
+      <section className="space-y-4 rounded-md border border-line bg-paper p-6">
         <p role="alert">{t.auditReportLoadFailed}</p>
-        <button type="button" className="rounded-lg bg-slate-800 px-4 py-2 font-bold" onClick={() => { setLookupResult(undefined); setAttempt(value => value + 1); }}>
+        <button type="button" className="rounded-lg bg-surface px-4 py-2 font-semibold" onClick={() => { setLookupResult(undefined); setAttempt(value => value + 1); }}>
           {t.retryBtn}
         </button>
       </section>
@@ -134,17 +134,17 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
 
   if (state?.status === "error" && hasApiKey) {
     return (
-      <div className="bg-red-950/20 border border-red-900/50 p-8 rounded-3xl flex flex-col items-center gap-4 text-red-200 mt-8">
-        <AlertCircle className="text-red-500" size={64} />
-        <h2 className="font-bold text-2xl">{t.errorTitle}</h2>
-        <p role="alert" className="text-slate-400">{state.message}</p>
+      <div className="bg-danger/10 border border-danger/50 p-8 rounded-md flex flex-col items-center gap-4 text-danger mt-8">
+        <AlertCircle className="text-danger" size={64} />
+        <h2 className="font-semibold text-2xl">{t.errorTitle}</h2>
+        <p role="alert" className="text-muted">{state.message}</p>
         <button
           onClick={() => performAudit(boeId)}
-          className="bg-slate-800 hover:bg-slate-700 px-10 py-3 rounded-xl font-bold"
+          className="bg-surface hover:bg-line px-10 py-3 rounded-md font-semibold"
         >
           {t.retryBtn}
         </button>
-        <button onClick={openCredentials} className="text-sm text-slate-300 underline">
+        <button onClick={openCredentials} className="text-sm text-ink underline">
           {t.configureAuditKey}
         </button>
       </div>
@@ -152,19 +152,19 @@ const AuditTrigger: React.FC<AuditTriggerProps> = ({
   }
 
   return (
-    <section aria-labelledby="audit-unavailable" className="rounded-3xl border border-slate-800 bg-slate-900/50 p-6 sm:p-8">
-      <p className="mb-2 text-sm font-mono text-slate-400">{boeId}</p>
-      <h2 id="audit-unavailable" className="text-2xl font-bold text-white">{t.auditUnavailable}</h2>
-      <p className="mt-2 text-slate-400">{t.auditUnavailableHelp}</p>
+    <section aria-labelledby="audit-unavailable" className="rounded-md border border-line bg-paper p-6 sm:p-8">
+      <p className="mb-2 text-sm font-mono text-muted">{boeId}</p>
+      <h2 id="audit-unavailable" className="text-2xl font-semibold text-ink">{t.auditUnavailable}</h2>
+      <p className="mt-2 text-muted">{t.auditUnavailableHelp}</p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <button onClick={openCredentials} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-4 py-3 font-bold text-white hover:bg-blue-500">
+        <button onClick={openCredentials} className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-3 font-semibold text-on-accent hover:bg-accent-strong">
           <KeyRound size={16} /> {t.configureAuditKey}
         </button>
         <a
           href={`https://www.boe.es/buscar/doc.php?id=${encodeURIComponent(boeId)}`}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-700 px-4 py-3 font-bold text-slate-200 hover:bg-slate-800"
+          className="inline-flex items-center gap-2 rounded-md border border-line px-4 py-3 font-semibold text-ink hover:bg-surface"
         >
           <ExternalLink size={16} /> {t.viewOriginal}
         </a>

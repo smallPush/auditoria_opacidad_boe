@@ -1,6 +1,6 @@
 import React, { useMemo, useState, useRef, useEffect, useCallback } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Text, OrbitControls, Stars, Billboard } from '@react-three/drei';
+import { Text, OrbitControls, Billboard } from '@react-three/drei';
 import * as THREE from 'three';
 import { useNavigate } from 'react-router-dom';
 import {
@@ -9,7 +9,6 @@ import {
   Maximize2,
   Minimize2,
   Filter,
-  Sparkles,
   ExternalLink,
   ShieldAlert,
   FileText,
@@ -67,9 +66,9 @@ export interface LinkData {
 }
 
 export const getTransparencyColor = (transparency: number) => {
-  if (transparency <= 35) return '#ef4444'; // red-500
-  if (transparency <= 65) return '#f59e0b'; // amber-500
-  return '#10b981'; // emerald-500
+  if (transparency <= 35) return '#AB303C'; // red-500
+  if (transparency <= 65) return '#87530C'; // amber-500
+  return '#23664B'; // emerald-500
 };
 
 export const getCategoryBadge = (category: string, lang: Language) => {
@@ -78,25 +77,25 @@ export const getCategoryBadge = (category: string, lang: Language) => {
     case 'flag':
       return {
         label: isEs ? 'Bandera Roja' : 'Red Flag',
-        color: 'bg-red-500/10 text-red-400 border-red-500/20',
+        color: 'bg-danger/10 text-danger border-danger/20',
         icon: ShieldAlert
       };
     case 'tipologia':
       return {
         label: isEs ? 'Tipología' : 'Typology',
-        color: 'bg-indigo-500/10 text-indigo-400 border-indigo-500/20',
+        color: 'bg-accent/10 text-accent border-accent/20',
         icon: FileText
       };
     case 'comunidad':
       return {
         label: isEs ? 'Comunidad' : 'Region',
-        color: 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20',
+        color: 'bg-accent/10 text-accent border-accent/20',
         icon: MapPin
       };
     default:
       return {
         label: isEs ? 'Concepto' : 'Concept',
-        color: 'bg-slate-500/10 text-slate-400 border-slate-500/20',
+        color: 'bg-muted text-muted border-line',
         icon: Tag
       };
   }
@@ -150,7 +149,7 @@ const NetworkLinksMesh: React.FC<{
             />
           </bufferGeometry>
           <lineBasicMaterial
-            color="#334155"
+            color="#9A9488"
             transparent
             opacity={activeFocusId ? 0.12 : 0.35}
             depthWrite={false}
@@ -168,7 +167,7 @@ const NetworkLinksMesh: React.FC<{
             />
           </bufferGeometry>
           <lineBasicMaterial
-            color="#38bdf8"
+            color="#9C422B"
             transparent
             opacity={0.9}
             depthWrite={false}
@@ -250,7 +249,7 @@ const NetworkNodeItem = React.memo<{
           scale={[size, size, size]}
           rotation={[Math.PI / 2, 0, 0]}
         >
-          <meshBasicMaterial color="#38bdf8" side={THREE.DoubleSide} transparent opacity={0.85} />
+          <meshBasicMaterial color="#9C422B" side={THREE.DoubleSide} transparent opacity={0.85} />
         </mesh>
       )}
 
@@ -259,11 +258,11 @@ const NetworkNodeItem = React.memo<{
         <Billboard position={[0, size * scale + 0.35, 0]}>
           <Text
             fontSize={Math.max(0.3, size * 0.52)}
-            color={isSelected ? '#38bdf8' : isHovered ? '#ffffff' : '#cbd5e1'}
+            color={isSelected ? '#9C422B' : isHovered ? '#252B32' : '#5D646B'}
             anchorX="center"
             anchorY="bottom"
             outlineWidth={0.03}
-            outlineColor="#020617"
+            outlineColor="#F5F2EB"
           >
             {`${node.name} (${Math.round(node.avgTransparency)}%)`}
           </Text>
@@ -766,13 +765,13 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
   // Show loading skeleton when history is being fetched
   if (isHistoryLoaded === false) {
     return (
-      <div className="h-[650px] flex flex-col items-center justify-center text-slate-400 bg-slate-950/80 rounded-3xl border border-slate-800 p-8 text-center space-y-4 shadow-2xl">
-        <div className="p-4 bg-indigo-500/10 rounded-2xl border border-indigo-500/20 text-indigo-400 animate-spin">
+      <div className="h-[650px] flex flex-col items-center justify-center text-muted bg-canvas rounded-md border border-line p-8 text-center space-y-4">
+        <div className="p-4 bg-accent/10 rounded-md border border-accent/20 text-accent animate-spin">
           <Loader2 size={36} />
         </div>
         <div>
-          <h3 className="text-xl font-bold text-white mb-1">{t.conceptNetworkTitle}</h3>
-          <p className="text-sm text-slate-400 max-w-md">{t.loadingNetwork}</p>
+          <h3 className="text-xl font-semibold text-ink mb-1">{t.conceptNetworkTitle}</h3>
+          <p className="text-sm text-muted max-w-md">{t.loadingNetwork}</p>
         </div>
       </div>
     );
@@ -781,13 +780,13 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
   // Empty state when no history exists
   if (history.length === 0) {
     return (
-      <div className="h-[650px] flex flex-col items-center justify-center text-slate-400 bg-slate-950/80 rounded-3xl border border-slate-800 p-8 text-center space-y-4 shadow-2xl">
-        <div className="p-4 bg-indigo-500/10 rounded-2xl border border-indigo-500/20 text-indigo-400 animate-pulse">
+      <div className="h-[650px] flex flex-col items-center justify-center text-muted bg-canvas rounded-md border border-line p-8 text-center space-y-4">
+        <div className="p-4 bg-accent/10 rounded-md border border-accent/20 text-accent animate-pulse">
           <Network size={36} />
         </div>
         <div>
-          <h3 className="text-xl font-bold text-white mb-1">{t.conceptNetworkTitle}</h3>
-          <p className="text-sm text-slate-400 max-w-md">{t.notEnoughDataNetwork}</p>
+          <h3 className="text-xl font-semibold text-ink mb-1">{t.conceptNetworkTitle}</h3>
+          <p className="text-sm text-muted max-w-md">{t.notEnoughDataNetwork}</p>
         </div>
       </div>
     );
@@ -798,27 +797,23 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
       ref={containerRef}
       className={`transition-all duration-300 flex flex-col ${
         isFullscreen
-          ? 'fixed inset-0 z-50 bg-slate-950 p-4 md:p-6'
-          : 'h-[85vh] min-h-[580px] w-full bg-slate-950 rounded-3xl border border-slate-800/80 overflow-hidden shadow-2xl relative'
+          ? 'fixed inset-0 z-50 bg-canvas p-4 md:p-6'
+          : 'h-[85vh] min-h-[580px] w-full bg-canvas rounded-md border border-line overflow-hidden  relative'
       }`}
     >
       {/* Top Header & Analytics Bar */}
-      <div className="relative z-20 flex flex-wrap items-center justify-between gap-3 p-3.5 md:p-4 md:px-6 bg-slate-900/90 backdrop-blur-md border-b border-slate-800/80">
+      <div className="relative z-20 flex flex-wrap items-center justify-between gap-3 p-3.5 md:p-4 md:px-6 bg-paper border-b border-line">
         <div className="flex items-center gap-3">
-          <div className="p-2.5 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 rounded-xl border border-indigo-500/30 text-indigo-400 shadow-inner">
+          <div className="p-2.5 bg-accent/10 rounded-md border border-accent/30 text-accent">
             <Network size={20} />
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <h2 className="text-base md:text-lg font-black text-white tracking-tight">
+              <h2 className="text-base md:text-lg font-semibold text-ink tracking-tight">
                 {t.conceptNetworkTitle}
               </h2>
-              <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/15 text-indigo-300 border border-indigo-500/30">
-                <Sparkles size={10} />
-                Civic Intel
-              </span>
             </div>
-            <p className="text-xs text-slate-400 hidden sm:block">
+            <p className="text-xs text-muted hidden sm:block">
               {t.conceptNetworkSubtitle}
             </p>
           </div>
@@ -827,39 +822,39 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
         {/* View Mode Switcher & Global KPIs */}
         <div className="flex items-center gap-2 md:gap-4">
           {/* Quick Metrics Badges */}
-          <div className="hidden lg:flex items-center gap-2 text-xs font-semibold text-slate-300">
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/70 border border-slate-700/50">
-              <Layers size={14} className="text-indigo-400" />
+          <div className="hidden lg:flex items-center gap-2 text-xs font-semibold text-ink">
+            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface border border-line">
+              <Layers size={14} className="text-accent" />
               <span>
-                <strong className="text-white font-mono">{nodes.length}</strong> {t.activeConcepts}
+                <strong className="text-ink font-mono">{nodes.length}</strong> {t.activeConcepts}
               </span>
             </div>
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/70 border border-slate-700/50">
-              <Activity size={14} className="text-cyan-400" />
+            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface border border-line">
+              <Activity size={14} className="text-accent" />
               <span>
-                <strong className="text-white font-mono">{links.length}</strong> {t.connectionsCount}
+                <strong className="text-ink font-mono">{links.length}</strong> {t.connectionsCount}
               </span>
             </div>
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/70 border border-slate-700/50">
+            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface border border-line">
               <span
                 className="w-2.5 h-2.5 rounded-full"
                 style={{ backgroundColor: getTransparencyColor(avgNetworkTransparency) }}
               />
               <span>
                 {t.avgTransparency}:{' '}
-                <strong className="text-white font-mono">{avgNetworkTransparency}%</strong>
+                <strong className="text-ink font-mono">{avgNetworkTransparency}%</strong>
               </span>
             </div>
           </div>
 
           {/* Mode Switcher Tabs */}
-          <div className="flex items-center bg-slate-950 p-1 rounded-xl border border-slate-800">
+          <div className="flex items-center bg-canvas p-1 rounded-md border border-line">
             <button
               onClick={() => setViewMode('3d')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 ${
                 viewMode === '3d'
-                  ? 'bg-indigo-600 text-white shadow-md shadow-indigo-900/30'
-                  : 'text-slate-400 hover:text-white'
+                  ? 'bg-accent text-on-accent  '
+                  : 'text-muted hover:text-ink'
               }`}
             >
               <Compass size={14} />
@@ -867,10 +862,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
             </button>
             <button
               onClick={() => setViewMode('2d')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 ${
                 viewMode === '2d'
-                  ? 'bg-indigo-600 text-white shadow-md shadow-indigo-900/30'
-                  : 'text-slate-400 hover:text-white'
+                  ? 'bg-accent text-on-accent  '
+                  : 'text-muted hover:text-ink'
               }`}
             >
               <FileText size={14} />
@@ -885,10 +880,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                 <button
                   onClick={() => setAutoRotate((prev) => !prev)}
                   title={t.autoRotate}
-                  className={`p-2 rounded-xl border transition-all ${
+                  className={`p-2 rounded-md border transition-all ${
                     autoRotate
-                      ? 'bg-indigo-500/20 text-indigo-300 border-indigo-500/40'
-                      : 'bg-slate-800/80 text-slate-400 border-slate-700/50 hover:text-white'
+                      ? 'bg-accent/20 text-accent border-accent/40'
+                      : 'bg-surface text-muted border-line hover:text-ink'
                   }`}
                 >
                   <RotateCw size={15} className={autoRotate ? 'animate-spin-slow' : ''} />
@@ -896,7 +891,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                 <button
                   onClick={handleResetCamera}
                   title={t.resetCamera}
-                  className="p-2 rounded-xl bg-slate-800/80 border border-slate-700/50 text-slate-300 hover:text-white transition-all"
+                  className="p-2 rounded-md bg-surface border border-line text-ink hover:text-ink transition-all"
                 >
                   <Compass size={15} />
                 </button>
@@ -905,7 +900,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
             <button
               onClick={toggleFullscreen}
               title={t.toggleFullscreen}
-              className="p-2 rounded-xl bg-slate-800/80 border border-slate-700/50 text-slate-300 hover:text-white transition-all"
+              className="p-2 rounded-md bg-surface border border-line text-ink hover:text-ink transition-all"
             >
               {isFullscreen ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
             </button>
@@ -917,22 +912,22 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
       <div className="relative flex-1 w-full min-h-0 overflow-hidden">
         {/* Floating Controls HUD (Available in 3D and 2D mode) */}
         <div className="absolute top-3 left-3 z-20 max-w-xs w-[calc(100%-24px)] md:w-80 pointer-events-none transition-all duration-300">
-          <div className="bg-slate-900/90 backdrop-blur-xl border border-slate-700/60 rounded-2xl p-3 shadow-2xl space-y-2.5 pointer-events-auto">
+          <div className="bg-paper border border-line rounded-md p-3 space-y-2.5 pointer-events-auto">
             {/* Search Input Bar with Collapse Toggle */}
             <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 flex-1 bg-slate-950/80 px-2.5 py-1.5 rounded-xl border border-slate-800 focus-within:border-indigo-500/50 transition-colors">
-                <Search size={14} className="text-slate-400 flex-shrink-0" />
+              <div className="flex items-center gap-2 flex-1 bg-canvas px-2.5 py-1.5 rounded-md border border-line focus-within:border-accent/50 transition-colors">
+                <Search size={14} className="text-muted flex-shrink-0" />
                 <input
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder={t.searchConceptPlaceholder}
-                  className="bg-transparent border-none outline-none text-xs text-white placeholder:text-slate-500 w-full"
+                  className="bg-transparent border-none outline-none text-xs text-ink placeholder:text-muted w-full"
                 />
                 {searchQuery && (
                   <button
                     onClick={() => setSearchQuery('')}
-                    className="text-slate-400 hover:text-white p-0.5"
+                    className="text-muted hover:text-ink p-0.5"
                     title={t.closePanel}
                   >
                     <X size={12} />
@@ -941,7 +936,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               </div>
               <button
                 onClick={() => setIsControlsCollapsed((prev) => !prev)}
-                className="p-1.5 rounded-lg bg-slate-800/60 border border-slate-700/40 text-slate-400 hover:text-white text-xs flex items-center gap-1"
+                className="p-1.5 rounded-lg bg-surface border border-line text-muted hover:text-ink text-xs flex items-center gap-1"
                 title={isControlsCollapsed ? t.expand : t.collapse}
               >
                 <Filter size={13} />
@@ -954,10 +949,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               <div className="space-y-2.5 pt-1 animate-in fade-in duration-200">
                 {/* Category Filter Pills */}
                 <div>
-                  <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-1">
+                  <span className="text-xs font-semibold text-muted uppercase tracking-wider block mb-1">
                     {t.filterByCategory}
                   </span>
-                  <div className="grid grid-cols-2 gap-1 text-[11px]">
+                  <div className="grid grid-cols-2 gap-1 text-xs">
                     {(
                       [
                         { key: 'all', label: t.categoryAll },
@@ -971,8 +966,8 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                         onClick={() => setSelectedCategory(cat.key)}
                         className={`px-2 py-1 rounded-lg font-medium transition-all text-left truncate ${
                           selectedCategory === cat.key
-                            ? 'bg-indigo-600 text-white shadow-sm'
-                            : 'bg-slate-800/50 text-slate-400 hover:text-white hover:bg-slate-800'
+                            ? 'bg-accent text-on-accent '
+                            : 'bg-surface text-muted hover:text-ink hover:bg-surface'
                         }`}
                       >
                         {cat.label}
@@ -983,13 +978,13 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
 
                 {/* Density Presets */}
                 <div>
-                  <div className="flex items-center justify-between text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">
+                  <div className="flex items-center justify-between text-xs font-semibold text-muted uppercase tracking-wider mb-1">
                     <span>{t.nodeDensity}</span>
-                    <span className="text-indigo-400 font-mono">
+                    <span className="text-accent font-mono">
                       {nodes.length} / {rawGraphData.tagStats.size}
                     </span>
                   </div>
-                  <div className="grid grid-cols-3 gap-1 text-[10px]">
+                  <div className="grid grid-cols-3 gap-1 text-xs">
                     {[
                       { limit: 40, label: t.presetFast },
                       { limit: 80, label: t.presetBalanced },
@@ -998,10 +993,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                       <button
                         key={p.limit}
                         onClick={() => setNodeLimitPreset(p.limit)}
-                        className={`py-1 rounded-lg font-bold text-center transition-all truncate px-1 ${
+                        className={`py-1 rounded-lg font-semibold text-center transition-all truncate px-1 ${
                           nodeLimitPreset === p.limit
-                            ? 'bg-indigo-600/30 text-indigo-300 border border-indigo-500/40'
-                            : 'bg-slate-800/40 text-slate-400 hover:text-white'
+                            ? 'bg-accent/30 text-accent border border-accent/40'
+                            : 'bg-surface text-muted hover:text-ink'
                         }`}
                       >
                         {p.label}
@@ -1012,9 +1007,9 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
 
                 {/* Min Frequency Slider */}
                 <div>
-                  <div className="flex items-center justify-between text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-1">
+                  <div className="flex items-center justify-between text-xs font-semibold text-muted uppercase tracking-wider mb-1">
                     <span>{t.minFrequency}</span>
-                    <span className="text-blue-400 font-mono font-bold">{minFrequency}</span>
+                    <span className="text-accent font-mono font-semibold">{minFrequency}</span>
                   </div>
                   <input
                     type="range"
@@ -1023,26 +1018,26 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                     step="1"
                     value={minFrequency}
                     onChange={(e) => setMinFrequency(parseInt(e.target.value) || 1)}
-                    className="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-500"
+                    className="w-full h-1.5 bg-surface rounded-lg appearance-none cursor-pointer accent-accent"
                   />
                 </div>
 
                 {/* Transparency Legend */}
-                <div className="pt-2 border-t border-slate-800/80">
-                  <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider block mb-1">
+                <div className="pt-2 border-t border-line">
+                  <span className="text-xs font-semibold text-muted uppercase tracking-wider block mb-1">
                     {t.transparencyLevelLegend}
                   </span>
-                  <div className="flex items-center justify-between text-[10px] text-slate-400">
+                  <div className="flex items-center justify-between text-xs text-muted">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-red-500" />
+                      <span className="w-2 h-2 rounded-full bg-danger" />
                       <span>{t.legendCritical}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-amber-500" />
+                      <span className="w-2 h-2 rounded-full bg-warning" />
                       <span>{t.legendWarning}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                      <span className="w-2 h-2 rounded-full bg-success" />
                       <span>{t.legendTransparent}</span>
                     </div>
                   </div>
@@ -1055,9 +1050,9 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
         {/* Concept Inspector (Responsive: sliding drawer on desktop, bottom sheet on mobile) */}
         {selectedNode && (
           <div className="fixed md:absolute bottom-0 md:bottom-auto md:top-3 right-0 md:right-3 left-0 md:left-auto z-30 max-w-full md:max-w-sm w-full pointer-events-none animate-in slide-in-from-bottom md:slide-in-from-right-4 duration-300">
-            <div className="bg-slate-900/95 backdrop-blur-xl border-t md:border border-slate-700/70 rounded-t-3xl md:rounded-2xl p-4 shadow-2xl space-y-3 pointer-events-auto max-h-[70vh] md:max-h-[calc(100vh-140px)] overflow-y-auto custom-scrollbar">
+            <div className="bg-paper border-t md:border border-line rounded-t-md md:rounded-md p-4 space-y-3 pointer-events-auto max-h-[70vh] md:max-h-[calc(100vh-140px)] overflow-y-auto custom-scrollbar">
               {/* Drag Handle for Mobile */}
-              <div className="w-12 h-1 bg-slate-700 rounded-full mx-auto md:hidden mb-1" />
+              <div className="w-12 h-1 bg-line rounded-full mx-auto md:hidden mb-1" />
 
               {/* Inspector Header */}
               <div className="flex items-start justify-between gap-3">
@@ -1067,20 +1062,20 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                     const Icon = badge.icon;
                     return (
                       <div
-                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold border mb-1.5 ${badge.color}`}
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-semibold border mb-1.5 ${badge.color}`}
                       >
                         <Icon size={11} />
                         <span>{badge.label}</span>
                       </div>
                     );
                   })()}
-                  <h3 className="text-base font-bold text-white leading-snug">
+                  <h3 className="text-base font-semibold text-ink leading-snug">
                     {selectedNode.name}
                   </h3>
                 </div>
                 <button
                   onClick={() => setSelectedNode(null)}
-                  className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white transition-colors"
+                  className="p-1.5 rounded-lg bg-surface text-muted hover:text-ink transition-colors"
                   title={t.closePanel}
                 >
                   <X size={15} />
@@ -1088,17 +1083,17 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               </div>
 
               {/* Transparency Gauge Bar */}
-              <div className="p-2.5 bg-slate-950/70 rounded-xl border border-slate-800 space-y-1.5">
+              <div className="p-2.5 bg-canvas rounded-md border border-line space-y-1.5">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="text-slate-400 font-medium">{t.transparencyLevel}</span>
+                  <span className="text-muted font-medium">{t.transparencyLevel}</span>
                   <span
-                    className="font-mono font-bold text-sm"
+                    className="font-mono font-semibold text-sm"
                     style={{ color: getTransparencyColor(selectedNode.avgTransparency) }}
                   >
                     {Math.round(selectedNode.avgTransparency)}%
                   </span>
                 </div>
-                <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                <div className="w-full h-2 bg-surface rounded-full overflow-hidden">
                   <div
                     className="h-full rounded-full transition-all duration-500"
                     style={{
@@ -1107,16 +1102,16 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                     }}
                   />
                 </div>
-                <div className="flex items-center justify-between text-[10px] text-slate-500">
+                <div className="flex items-center justify-between text-xs text-muted">
                   <span>{t.occurrencesInBoe}:</span>
-                  <strong className="text-slate-300 font-mono">{selectedNode.count}</strong>
+                  <strong className="text-ink font-mono">{selectedNode.count}</strong>
                 </div>
               </div>
 
               {/* Connected Concepts Pills */}
               {selectedNode.connectedNeighbors.length > 0 && (
                 <div className="space-y-1.5">
-                  <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                  <span className="text-xs font-semibold text-muted uppercase tracking-wider block">
                     {t.connectedConcepts} ({selectedNode.connectedNeighbors.length})
                   </span>
                   <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto custom-scrollbar">
@@ -1127,7 +1122,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                           const target = nodes.find((n) => n.id === neighbor.name);
                           if (target) handleNodeSelect(target);
                         }}
-                        className="flex items-center gap-1 px-2 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-xs text-slate-200 border border-slate-700/60 transition-colors"
+                        className="flex items-center gap-1 px-2 py-1 rounded-lg bg-surface hover:bg-line text-xs text-ink border border-line transition-colors"
                       >
                         <span
                           className="w-1.5 h-1.5 rounded-full"
@@ -1136,7 +1131,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                           }}
                         />
                         <span className="truncate max-w-[130px]">{neighbor.name}</span>
-                        <span className="text-[10px] font-mono text-indigo-400 font-semibold">
+                        <span className="text-xs font-mono text-accent font-semibold">
                           ({neighbor.strength})
                         </span>
                       </button>
@@ -1148,7 +1143,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               {/* Recent Audits Matching Tag */}
               {selectedNode.recentAudits.length > 0 && (
                 <div className="space-y-1.5">
-                  <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                  <span className="text-xs font-semibold text-muted uppercase tracking-wider block">
                     {t.relatedAudits}
                   </span>
                   <div className="space-y-1.5">
@@ -1156,14 +1151,14 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                       <div
                         key={audit.boeId}
                         onClick={() => navigate(`/audit/${audit.boeId}`)}
-                        className="p-2 rounded-xl bg-slate-950/60 border border-slate-800/80 hover:border-indigo-500/40 hover:bg-slate-800/40 transition-all cursor-pointer group"
+                        className="p-2 rounded-md bg-canvas border border-line hover:border-accent/40 hover:bg-surface transition-all cursor-pointer group"
                       >
                         <div className="flex items-center justify-between text-xs mb-0.5">
-                          <span className="font-mono text-[11px] text-indigo-400 group-hover:underline">
+                          <span className="font-mono text-xs text-accent group-hover:underline">
                             {audit.boeId}
                           </span>
                           <span
-                            className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded"
+                            className="text-xs font-mono font-semibold px-1.5 py-0.5 rounded"
                             style={{
                               backgroundColor: `${getTransparencyColor(audit.transparency)}15`,
                               color: getTransparencyColor(audit.transparency)
@@ -1172,7 +1167,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                             {audit.transparency}%
                           </span>
                         </div>
-                        <p className="text-[11px] text-slate-400 line-clamp-1">
+                        <p className="text-xs text-muted line-clamp-1">
                           {audit.title}
                         </p>
                       </div>
@@ -1182,10 +1177,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               )}
 
               {/* Inspector Action Buttons */}
-              <div className="pt-2 border-t border-slate-800/80 flex items-center gap-2">
+              <div className="pt-2 border-t border-line flex items-center gap-2">
                 <button
                   onClick={() => handleJumpToTagHistory(selectedNode.name)}
-                  className="flex-1 px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-lg shadow-indigo-900/30"
+                  className="flex-1 px-3 py-2 rounded-md bg-accent hover:bg-accent-strong text-on-accent text-xs font-semibold transition-colors flex items-center justify-center gap-1.5"
                 >
                   <span>{t.viewInHistory}</span>
                   <ExternalLink size={13} />
@@ -1193,7 +1188,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                 {viewMode === '3d' && (
                   <button
                     onClick={() => setCameraTarget([selectedNode.x, selectedNode.y, selectedNode.z])}
-                    className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
+                    className="p-2 rounded-md bg-surface hover:bg-line text-ink hover:text-ink transition-colors"
                     title={t.resetCamera}
                   >
                     <Compass size={16} />
@@ -1209,12 +1204,12 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
             {/* Overlay if 0 nodes match filter */}
             {nodes.length === 0 && (
               <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none z-10 p-6 text-center">
-                <div className="bg-slate-900/90 backdrop-blur-md border border-slate-800 rounded-2xl p-6 max-w-sm pointer-events-auto shadow-2xl space-y-3">
-                  <div className="w-10 h-10 mx-auto rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+                <div className="bg-paper border border-line rounded-md p-6 max-w-sm pointer-events-auto space-y-3">
+                  <div className="w-10 h-10 mx-auto rounded-md bg-accent/10 border border-accent/20 flex items-center justify-center text-accent">
                     <Filter size={20} />
                   </div>
-                  <h4 className="text-sm font-bold text-white">{t.noConceptsFound}</h4>
-                  <p className="text-xs text-slate-400">
+                  <h4 className="text-sm font-semibold text-ink">{t.noConceptsFound}</h4>
+                  <p className="text-xs text-muted">
                     {lang === 'es'
                       ? 'Ningún concepto coincide con los filtros actuales o la frecuencia mínima.'
                       : 'No concepts match the current filters or minimum frequency.'}
@@ -1226,7 +1221,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                         setSearchQuery('');
                         setMinFrequency(1);
                       }}
-                      className="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-colors"
+                      className="px-3.5 py-1.5 rounded-lg bg-accent hover:bg-accent-strong text-on-accent text-xs font-semibold transition-colors"
                     >
                       {t.resetFilters}
                     </button>
@@ -1237,9 +1232,9 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
 
             {/* Bottom Interaction Guide */}
             <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 pointer-events-none hidden md:block">
-              <div className="px-3.5 py-1.5 bg-slate-900/80 backdrop-blur-md rounded-full border border-slate-800 text-[11px] text-slate-400 shadow-xl flex items-center gap-2">
+              <div className="px-3.5 py-1.5 bg-paper rounded-full border border-line text-xs text-muted flex items-center gap-2">
                 <span>{t.nodeConnectionsHint}</span>
-                <span className="text-slate-600">•</span>
+                <span className="text-muted">•</span>
                 <span>{t.controlsHint3d}</span>
               </div>
             </div>
@@ -1250,21 +1245,11 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
               gl={{ antialias: true, alpha: false, powerPreference: 'high-performance' }}
               dpr={[1, 1.5]}
             >
-              <color attach="background" args={['#020617']} />
-              <fog attach="fog" args={['#020617', 15, 80]} />
+              <color attach="background" args={['#F5F2EB']} />
+              <fog attach="fog" args={['#F5F2EB', 15, 80]} />
               <ambientLight intensity={0.55} />
               <pointLight position={[20, 20, 20]} intensity={1.2} color="#ffffff" />
-              <pointLight position={[-20, -20, -20]} intensity={0.6} color="#38bdf8" />
-
-              <Stars
-                radius={90}
-                depth={45}
-                count={350}
-                factor={3}
-                saturation={0}
-                fade
-                speed={0.2}
-              />
+              <pointLight position={[-20, -20, -20]} intensity={0.6} color="#9C422B" />
 
               <SceneController
                 nodes={nodes}
@@ -1281,23 +1266,23 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
           </>
         ) : (
           /* 2D Analytical Relationships & Hubs View */
-          <div className="w-full h-full overflow-y-auto p-4 md:p-6 space-y-6 custom-scrollbar bg-slate-950 pt-20 md:pt-6 md:pl-[340px]">
+          <div className="w-full h-full overflow-y-auto p-4 md:p-6 space-y-6 custom-scrollbar bg-canvas pt-20 md:pt-6 md:pl-[340px]">
             {/* Top Hubs Section */}
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="text-base font-bold text-white flex items-center gap-2">
-                    <Activity size={18} className="text-indigo-400" />
+                  <h3 className="text-base font-semibold text-ink flex items-center gap-2">
+                    <Activity size={18} className="text-accent" />
                     <span>{t.hubConcepts}</span>
                   </h3>
-                  <p className="text-xs text-slate-400">
+                  <p className="text-xs text-muted">
                     {t.hubConceptsDesc}
                   </p>
                 </div>
               </div>
 
               {nodes.length === 0 ? (
-                <div className="p-8 text-center bg-slate-900/40 rounded-2xl border border-slate-800 text-slate-400 text-sm space-y-2">
+                <div className="p-8 text-center bg-paper rounded-md border border-line text-muted text-sm space-y-2">
                   <p>{t.noConceptsFound}</p>
                   {(selectedCategory !== 'all' || searchQuery || minFrequency > 1) && (
                     <button
@@ -1306,7 +1291,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                         setSearchQuery('');
                         setMinFrequency(1);
                       }}
-                      className="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition-colors"
+                      className="px-3.5 py-1.5 rounded-lg bg-accent hover:bg-accent-strong text-on-accent text-xs font-semibold transition-colors"
                     >
                       {t.resetFilters}
                     </button>
@@ -1323,28 +1308,28 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                         <div
                           key={node.id}
                           onClick={() => handleNodeSelect(node)}
-                          className={`p-3.5 rounded-2xl transition-all cursor-pointer group space-y-2.5 shadow-md border ${
+                          className={`p-3.5 rounded-md transition-all cursor-pointer group space-y-2.5  border ${
                             isSelected
-                              ? 'bg-slate-900 border-indigo-500 shadow-indigo-950/50'
-                              : 'bg-slate-900/60 border-slate-800 hover:border-indigo-500/40 hover:bg-slate-900'
+                              ? 'bg-paper border-accent '
+                              : 'bg-paper border-line hover:border-accent/40 hover:bg-paper'
                           }`}
                         >
                           <div className="flex items-center justify-between">
-                            <span className="text-xs font-mono font-bold text-slate-500">
+                            <span className="text-xs font-mono font-semibold text-muted">
                               #{rank + 1}
                             </span>
                             <div
-                              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold border ${badge.color}`}
+                              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-semibold border ${badge.color}`}
                             >
                               <Icon size={10} />
                               <span>{badge.label}</span>
                             </div>
                           </div>
                           <div>
-                            <h4 className="text-sm font-bold text-white group-hover:text-indigo-400 transition-colors line-clamp-1">
+                            <h4 className="text-sm font-semibold text-ink group-hover:text-accent transition-colors line-clamp-1">
                               {node.name}
                             </h4>
-                            <div className="flex items-center gap-2 text-xs text-slate-400 mt-1">
+                            <div className="flex items-center gap-2 text-xs text-muted mt-1">
                               <span>
                                 {node.count} {t.auditsLabel.toLowerCase()}
                               </span>
@@ -1354,10 +1339,10 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                               </span>
                             </div>
                           </div>
-                          <div className="flex items-center justify-between pt-2 border-t border-slate-800/80 text-xs">
-                            <span className="text-slate-500">{t.transparencyLevel}</span>
+                          <div className="flex items-center justify-between pt-2 border-t border-line text-xs">
+                            <span className="text-muted">{t.transparencyLevel}</span>
                             <span
-                              className="font-mono font-bold"
+                              className="font-mono font-semibold"
                               style={{ color: getTransparencyColor(node.avgTransparency) }}
                             >
                               {Math.round(node.avgTransparency)}%
@@ -1372,7 +1357,7 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                     <div className="text-center pt-2">
                       <button
                         onClick={() => setVisibleHubsCount((prev) => prev + 12)}
-                        className="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs text-indigo-400 font-bold transition-colors shadow-sm"
+                        className="px-4 py-2 rounded-md bg-paper hover:bg-surface border border-line text-xs text-accent font-semibold transition-colors"
                       >
                         {t.showMore} ({nodes.length - visibleHubsCount} restantes)
                       </button>
@@ -1386,11 +1371,11 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
             <div className="space-y-3 pt-2">
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="text-base font-bold text-white flex items-center gap-2">
-                    <Layers size={18} className="text-cyan-400" />
+                  <h3 className="text-base font-semibold text-ink flex items-center gap-2">
+                    <Layers size={18} className="text-accent" />
                     <span>{t.strongestRelations}</span>
                   </h3>
-                  <p className="text-xs text-slate-400">
+                  <p className="text-xs text-muted">
                     {t.strongestRelationsDesc}
                   </p>
                 </div>
@@ -1400,47 +1385,47 @@ export const RelatedTags3D: React.FC<RelatedTags3DProps> = ({
                 {topPairs.map((pair, idx) => (
                   <div
                     key={`${pair.source}-${pair.target}-${idx}`}
-                    className="p-3.5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-cyan-500/40 hover:bg-slate-900 transition-all space-y-2 shadow-md"
+                    className="p-3.5 rounded-md bg-paper border border-line hover:border-accent/40 hover:bg-paper transition-all space-y-2"
                   >
                     <div className="flex items-center justify-between text-xs">
-                      <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">
+                      <span className="text-xs font-semibold text-muted uppercase tracking-wider">
                         {t.coOccurrences}
                       </span>
-                      <span className="px-2 py-0.5 rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-mono font-bold text-xs">
+                      <span className="px-2 py-0.5 rounded-md bg-accent/10 text-accent border border-accent/20 font-mono font-semibold text-xs">
                         {pair.strength} {t.coincidencesCount}
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-2 text-xs font-semibold text-white py-1">
+                    <div className="flex items-center gap-2 text-xs font-semibold text-ink py-1">
                       <button
                         onClick={() => {
                           const target = nodes.find((n) => n.id === pair.source);
                           if (target) handleNodeSelect(target);
                           else handleJumpToTagHistory(pair.source);
                         }}
-                        className="truncate hover:text-indigo-400 text-left transition-colors"
+                        className="truncate hover:text-accent text-left transition-colors"
                         title={pair.source}
                       >
                         {pair.source}
                       </button>
-                      <ArrowRight size={14} className="text-slate-500 flex-shrink-0" />
+                      <ArrowRight size={14} className="text-muted flex-shrink-0" />
                       <button
                         onClick={() => {
                           const target = nodes.find((n) => n.id === pair.target);
                           if (target) handleNodeSelect(target);
                           else handleJumpToTagHistory(pair.target);
                         }}
-                        className="truncate hover:text-indigo-400 text-left transition-colors"
+                        className="truncate hover:text-accent text-left transition-colors"
                         title={pair.target}
                       >
                         {pair.target}
                       </button>
                     </div>
 
-                    <div className="flex items-center justify-between pt-2 border-t border-slate-800/80 text-[11px]">
-                      <span className="text-slate-500">{t.avgTransparency}</span>
+                    <div className="flex items-center justify-between pt-2 border-t border-line text-xs">
+                      <span className="text-muted">{t.avgTransparency}</span>
                       <span
-                        className="font-mono font-bold"
+                        className="font-mono font-semibold"
                         style={{ color: getTransparencyColor(pair.avgTransparency) }}
                       >
                         {Math.round(pair.avgTransparency)}%

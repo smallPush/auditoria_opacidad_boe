@@ -1,6 +1,6 @@
 import React from 'react';
 import { AuditListing, ImportDataPayload } from '../types';
-import { ChevronRight, BarChart3, ExternalLink, Download, Upload, FileJson, Search, Filter, Tag, MapPin, Zap } from 'lucide-react';
+import { BarChart3, ExternalLink, Download, Upload, FileJson, Search, Filter, Tag, MapPin, Zap } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { GITHUB_REPO, GITHUB_WORKFLOW } from '../constants';
 import { translations, Language } from '../translations';
@@ -215,71 +215,71 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
 
   return (
     <div className="flex flex-col h-full space-y-4">
-      <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-4 space-y-4">
+      <div className="bg-paper border border-line rounded-md p-4 space-y-4">
         <div className="flex flex-wrap gap-4 items-center">
           <div className="flex-1 min-w-[200px] relative">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" size={16} />
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-muted" size={16} />
             <input
               type="text"
               placeholder={t.historySearchPlaceholder}
               aria-label={t.historySearchPlaceholder}
-              className="w-full bg-slate-950 border border-slate-800 rounded-xl py-2 pl-10 pr-4 text-sm outline-none focus:border-blue-500 transition-all"
+              className="w-full bg-canvas border border-line rounded-md py-2 pl-10 pr-4 text-sm outline-none focus:border-accent transition-all"
               value={searchTerm}
               onChange={(e) => handleFilterChange('q', [e.target.value], true)}
             />
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <div className="flex items-center gap-2 bg-slate-950 border border-slate-800 rounded-xl px-3 py-2">
-              <Filter size={14} className="text-slate-500" />
-              <span className="text-xs text-slate-400 whitespace-nowrap">{t.minTransparency}:</span>
+            <div className="flex items-center gap-2 bg-canvas border border-line rounded-md px-3 py-2">
+              <Filter size={14} className="text-muted" />
+              <span className="text-xs text-muted whitespace-nowrap">{t.minTransparency}:</span>
               <input
                 type="range"
                 min="0"
                 max="100"
                 value={minTransparency}
                 onChange={(e) => handleFilterChange('min', [e.target.value])}
-                className="w-20 h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-blue-500"
+                className="w-20 h-1.5 bg-surface rounded-lg appearance-none cursor-pointer accent-accent"
               />
-              <span className="text-xs font-mono text-blue-400 w-8 text-right">{minTransparency}%</span>
+              <span className="text-xs font-mono text-accent w-8 text-right">{minTransparency}%</span>
             </div>
 
-            <div className="flex items-center gap-2 bg-slate-950 border border-slate-800 rounded-xl px-3 py-2">
-              <Filter size={14} className="text-slate-500" />
-              <span className="text-xs text-slate-400 whitespace-nowrap">{t.maxTransparency}:</span>
+            <div className="flex items-center gap-2 bg-canvas border border-line rounded-md px-3 py-2">
+              <Filter size={14} className="text-muted" />
+              <span className="text-xs text-muted whitespace-nowrap">{t.maxTransparency}:</span>
               <input
                 type="range"
                 min="0"
                 max="100"
                 value={maxTransparency}
                 onChange={(e) => handleFilterChange('max', [e.target.value])}
-                className="w-20 h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-red-500"
+                className="w-20 h-1.5 bg-surface rounded-lg appearance-none cursor-pointer accent-danger"
               />
-              <span className="text-xs font-mono text-red-400 w-8 text-right">{maxTransparency}%</span>
+              <span className="text-xs font-mono text-danger w-8 text-right">{maxTransparency}%</span>
             </div>
           </div>
 
           <div className="relative" ref={tagDropdownRef}>
             <button
               onClick={() => setIsTagDropdownOpen(!isTagDropdownOpen)}
-              className={`flex items-center gap-2 bg-slate-950 border ${selectedTags.length > 0 ? 'border-blue-500/50 text-blue-400' : 'border-slate-800 text-slate-400'} rounded-xl px-3 py-2 text-xs transition-all hover:border-slate-700`}
+              className={`flex items-center gap-2 bg-canvas border ${selectedTags.length > 0 ? 'border-accent/50 text-accent' : 'border-line text-muted'} rounded-md px-3 py-2 text-xs transition-all hover:border-line`}
             >
               <Tag size={14} />
               <span>{selectedTags.length > 0 ? `${selectedTags.length} ${t.filtersCount}` : t.allTags}</span>
             </button>
             
             {isTagDropdownOpen && (
-              <div className="absolute top-full right-0 mt-2 w-64 max-h-80 overflow-y-auto bg-slate-900 border border-slate-700 rounded-xl shadow-2xl z-50 p-2 custom-scrollbar">
+              <div className="absolute top-full right-0 mt-2 w-64 max-h-80 overflow-y-auto bg-paper border border-line rounded-md z-50 p-2 custom-scrollbar">
                 {allTags.length === 0 ? (
-                  <div className="p-2 text-slate-500 text-xs italic text-center">{t.noTagsAvailable}</div>
+                  <div className="p-2 text-muted text-xs italic text-center">{t.noTagsAvailable}</div>
                 ) : (
                   <div className="space-y-1">
                     {allTags.map(tag => {
                       const isSelected = selectedTags.includes(tag);
                       return (
-                        <label key={tag} className={`flex items-center gap-3 p-2 rounded-lg cursor-pointer transition-colors ${isSelected ? 'bg-blue-900/20 hover:bg-blue-900/30' : 'hover:bg-slate-800'}`}>
-                          <div className={`w-4 h-4 rounded border flex items-center justify-center transition-all ${isSelected ? 'bg-blue-500 border-blue-500' : 'border-slate-600 bg-transparent'}`}>
-                            {isSelected && <svg className="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>}
+                        <label key={tag} className={`flex items-center gap-3 p-2 rounded-lg cursor-pointer transition-colors ${isSelected ? 'bg-accent/10 hover:bg-accent/15' : 'hover:bg-surface'}`}>
+                          <div className={`w-4 h-4 rounded border flex items-center justify-center transition-all ${isSelected ? 'bg-accent border-accent' : 'border-line bg-transparent'}`}>
+                            {isSelected && <svg className="w-3 h-3 text-on-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>}
                           </div>
                           <input
                             type="checkbox"
@@ -287,7 +287,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                             checked={isSelected}
                             onChange={() => toggleTag(tag)}
                           />
-                          <span className={`text-xs ${isSelected ? 'text-blue-200 font-medium' : 'text-slate-300'}`}>{tag}</span>
+                          <span className={`text-xs ${isSelected ? 'text-accent font-medium' : 'text-ink'}`}>{tag}</span>
                         </label>
                       );
                     })}
@@ -299,25 +299,25 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_auto_auto]">
-          <label className="min-w-0 space-y-1 text-xs font-medium text-slate-300 sm:col-span-2 lg:col-span-1">
+          <label className="min-w-0 space-y-1 text-xs font-medium text-ink sm:col-span-2 lg:col-span-1">
             <span>{t.publicationDepartment}</span>
             <select value={departmentKey}
               onChange={event => handleFilterChange('department', [departments.find(([key]) => key === event.target.value)?.[1] ?? ''])}
-              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200">
+              className="block w-full rounded-lg border border-line bg-canvas px-3 py-2 text-sm text-ink">
               <option value="">{t.allDepartments}</option>
               {departmentKey && !departments.some(([key]) => key === departmentKey) && <option value={departmentKey}>{department}</option>}
               {departments.map(([key, label]) => <option key={key} value={key}>{label}</option>)}
             </select>
           </label>
-          <label className="space-y-1 text-xs font-medium text-slate-300">
+          <label className="space-y-1 text-xs font-medium text-ink">
             <span>{t.publicationFrom}</span>
             <input type="date" value={publicationFrom} onChange={event => handleFilterChange('from', [event.target.value])}
-              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200 [color-scheme:dark]" />
+              className="block w-full rounded-lg border border-line bg-canvas px-3 py-2 text-sm text-ink [color-scheme:light]" />
           </label>
-          <label className="space-y-1 text-xs font-medium text-slate-300">
+          <label className="space-y-1 text-xs font-medium text-ink">
             <span>{t.publicationTo}</span>
             <input type="date" value={publicationTo} onChange={event => handleFilterChange('to', [event.target.value])}
-              className="block w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-200 [color-scheme:dark]" />
+              className="block w-full rounded-lg border border-line bg-canvas px-3 py-2 text-sm text-ink [color-scheme:light]" />
           </label>
         </div>
 
@@ -330,11 +330,11 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
         />
 
         {isLoggedIn && (
-          <div className="flex flex-wrap gap-2 pt-2 border-t border-slate-800">
+          <div className="flex flex-wrap gap-2 pt-2 border-t border-line">
             <button
               onClick={handleExportIndex}
               disabled={history.length === 0}
-              className="bg-emerald-600/10 hover:bg-emerald-600 disabled:opacity-30 text-emerald-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-emerald-600/20 flex items-center gap-1.5"
+              className="bg-success/10 hover:bg-success-strong disabled:opacity-30 text-success hover:text-on-accent px-3 py-1.5 rounded-lg text-xs font-semibold transition-all border border-success/20 flex items-center gap-1.5"
             >
               <Download size={12} />
               {t.exportHistoryJson}
@@ -342,13 +342,13 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             <button
               onClick={handleExportAll}
               disabled={history.length === 0 || archiveStatus === 'loading'}
-              className="bg-blue-600/10 hover:bg-blue-600 disabled:opacity-30 text-blue-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-blue-600/20 flex items-center gap-1.5"
+              className="bg-accent/10 hover:bg-accent-strong disabled:opacity-30 text-accent hover:text-on-accent px-3 py-1.5 rounded-lg text-xs font-semibold transition-all border border-accent/20 flex items-center gap-1.5"
             >
               <FileJson size={12} />
               {archiveStatus === 'loading' ? t.loadingPage : t.exportAllJson}
             </button>
             {onImport && (
-              <label className="cursor-pointer bg-purple-600/10 hover:bg-purple-600 text-purple-400 hover:text-white px-3 py-1.5 rounded-lg text-[10px] font-bold transition-all border border-purple-600/20 flex items-center gap-1.5">
+              <label className="cursor-pointer bg-accent/10 hover:bg-accent-strong text-accent hover:text-on-accent px-3 py-1.5 rounded-lg text-xs font-semibold transition-all border border-accent/20 flex items-center gap-1.5">
                 <Upload size={12} />
                 {t.importJson}
                 <input type="file" accept=".json" onChange={handleImport} className="hidden" />
@@ -358,37 +358,37 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             <button
               onClick={handleBulkAudit}
               title={t.bulkAuditDesc}
-              className="bg-red-600 hover:bg-red-500 text-white px-4 py-1.5 rounded-lg text-[10px] font-black transition-all shadow-lg shadow-red-900/20 flex items-center gap-1.5 ml-auto"
+              className="bg-danger hover:bg-danger-strong text-on-accent px-4 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center gap-1.5 ml-auto"
             >
               <Zap size={12} className="animate-pulse" />
               {t.bulkAuditBtn}
             </button>
           </div>
         )}
-        {archiveStatus === 'error' && <p role="alert" className="text-sm text-red-300">{t.auditArchiveLoadFailed}</p>}
+        {archiveStatus === 'error' && <p role="alert" className="text-sm text-danger">{t.auditArchiveLoadFailed}</p>}
       </div>
 
-      <div className="space-y-3 overflow-y-auto pr-2 custom-scrollbar flex-1 min-h-[400px]">
+      <div className="divide-y divide-line custom-scrollbar flex-1 min-h-[400px]">
         {filteredHistory.length === 0 && (
-          <div className="flex flex-col items-center justify-center py-20 text-slate-600 opacity-40 italic text-sm">
+          <div className="flex flex-col items-center justify-center py-20 text-muted opacity-40 italic text-sm">
             {t.noAuditsFound}
           </div>
         )}
         {filteredHistory.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage).map((item) => (
           <div
             key={`${item.boeId}-${item.timestamp}`}
-            className="group relative bg-slate-900/40 border border-slate-800/80 p-4 rounded-2xl hover:bg-slate-900 hover:border-blue-500/30 transition-all text-left shadow-lg flex flex-col"
+            className="group relative px-4 py-6 sm:px-6 hover:bg-paper transition-colors text-left flex flex-col"
           >
-            <div className="flex items-start justify-between mb-3">
-              <div className="flex gap-2 items-center">
-                <span className="text-[10px] font-mono text-slate-500 uppercase tracking-widest">{item.boeId}</span>
+            <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
+              <div className="flex flex-wrap gap-2 items-center">
+                <span className="text-xs font-mono text-muted uppercase tracking-widest">{item.boeId}</span>
                 {item.audit.comunidad_autonoma && (
-                  <span className="flex items-center gap-1 bg-blue-950/40 text-blue-400 px-2 py-0.5 rounded text-[9px] border border-blue-900/50">
+                  <span className="flex items-center gap-1 bg-accent/15 text-accent px-2 py-0.5 rounded text-xs border border-accent/50">
                     <MapPin size={8} /> {item.audit.comunidad_autonoma}
                   </span>
                 )}
                 {item.audit.tipologia && (
-                  <span className="flex items-center gap-1 bg-purple-950/40 text-purple-400 px-2 py-0.5 rounded text-[9px] border border-purple-900/50">
+                  <span className="flex items-center gap-1 bg-accent/15 text-accent px-2 py-0.5 rounded text-xs border border-accent/50">
                     <Tag size={8} /> {item.audit.tipologia}
                   </span>
                 )}
@@ -398,12 +398,12 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                   href={`https://www.boe.es/buscar/doc.php?id=${item.boeId}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-slate-600 hover:text-blue-400 transition-colors"
+                  className="text-muted hover:text-accent transition-colors"
                   title={t.viewOfficial}
                 >
                   <ExternalLink size={14} />
                 </a>
-                <div className={`flex items-center gap-1 bg-slate-950 px-2 py-1 rounded-lg text-[10px] font-bold border ${item.audit.nivel_transparencia >= 70 ? 'text-emerald-400 border-emerald-900/30' : item.audit.nivel_transparencia > 33 ? 'text-amber-400 border-amber-900/30' : 'text-red-400 border-red-900/30'}`}>
+                <div className={`flex items-center gap-1 bg-canvas px-2 py-1 rounded-lg text-xs font-semibold border ${item.audit.nivel_transparencia >= 70 ? 'text-success border-success/30' : item.audit.nivel_transparencia > 33 ? 'text-warning border-warning/30' : 'text-danger border-danger/30'}`}>
                   <BarChart3 size={10} />
                   {item.audit.nivel_transparencia}%
                 </div>
@@ -411,11 +411,11 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
             </div>
 
             <Link to={`/audit/${item.boeId}`} className="text-left group/btn">
-              <h3 className="font-bold text-slate-200 line-clamp-2 text-sm leading-snug mb-2 group-hover/btn:text-blue-400 transition-colors">
+              <h3 className="font-editorial font-medium text-ink line-clamp-2 text-xl leading-snug mb-2 group-hover/btn:text-accent transition-colors">
                 {item.title}
               </h3>
               {(item.publicationDate || item.department) && (
-                <p className="mb-3 text-xs text-slate-400">
+                <p className="mb-3 text-xs text-muted">
                   {[
                     item.publicationDate && t.publishedOn(new Date(item.publicationDate).toLocaleDateString(lang, { timeZone: 'UTC' })),
                     item.department,
@@ -423,20 +423,20 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                 </p>
               )}
 
-              <div className="w-full bg-slate-950 h-1.5 rounded-full overflow-hidden mb-3 border border-slate-800/50">
+              <div className="w-full bg-canvas h-1.5 rounded-full overflow-hidden mb-3 border border-line">
                 <div
-                  className={`h-full transition-all duration-1000 ${item.audit.nivel_transparencia >= 70 ? 'bg-emerald-500' : item.audit.nivel_transparencia > 33 ? 'bg-amber-500' : 'bg-red-500'}`}
+                  className={`h-full transition-all duration-1000 ${item.audit.nivel_transparencia >= 70 ? 'bg-success' : item.audit.nivel_transparencia > 33 ? 'bg-warning' : 'bg-danger'}`}
                   style={{ width: `${item.audit.nivel_transparencia}%` }}
                 />
               </div>
 
-              <div className="flex justify-between items-center text-[10px] text-slate-500 pt-1">
+              <div className="flex justify-between items-center text-xs text-muted pt-1">
                 <span className="flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-slate-700"></span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-line"></span>
                   {t.auditedOn(new Date(item.timestamp).toLocaleDateString())}
                 </span>
-                <span className="flex items-center gap-1 text-blue-400 font-bold opacity-0 group-hover/btn:opacity-100 transition-all transform translate-x-2 group-hover/btn:translate-x-0">
-                  {t.goToAudit} <ChevronRight size={10} />
+                <span className="text-accent font-semibold">
+                  {t.goToAudit}
                 </span>
               </div>
             </Link>
