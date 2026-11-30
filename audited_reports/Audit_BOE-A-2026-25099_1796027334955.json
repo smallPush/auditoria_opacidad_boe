@@ -1,0 +1,37 @@
+{
+  "boe_id": "BOE-A-2026-25099",
+  "title": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que, en estimación de recurso, se nombra funcionaria de carrera, para la estabilización de empleo temporal, por el sistema de concurso, para el cupo de reserva de personas con discapacidad, en Cuerpos y Escalas de la Administración General del Estado, a doña María del Carmen Pavón Atencia.",
+  "timestamp": "2026-11-30T08:28:54.955Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio para la Transformación Digital y de la Función Pública",
+  "report": {
+    "nivel_transparencia": 7,
+    "analisis_critico": "El documento refleja una corrección administrativa tras un recurso de reposición interpuesto por una ciudadana. Si bien se garantiza el acceso al empleo público por el cupo de discapacidad, se detecta una rigidez burocrática significativa: la administración deniega la alteración del orden de prelación por motivos de dependencia solicitada por la interesada, alegando falta de acreditación suficiente. Esto sugiere una barrera en la aplicación efectiva del Real Decreto 2271/2004, donde la discrecionalidad técnica puede colisionar con la protección social real del colectivo de personas con discapacidad.",
+    "resumen_ciudadano": "Se nombra finalmente como funcionaria a una aspirante tras estimar su recurso en un proceso de estabilización para personas con discapacidad. Se le adjudica una plaza en el SEPE de Torremolinos, pero el Ministerio rechaza su petición de cambiar de destino por motivos de dependencia o movilidad, obligándola a aceptar el puesto asignado por orden de puntuación general.",
+    "resumen_tweet": "⚖️ El #BOE publica el nombramiento de una funcionaria tras ganar un recurso. Aunque se reconoce su plaza por discapacidad, la Administración deniega la prioridad de destino por dependencia. ¿Inclusión real o burocracia rígida? #Transparencia #Opacidad",
+    "banderas_red_flags": [
+      "Denegación de adaptación de destino por dependencia",
+      "Necesidad de recurso previo para reconocimiento de méritos",
+      "Opacidad en los criterios de acreditación de necesidad personal"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María del Carmen Pavón Atencia (obtiene la plaza tras litigio)",
+        "Ministerio de Trabajo (cubre puesto en SEPE)"
+      ],
+      "perdedores": [
+        "Flexibilidad administrativa para personas con discapacidad",
+        "Conciliación familiar y personal por motivos de dependencia"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos y Personal",
+    "banderas_rojas": [
+      "Denegación de adaptación de destino por dependencia",
+      "Necesidad de recurso previo para reconocimiento de méritos",
+      "Opacidad en los criterios de acreditación de necesidad personal"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
