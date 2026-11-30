@@ -1,0 +1,39 @@
+{
+  "boe_id": "BOE-A-2026-25085",
+  "title": "Orden PJC/1281/2026, de 23 de noviembre, por la que se otorgan destinos y se nombra personal funcionario de carrera del Cuerpo Especial de Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses.",
+  "timestamp": "2026-11-30T07:56:38.831Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 8.5,
+    "analisis_critico": "El documento detalla el nombramiento de personal altamente cualificado en el Instituto Nacional de Toxicología. Aunque el proceso parece regido por principios de mérito y capacidad, existe una opacidad inherente en el coste real que estos funcionarios de carrera suponen para las arcas públicas a largo plazo. Se observa una centralización de los recursos forenses más avanzados en Madrid, Barcelona y Sevilla, dejando regiones periféricas con menos cobertura especializada, lo cual impacta en la equidad de acceso a la justicia técnica según la geografía.",
+    "resumen_ciudadano": "El Ministerio de Justicia ha nombrado formalmente a 16 nuevos funcionarios especialistas en áreas como Química, Biología y Toxicología. Estos profesionales trabajarán en laboratorios forenses clave para el sistema judicial español, distribuidos principalmente en grandes ciudades y delegaciones territoriales específicas.",
+    "resumen_tweet": "🧪 El Ministerio de Justicia nombra a 16 nuevos especialistas fijos para el Instituto Nacional de Toxicología. Plazas en Biología, Química e Histopatología en Madrid, Sevilla y Barcelona. ⚖️ ¿Gasto eficiente o centralismo? #BOE #Opacidad #Transparencia",
+    "banderas_red_flags": [
+      "Falta de desglose presupuestario de los salarios adjudicados",
+      "Alta concentración de plazas en nodos urbanos dominantes",
+      "Diferencias en los canales de acceso (libre vs promoción interna)"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "16 nuevos funcionarios de carrera",
+        "Grandes sedes forenses (Madrid, Barcelona, Sevilla)",
+        "Ministerio de la Presidencia y Justicia"
+      ],
+      "perdedores": [
+        "Zonas rurales con baja dotación forense",
+        "Candidatos excluidos del proceso selectivo",
+        "Transparencia fiscal directa sobre el gasto de personal"
+      ]
+    },
+    "comunidad_autonoma": "Estatal / Multirregional",
+    "tipologia": "Nombramientos de Personal",
+    "banderas_rojas": [
+      "Falta de desglose presupuestario de los salarios adjudicados",
+      "Alta concentración de plazas en nodos urbanos dominantes",
+      "Diferencias en los canales de acceso (libre vs promoción interna)"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
