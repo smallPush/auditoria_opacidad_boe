@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25089",
+  "title": "Resolución de 23 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 24 de septiembre de 2026.",
+  "timestamp": "2026-11-30T08:00:15.289Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 4,
+    "analisis_critico": "La resolucion detalla 16 nombramientos bajo el regimen de 'libre designacion', un eufemismo legal para la eleccion discrecional basada en la confianza politica y no puramente en el merito competitivo. Se observa una clara tendencia a la endogamia administrativa: la mayoria de los adjudicatarios ya procedian del propio Gabinete del Ministro o del Instituto de Estudios Fiscales, lo que sugiere una consolidacion de redes internas. Los niveles de los puestos (especialmente los 29 y 30) implican las escalas salariales mas altas de la Administracion General del Estado, otorgando poder decision a perfiles seleccionados 'a dedo' en organismos clave para la politica fiscal.",
+    "resumen_ciudadano": "El Ministerio de Hacienda ha formalizado la adjudicacion de 16 cargos de alta responsabilidad, incluyendo asesores, jefes de estudios y directivos de programa. Al utilizarse el metodo de 'libre designacion', el Ministerio elige directamente a las personas sin un concurso publico basado estrictamente en puntos o examenes. La mayoria de los nombrados ya trabajaban en el mismo entorno del Ministro o en estudios fiscales, manteniendo la estructura cerrada de los organos de poder economico.",
+    "resumen_tweet": "🚩 Nueva tanda de nombramientos 'a dedo' en el Ministerio de Hacienda. 16 puestos de confianza (niveles 29-30) blindados mediante libre designacion. ¿Meritocracia o red de contactos en la cupula fiscal? 🧐 #BOE #Opacidad #Transparencia",
+    "banderas_red_flags": [
+      "Uso sistematico de libre designacion",
+      "Endogamia institucional detectada",
+      "Adjudicacion de niveles maximos (29-30)",
+      "Falta de criterios objetivos de seleccion en el texto"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Altos funcionarios de los cuerpos de Intervencion y Estadistica",
+        "Circulo de confianza del Ministerio de Hacienda",
+        "Personal de los grupos A1 y A2 con vinculos en Gabinete"
+      ],
+      "perdedores": [
+        "Funcionarios de carrera sin conexiones politicas",
+        "Principio de publicidad y merito real",
+        "Ciudadania que financia estructuras de confianza"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Nombramientos y Personal",
+    "banderas_rojas": [
+      "Uso sistematico de libre designacion",
+      "Endogamia institucional detectada",
+      "Adjudicacion de niveles maximos (29-30)",
+      "Falta de criterios objetivos de seleccion en el texto"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
