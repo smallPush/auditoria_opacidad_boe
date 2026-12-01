@@ -1,0 +1,37 @@
+{
+  "boe_id": "BOE-A-2026-25096",
+  "title": "Resolución de 18 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 8 de octubre de 2026.",
+  "timestamp": "2026-12-01T02:11:10.733Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "report": {
+    "nivel_transparencia": 4,
+    "analisis_critico": "El uso del procedimiento de 'libre designación' para un puesto de Nivel 30 (el máximo escalafón funcionarial) es una herramienta legal que permite la selección discrecional basada en la confianza. Aunque los datos del adjudicatario son públicos, el sistema oscurece los méritos específicos frente a otros candidatos, consolidando una élite administrativa ligada a la dirección política del Ministerio de Inclusión.",
+    "resumen_ciudadano": "Se ha adjudicado a dedo un puesto de Vocal Asesor de Nivel 30 en el Ministerio de Inclusión. Aunque la seleccionada es funcionaria de carrera del subgrupo A1, el método de libre designación permite al político de turno elegir a su equipo sin un concurso de méritos abierto y puramente objetivo.",
+    "resumen_tweet": "🚩 Nuevo 'dedazo' legal en el #BOE. El @inclusiongob asigna un puesto de Nivel 30 (Vocal Asesor) por libre designación. Máxima categoría con mínima transparencia en la elección. 🏛️📉 #Opacidad #Transparencia #Burocracia",
+    "banderas_red_flags": [
+      "Libre designación (discrecionalidad)",
+      "Nivel 30 (puesto de alta remuneración y poder)",
+      "Adjudicación sin desglose de puntuaciones competitivas"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Claudia Sanchez Conrado",
+        "Estructuras de confianza del Ministerio"
+      ],
+      "perdedores": [
+        "Candidatos por mérito técnico sin perfil político",
+        "Transparencia en el acceso a la alta función pública"
+      ]
+    },
+    "comunidad_autonoma": "Madrid",
+    "tipologia": "Nombramientos de Personal",
+    "banderas_rojas": [
+      "Libre designación (discrecionalidad)",
+      "Nivel 30 (puesto de alta remuneración y poder)",
+      "Adjudicación sin desglose de puntuaciones competitivas"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
