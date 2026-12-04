@@ -26,8 +26,7 @@ import {
   Send,
   ThumbsUp,
   ThumbsDown,
-  Sparkles,
-  ArrowRight,
+  MessageSquare,
 } from "lucide-react";
 import { translations, Language } from "../translations";
 import { postTweet } from "../services/twitterService";
@@ -71,11 +70,11 @@ const CustomTooltip = ({
     const isTransparency = data.name === t.transparencyLevel;
 
     return (
-      <div className="bg-slate-950 border border-slate-800 p-3 rounded-xl shadow-2xl max-w-[200px]">
-        <p className="text-sm font-bold mb-1" style={{ color: data.fill }}>
+      <div className="bg-canvas border border-line p-3 rounded-md max-w-[200px]">
+        <p className="text-sm font-semibold mb-1" style={{ color: data.fill }}>
           {data.name}: {data.value}%
         </p>
-        <p className="text-[10px] text-slate-400 leading-tight">
+        <p className="text-xs text-muted leading-tight">
           {isTransparency ? t.transparencyTooltip : t.opacityTooltip}
         </p>
       </div>
@@ -160,7 +159,7 @@ const AuditDashboard: React.FC<Props> = ({
     { name: t.opacityLevel, value: 100 - data.nivel_transparencia },
   ];
 
-  const COLORS = ["#22c55e", "#ef4444"];
+  const COLORS = ["#23664B", "#AB303C"];
   const boeUrl = `https://www.boe.es/buscar/doc.php?id=${encodeURIComponent(boeId)}`;
   const radarUrl = `${SITE_URL}${auditPath(boeId)}`;
   const pilotEntry = isPublished ? auditEvidence[boeId] : undefined;
@@ -241,7 +240,7 @@ const AuditDashboard: React.FC<Props> = ({
           <button
             onClick={handlePostTweet}
             disabled={tweetSent || isPostingTweet}
-            className={`px-4 py-2 rounded-lg font-bold text-xs flex items-center justify-center gap-2 transition-all ${tweetSent ? "bg-emerald-900/30 text-emerald-400 cursor-not-allowed border border-emerald-900/50" : "bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-900/20"}`}
+            className={`px-4 py-2 rounded-lg font-semibold text-xs flex items-center justify-center gap-2 transition-all ${tweetSent ? "bg-success/15 text-success cursor-not-allowed border border-success/50" : "bg-accent hover:bg-accent-strong text-on-accent  "}`}
           >
             {isPostingTweet ? (
               <Loader2 size={14} className="animate-spin" />
@@ -255,14 +254,14 @@ const AuditDashboard: React.FC<Props> = ({
         </div>
       )}
       <div className="flex flex-col md:flex-row gap-6">
-        <div className="flex-1 bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+        <div className="flex-1 bg-paper border border-line rounded-md p-6">
           <div className="flex justify-between items-center mb-4">
-            <h3 className="text-xl font-bold flex items-center gap-2">
-              <CheckCircle className="text-emerald-400" />
+            <h3 className="text-xl font-semibold flex items-center gap-2">
+              <CheckCircle className="text-success" />
               {t.transparencyLevel}
             </h3>
             <span
-              className={`text-4xl font-black ${data.nivel_transparencia <= 33 ? "text-red-400" : data.nivel_transparencia < 70 ? "text-amber-400" : "text-emerald-400"}`}
+              className={`text-4xl font-semibold ${data.nivel_transparencia <= 33 ? "text-danger" : data.nivel_transparencia < 70 ? "text-warning" : "text-success"}`}
             >
               {data.nivel_transparencia}%
             </span>
@@ -293,15 +292,15 @@ const AuditDashboard: React.FC<Props> = ({
               </PieChart>
             </ResponsiveContainer>
           </div>
-          <p className="text-slate-400 text-sm mt-4 italic">
+          <p className="text-muted text-sm mt-4 italic">
             {t.transparencyDesc}
           </p>
         </div>
 
-        <div className="flex-[1.5] bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col">
+        <div className="flex-[1.5] bg-paper border border-line rounded-md p-6 flex flex-col">
           <div className="flex justify-between items-start mb-4">
-            <h3 className="text-xl font-bold flex items-center gap-2">
-              <Info className="text-blue-400" />
+            <h3 className="text-xl font-semibold flex items-center gap-2">
+              <Info className="text-accent" />
               {t.citizenSummary}
             </h3>
             <div className="flex gap-2">
@@ -309,31 +308,31 @@ const AuditDashboard: React.FC<Props> = ({
                 href={boeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-slate-800 hover:bg-slate-700 px-4 py-2 rounded-lg text-sm font-bold transition-all border border-slate-700 hover:border-blue-500/50"
+                className="flex items-center gap-2 bg-surface hover:bg-line px-4 py-2 rounded-lg text-sm font-semibold transition-all border border-line hover:border-accent/50"
               >
                 <ExternalLink size={14} />
                 {t.viewOfficial}
               </a>
             </div>
           </div>
-          <div className="text-slate-200 leading-relaxed text-lg flex-1">
+          <div className="text-ink leading-relaxed text-lg flex-1">
             {data.resumen_ciudadano}
           </div>
           <div className="mt-6 flex flex-wrap gap-2">
-            <span className="bg-slate-800 px-3 py-1 rounded-full text-xs text-slate-400 font-mono">
+            <span className="bg-surface px-3 py-1 rounded-full text-xs text-muted font-mono">
               ID: {boeId}
             </span>
-            <span className="bg-emerald-950/40 text-emerald-400 px-3 py-1 rounded-full text-xs border border-emerald-900/50">
+            <span className="bg-success/15 text-success px-3 py-1 rounded-full text-xs border border-success/50">
               Gemini 3 Flash
             </span>
             {data.comunidad_autonoma && (
-              <span className="bg-blue-950/40 text-blue-400 px-3 py-1 rounded-full text-xs border border-blue-900/50 flex items-center gap-1">
+              <span className="bg-accent/15 text-accent px-3 py-1 rounded-full text-xs border border-accent/50 flex items-center gap-1">
                 <MapPin size={10} />
                 {data.comunidad_autonoma}
               </span>
             )}
             {data.tipologia && (
-              <span className="bg-purple-950/40 text-purple-400 px-3 py-1 rounded-full text-xs border border-purple-900/50 flex items-center gap-1">
+              <span className="bg-accent/15 text-accent px-3 py-1 rounded-full text-xs border border-accent/50 flex items-center gap-1">
                 <Tag size={10} />
                 {data.tipologia}
               </span>
@@ -342,14 +341,14 @@ const AuditDashboard: React.FC<Props> = ({
               const val = data.nivel_transparencia;
               let label = t.transparencyAcceptable;
               let style =
-                "bg-emerald-950/40 text-emerald-400 border-emerald-900/50";
+                "bg-success/15 text-success border-success/50";
 
               if (val <= 33) {
                 label = t.transparencyVeryBad;
-                style = "bg-red-950/40 text-red-400 border-red-900/50";
+                style = "bg-danger/15 text-danger border-danger/50";
               } else if (val < 70) {
                 label = t.transparencyBad;
-                style = "bg-amber-950/40 text-amber-400 border-amber-900/50";
+                style = "bg-warning/15 text-warning border-warning/50";
               }
 
               return (
@@ -365,28 +364,28 @@ const AuditDashboard: React.FC<Props> = ({
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
-          <h3 className="text-xl font-bold flex items-center gap-2 mb-4 text-red-400">
+        <div className="bg-paper border border-line rounded-md p-6">
+          <h3 className="text-xl font-semibold flex items-center gap-2 mb-4 text-danger">
             <AlertTriangle />
             {t.redFlags}
           </h3>
-          {citation && <p className="mb-4 text-sm text-slate-300">{t.auditEvidenceIntro}</p>}
+          {citation && <p className="mb-4 text-sm text-ink">{t.auditEvidenceIntro}</p>}
           <ul className="space-y-3">
             {data.banderas_rojas.map((flag, idx) => (
               <li
                 key={idx}
-                className="flex gap-3 items-start bg-red-950/20 border border-red-900/30 p-3 rounded-lg"
+                className="flex gap-3 items-start bg-danger/10 border border-danger/30 p-3 rounded-lg"
               >
-                <span className="text-red-500 mt-1" aria-hidden="true">•</span>
+                <span className="text-danger mt-1" aria-hidden="true">•</span>
                 <div className="min-w-0 text-sm">
-                  <p className="text-slate-300">{flag}</p>
+                  <p className="text-ink">{flag}</p>
                   {citation?.flag === flag && (
-                    <figure className="mt-3 border-l-2 border-slate-600 pl-3">
-                      <blockquote cite={boeUrl} lang="es" className="leading-relaxed text-slate-200">
+                    <figure className="mt-3 border-l-2 border-line pl-3">
+                      <blockquote cite={boeUrl} lang="es" className="leading-relaxed text-ink">
                         «{citation.quote}»
                       </blockquote>
                       <figcaption className="mt-2">
-                        <a href={boeUrl} target="_blank" rel="noopener noreferrer" className="rounded text-blue-300 underline underline-offset-2 hover:text-blue-200 focus-visible:outline focus-visible:outline-2">
+                        <a href={boeUrl} target="_blank" rel="noopener noreferrer" className="rounded text-accent underline underline-offset-2 hover:text-accent focus-visible:outline focus-visible:outline-2">
                           {t.auditSourceQuote} · <span lang="es">{citation.location}</span>
                         </a>
                       </figcaption>
@@ -398,21 +397,21 @@ const AuditDashboard: React.FC<Props> = ({
           </ul>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
-          <h3 className="text-xl font-bold flex items-center gap-2 mb-6">
-            <TrendingUp className="text-purple-400" />
+        <div className="bg-paper border border-line rounded-md p-6">
+          <h3 className="text-xl font-semibold flex items-center gap-2 mb-6">
+            <TrendingUp className="text-accent" />
             {t.impactBalance}
           </h3>
           <div className="space-y-6">
             <div>
-              <h4 className="text-emerald-400 font-semibold mb-2 flex items-center gap-2 text-sm">
+              <h4 className="text-success font-semibold mb-2 flex items-center gap-2 text-sm">
                 <CheckCircle size={14} /> {t.winners}
               </h4>
               <div className="flex flex-wrap gap-2">
                 {data.vencedores_vencidos.ganadores.map((g, idx) => (
                   <span
                     key={idx}
-                    className="bg-emerald-900/30 text-emerald-100 px-3 py-1 rounded-lg border border-emerald-800/50 text-xs"
+                    className="bg-success/15 text-success px-3 py-1 rounded-lg border border-success/50 text-xs"
                   >
                     {g}
                   </span>
@@ -420,14 +419,14 @@ const AuditDashboard: React.FC<Props> = ({
               </div>
             </div>
             <div>
-              <h4 className="text-red-400 font-semibold mb-2 flex items-center gap-2 text-sm">
+              <h4 className="text-danger font-semibold mb-2 flex items-center gap-2 text-sm">
                 <XCircle size={14} /> {t.losers}
               </h4>
               <div className="flex flex-wrap gap-2">
                 {data.vencedores_vencidos.perdedores.map((p, idx) => (
                   <span
                     key={idx}
-                    className="bg-red-900/30 text-red-100 px-3 py-1 rounded-lg border border-red-800/50 text-xs"
+                    className="bg-danger/15 text-danger px-3 py-1 rounded-lg border border-danger/50 text-xs"
                   >
                     {p}
                   </span>
@@ -440,33 +439,33 @@ const AuditDashboard: React.FC<Props> = ({
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div
-          className={`${isLoggedIn || !isPublished ? "lg:col-span-2" : "lg:col-span-3"} bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl`}
+          className={`${isLoggedIn || !isPublished ? "lg:col-span-2" : "lg:col-span-3"} bg-paper border border-line rounded-md p-8 `}
         >
-          <h3 className="text-2xl font-bold mb-6 border-b border-slate-800 pb-4 flex items-center gap-3">
-            <TrendingDown className="text-amber-400" />
+          <h3 className="text-2xl font-semibold mb-6 border-b border-line pb-4 flex items-center gap-3">
+            <TrendingDown className="text-warning" />
             {t.criticalAnalysis}
           </h3>
-          <p className="text-slate-300 leading-relaxed whitespace-pre-wrap first-letter:text-5xl first-letter:font-bold first-letter:float-left first-letter:mr-3 first-letter:mt-1">
+          <p className="text-ink leading-relaxed whitespace-pre-wrap first-letter:text-5xl first-letter:font-semibold first-letter:float-left first-letter:mr-3 first-letter:mt-1">
             {data.analisis_critico}
           </p>
         </div>
 
         {(isLoggedIn || !isPublished) && (
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col">
-            <h3 className="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-400">
+          <div className="bg-paper border border-line rounded-md p-6 flex flex-col">
+            <h3 className="text-xl font-semibold mb-4 flex items-center gap-2 text-success">
               <FileJson size={20} />
               {t.jsonExportTitle}
             </h3>
-            <div className="bg-slate-950 rounded-xl border border-slate-800 p-4 font-mono text-[10px] overflow-auto max-h-[300px] custom-scrollbar text-emerald-500/80 mb-4 flex-1">
+            <div className="bg-canvas rounded-md border border-line p-4 font-mono text-xs overflow-auto max-h-[300px] custom-scrollbar text-success mb-4 flex-1">
               <pre>{JSON.stringify(data, null, 2)}</pre>
             </div>
             <div className="flex gap-2">
               <button
                 onClick={handleCopyJson}
-                className="flex-1 flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white py-3 rounded-xl font-bold text-xs transition-all"
+                className="flex-1 flex items-center justify-center gap-2 bg-surface hover:bg-line text-ink py-3 rounded-md font-semibold text-xs transition-all"
               >
                 {copiedJson ? (
-                  <Check size={14} className="text-emerald-500" />
+                  <Check size={14} className="text-success" />
                 ) : (
                   <Copy size={14} />
                 )}
@@ -474,7 +473,7 @@ const AuditDashboard: React.FC<Props> = ({
               </button>
               <button
                 onClick={handleDownloadJson}
-                className="flex-1 flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white py-3 rounded-xl font-bold text-xs transition-all"
+                className="flex-1 flex items-center justify-center gap-2 bg-success hover:bg-success-strong text-on-accent py-3 rounded-md font-semibold text-xs transition-all"
               >
                 <Download size={14} />
                 {t.downloadJson}
@@ -486,40 +485,40 @@ const AuditDashboard: React.FC<Props> = ({
 
       <div>
         {/* Citizen Feedback Widget */}
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
+        <div className="bg-paper border border-line rounded-md p-6 flex flex-col justify-between">
           <div>
-            <h4 className="text-base font-bold text-white mb-1.5 flex items-center gap-2">
-              <Sparkles size={18} className="text-amber-400" />
+            <h4 className="text-base font-semibold text-ink mb-1.5 flex items-center gap-2">
+              <MessageSquare size={18} className="text-accent" />
               {t.citizenFeedback}
             </h4>
-            <p className="text-xs text-slate-400 mb-4">
+            <p className="text-xs text-muted mb-4">
               {t.citizenFeedbackPrompt}
             </p>
           </div>
           {feedbackGiven ? (
-            <div className="bg-emerald-950/30 border border-emerald-800/40 rounded-xl p-4 text-emerald-300 text-xs flex items-center gap-2">
-              <CheckCircle size={16} className="text-emerald-400 flex-shrink-0" />
+            <div className="bg-success/15 border border-success/40 rounded-md p-4 text-success text-xs flex items-center gap-2">
+              <CheckCircle size={16} className="text-success flex-shrink-0" />
               <span>{t.feedbackThanks}</span>
             </div>
           ) : (
             <div className="grid grid-cols-3 gap-2">
               <button
                 onClick={() => handleFeedback("clear")}
-                className="py-3 px-2 rounded-xl font-bold text-xs bg-emerald-950/30 hover:bg-emerald-900/40 text-emerald-300 border border-emerald-800/40 transition-all flex flex-col items-center gap-1 text-center"
+                className="py-3 px-2 rounded-md font-semibold text-xs bg-success/15 hover:bg-success/15 text-success border border-success/40 transition-all flex flex-col items-center gap-1 text-center"
               >
                 <ThumbsUp size={16} />
                 <span>{t.feedbackClear}</span>
               </button>
               <button
                 onClick={() => handleFeedback("confusing")}
-                className="py-3 px-2 rounded-xl font-bold text-xs bg-amber-950/30 hover:bg-amber-900/40 text-amber-300 border border-amber-800/40 transition-all flex flex-col items-center gap-1 text-center"
+                className="py-3 px-2 rounded-md font-semibold text-xs bg-warning/15 hover:bg-warning/15 text-warning border border-warning/40 transition-all flex flex-col items-center gap-1 text-center"
               >
                 <AlertTriangle size={16} />
                 <span>{t.feedbackConfusing}</span>
               </button>
               <button
                 onClick={() => handleFeedback("alarming")}
-                className="py-3 px-2 rounded-xl font-bold text-xs bg-red-950/30 hover:bg-red-900/40 text-red-300 border border-red-800/40 transition-all flex flex-col items-center gap-1 text-center"
+                className="py-3 px-2 rounded-md font-semibold text-xs bg-danger/15 hover:bg-danger/15 text-danger border border-danger/40 transition-all flex flex-col items-center gap-1 text-center"
               >
                 <ThumbsDown size={16} />
                 <span>{t.feedbackAlarming}</span>
@@ -531,13 +530,13 @@ const AuditDashboard: React.FC<Props> = ({
 
       {/* Related / Recommended Critical Audits */}
       {relatedAudits.length > 0 && (
-        <section className="bg-slate-900/40 border border-slate-800 rounded-3xl p-6 md:p-8 space-y-4">
+        <section className="bg-paper border border-line rounded-md p-6 md:p-8 space-y-4">
           <div>
-            <h3 className="text-xl font-bold text-white flex items-center gap-2">
-              <AlertTriangle size={20} className="text-amber-400" />
+            <h3 className="text-xl font-semibold text-ink flex items-center gap-2">
+              <AlertTriangle size={20} className="text-warning" />
               {t.relatedAudits}
             </h3>
-            <p className="text-slate-400 text-xs">
+            <p className="text-muted text-xs">
               {t.relatedAuditsDesc}
             </p>
           </div>
@@ -552,31 +551,31 @@ const AuditDashboard: React.FC<Props> = ({
                     onSelectAudit(item.boeId);
                   }
                 }}
-                className="bg-slate-900/80 hover:bg-slate-800/80 border border-slate-800 hover:border-slate-700 p-4 rounded-2xl text-left transition-all flex flex-col justify-between group block"
+                className="bg-paper hover:bg-surface border border-line hover:border-line p-4 rounded-md text-left transition-all flex flex-col justify-between group block"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2">
-                    <span className="font-mono text-[10px] text-slate-500">
+                    <span className="font-mono text-xs text-muted">
                       {item.boeId}
                     </span>
                     <span
-                      className={`text-xs font-black px-2 py-0.5 rounded-md ${
+                      className={`text-xs font-semibold px-2 py-0.5 rounded-md ${
                         item.audit.nivel_transparencia <= 33
-                          ? "bg-red-950/40 text-red-400 border border-red-900/40"
+                          ? "bg-danger/15 text-danger border border-danger/40"
                           : item.audit.nivel_transparencia < 70
-                          ? "bg-amber-950/40 text-amber-400 border border-amber-900/40"
-                          : "bg-emerald-950/40 text-emerald-400 border border-emerald-900/40"
+                          ? "bg-warning/15 text-warning border border-warning/40"
+                          : "bg-success/15 text-success border border-success/40"
                       }`}
                     >
                       {item.audit.nivel_transparencia}%
                     </span>
                   </div>
-                  <h4 className="text-sm font-semibold text-slate-200 line-clamp-2 group-hover:text-white mb-2">
+                  <h4 className="text-sm font-semibold text-ink line-clamp-2 group-hover:text-ink mb-2">
                     {item.title}
                   </h4>
                 </div>
-                <span className="text-xs font-bold text-blue-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform mt-3">
-                  {t.viewAudit} <ArrowRight size={12} />
+                <span className="text-xs font-semibold text-accent flex items-center gap-1 mt-3">
+                  {t.viewAudit}
                 </span>
               </a>
             ))}

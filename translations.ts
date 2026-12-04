@@ -4,7 +4,7 @@ export type Translations = typeof translations.es;
 
 export const translations = {
   es: {
-    badge: "Agente de Inteligencia Cívica de Élite",
+    badge: "Auditoría ciudadana",
     title: "Auditoria del BOE",
     subtitle: "Monitorización ciudadana del BOE. Detectando lenguaje opaco y desviaciones presupuestarias con IA.",
     searchPlaceholder: "Palabras clave, ID o enlace del BOE",
@@ -301,7 +301,7 @@ export const translations = {
     faqA3: "Los documentos proceden del BOE. Puedes abrir la publicación oficial desde cada resultado y contrastar el análisis.",
   },
   en: {
-    badge: "Elite Civic Intelligence Agent",
+    badge: "Citizen-led auditing",
     title: "BOE Audit",
     subtitle: "Civic monitoring of the BOE. Detecting opaque language with AI.",
     searchPlaceholder: "Keywords, BOE ID or link",

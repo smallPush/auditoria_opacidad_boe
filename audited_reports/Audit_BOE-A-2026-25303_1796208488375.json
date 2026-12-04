@@ -1,0 +1,38 @@
+{
+  "boe_id": "BOE-A-2026-25303",
+  "title": "Resolución de 22 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Astrónomos.",
+  "timestamp": "2026-12-02T10:48:08.375Z",
+  "publicationDate": "2026-12-02",
+  "department": "Ministerio de Transportes y Movilidad Sostenible",
+  "report": {
+    "nivel_transparencia": 6.5,
+    "analisis_critico": "Aunque el documento sigue el estándar formal del BOE, presenta una desconexión semántica entre el departamento (Transportes y Movilidad Sostenible) y la función (Astronomía), justificada únicamente por la estructura orgánica interna (IGN). Se utiliza el marco del Plan de Recuperación, Transformación y Resiliencia para justificar la convocatoria de apenas 4 plazas, lo que sugiere una utilización retórica de los fondos europeos para cubrir vacantes estructurales mínimas. La cláusula 6.3 permite el uso de medios telemáticos de forma discrecional por el tribunal, lo que puede generar asimetrías de información o fallos técnicos no imputables al aspirante.",
+    "resumen_ciudadano": "Se convocan 4 plazas para funcionarios del Cuerpo de Astrónomos, destinadas principalmente a Guadalajara. El proceso incluye 4 exámenes eliminatorios, un curso selectivo y una tasa de examen de 31,10 euros. Es una oportunidad para titulados superiores en áreas científicas.",
+    "resumen_tweet": "🔭 ¿4 astrónomos para salvar la movilidad sostenible? El Ministerio convoca plazas bajo el Plan de Recuperación 🇪🇺. Solo 4 vacantes en Guadalajara con tasas de 31€. Ciencia bajo control administrativo. #BOE #Opacidad #Transparencia #Oposiciones2026",
+    "banderas_red_flags": [
+      "Escasa oferta (4 plazas) para un cuerpo nacional, aumentando el riesgo de discrecionalidad",
+      "Uso de terminología del Plan de Recuperación para contrataciones de personal muy específicas",
+      "Discrecionalidad en la implementación de medios telemáticos para los ejercicios"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Titulados superiores (Licenciados/Ingenieros) con alta especialización científica",
+        "Sector servicios de Guadalajara por la localización de las plazas",
+        "Academias de preparación de oposiciones de nicho"
+      ],
+      "perdedores": [
+        "Científicos sin capacidad económica para costear el tiempo de preparación (coste de oportunidad)",
+        "Aspirantes que sufran incidencias técnicas en la fase telemática discrecional"
+      ]
+    },
+    "comunidad_autonoma": "Castilla-La Mancha",
+    "tipologia": "Empleo Público - Convocatoria de Oposición",
+    "banderas_rojas": [
+      "Escasa oferta (4 plazas) para un cuerpo nacional, aumentando el riesgo de discrecionalidad",
+      "Uso de terminología del Plan de Recuperación para contrataciones de personal muy específicas",
+      "Discrecionalidad en la implementación de medios telemáticos para los ejercicios"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

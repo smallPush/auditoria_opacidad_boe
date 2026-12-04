@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25095",
+  "title": "Orden DCA/1283/2026, de 25 de noviembre, por la que se nombran vocales del Consejo Consultivo del Organismo Autónomo Agencia Española de Seguridad Alimentaria y Nutrición.",
+  "timestamp": "2026-12-01T01:52:03.011Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+  "report": {
+    "nivel_transparencia": 6,
+    "analisis_critico": "El documento detalla los nombres de los nuevos vocales del Consejo Consultivo de la AESAN, pero incurre en una opacidad financiera total al no mencionar dietas, remuneraciones o presupuesto asignado a este órgano. Existe una contradiccion flagrante: se excluye al Consejo General de Dietistas-Nutricionistas bajo una excusa burocratica en una agencia que lleva 'Nutricion' en su nombre. La estructura del consejo favorece claramente a los lobbies de la gran industria alimentaria (FIAB) y la gran distribucion (ANGED, ASEDAS), diluyendo la representacion de los agricultores mediante un sistema de rotacion que impide la continuidad de su influencia frente a la estabilidad de los gigantes corporativos.",
+    "resumen_ciudadano": "Se han nombrado los nuevos asesores de la Agencia Española de Seguridad Alimentaria y Nutricion. El grupo incluye a representantes de consumidores, medicos, veterinarios y grandes empresas de alimentacion. Sin embargo, los nutricionistas profesionales se han quedado fuera por ahora y no se explica cuanto costara mantener este consejo a las arcas publicas.",
+    "resumen_tweet": "🚨 Renovacion en la AESAN: La agencia de 'Nutricion' nombra sus vocales pero deja fuera a los nutricionistas por 'tramites'. Ganan peso los grandes lobbies de la distribucion y la industria alimentaria 🥩🛒 ¿Vigilamos al vigilante? #BOE #Opacidad #Transparencia",
+    "banderas_red_flags": [
+      "Exclusion del colectivo de nutricionistas en un organismo de nutricion",
+      "Preponderancia de lobbies industriales sobre criterios cientificos o tecnicos",
+      "Ausencia de informacion sobre costes y dietas de los vocales",
+      "Fragmentacion representativa del sector primario frente a la gran distribucion"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Federacion de Industrias de Alimentacion y Bebidas (FIAB)",
+        "Lobbies de la gran distribucion (ANGED, ASEDAS)",
+        "Colegios Profesionales tradicionales"
+      ],
+      "perdedores": [
+        "Dietistas-Nutricionistas (excluidos explicitamente)",
+        "Agricultores (representacion fragmentada y rotatoria)",
+        "Contribuyentes (por falta de datos financieros)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Nombramientos y Sector Alimentario",
+    "banderas_rojas": [
+      "Exclusion del colectivo de nutricionistas en un organismo de nutricion",
+      "Preponderancia de lobbies industriales sobre criterios cientificos o tecnicos",
+      "Ausencia de informacion sobre costes y dietas de los vocales",
+      "Fragmentacion representativa del sector primario frente a la gran distribucion"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

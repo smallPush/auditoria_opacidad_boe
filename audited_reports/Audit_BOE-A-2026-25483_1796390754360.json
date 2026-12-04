@@ -1,0 +1,40 @@
+{
+  "boe_id": "BOE-A-2026-25483",
+  "title": "Orden ECM/1314/2026, de 27 de noviembre, por la que se modifica la Orden ETD/374/2022, de 25 de abril, por la que se establece el sistema de reaseguro a cargo del Consorcio de Compensación de Seguros en materia de responsabilidad civil por daños nucleares.",
+  "timestamp": "2026-12-04T13:25:54.360Z",
+  "publicationDate": "2026-12-04",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 5,
+    "analisis_critico": "La Orden ECM/1314/2026 representa una clara transferencia de riesgo financiero desde el sector privado hacia el sector público. Ante la negativa del mercado asegurador privado (ARN) de cubrir reclamaciones por daños nucleares en el largo plazo (de 10 a 30 años), el Estado interviene a través del Consorcio de Compensación de Seguros. El aspecto más crítico es la inclusión de los 'gastos de defensa jurídica e intereses legales' en el reaseguro público, lo que significa que el fondo del Consorcio —nutrido por los recargos en las pólizas de todos los ciudadanos— costeará los abogados y costas judiciales de las centrales nucleares en litigios prolongados. La retroactividad al 1 de enero de 2026 sugiere la necesidad de legalizar situaciones contables o siniestros ya en curso durante el año.",
+    "resumen_ciudadano": "El Gobierno ha modificado la normativa para que el Estado, a través del Consorcio de Compensación de Seguros, asuma los costes de abogados, juicios e intereses de las centrales nucleares en caso de accidentes con reclamaciones a largo plazo (hasta 30 años). Las aseguradoras privadas han admitido que no tienen capacidad para cubrir estos riesgos, por lo que el sector público actúa como respaldo financiero. Además, se simplifica el seguro de las centrales de Ascó I y II para que operen bajo una sola póliza.",
+    "resumen_tweet": "☢️ El Estado asume con dinero público los gastos de defensa y juicios de las nucleares por accidentes a largo plazo. Las aseguradoras privadas se quitan el riesgo y el Consorcio de Seguros (que pagas tú) rescata al sector. #BOE #Opacidad #Transparencia 💸",
+    "banderas_red_flags": [
+      "Transferencia de riesgo de la industria privada al sector público",
+      "Reconocimiento de incapacidad del mercado asegurador privado",
+      "Aplicación retroactiva de la normativa al inicio de año",
+      "Ambigüedad en el impacto total de los gastos de defensa jurídica asumidos"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Explotadores de centrales nucleares (ahorro en coberturas privadas)",
+        "Agrupación de Aseguradores de Riesgos Nucleares (ARN)",
+        "Empresas eléctricas titulares de Ascó I y II"
+      ],
+      "perdedores": [
+        "Consorcio de Compensación de Seguros (mayor exposición a pérdidas)",
+        "Contribuyentes y asegurados (el fondo se nutre de recargos en pólizas ciudadanas)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Financiera y Energética",
+    "banderas_rojas": [
+      "Transferencia de riesgo de la industria privada al sector público",
+      "Reconocimiento de incapacidad del mercado asegurador privado",
+      "Aplicación retroactiva de la normativa al inicio de año",
+      "Ambigüedad en el impacto total de los gastos de defensa jurídica asumidos"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

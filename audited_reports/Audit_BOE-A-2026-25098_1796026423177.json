@@ -1,0 +1,38 @@
+{
+  "boe_id": "BOE-A-2026-25098",
+  "title": "Resolución de 20 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, por promoción interna, del Cuerpo de Ingenieros Técnicos de Arsenales de la Armada.",
+  "timestamp": "2026-11-30T08:13:43.177Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio para la Transformación Digital y de la Función Pública",
+  "report": {
+    "nivel_transparencia": 8,
+    "analisis_critico": "Se formaliza el nombramiento de 9 funcionarios de carrera por promocion interna en el cuerpo tecnico de la Armada. El hallazgo mas alarmante es la segregacion de genero total: el 100% de los nombrados son hombres. Aunque la transparencia administrativa es correcta al detallar niveles (24) y complementos (6.450,92 euros), el proceso refuerza una estructura militarizada y masculinizada. La promocion interna, si bien legal, limita la renovacion de perfiles y la entrada de talento externo mas diverso.",
+    "resumen_ciudadano": "Nombramiento definitivo de 9 ingenieros tecnicos para arsenales de la Marina en Ferrol, Cadiz, Madrid, Cartagena y Las Palmas. Estos puestos acceden a un nivel salarial 24 tras un proceso restringido a quienes ya estaban en la administracion.",
+    "resumen_tweet": "9 nuevos ingenieros para la Armada... y NI UNA SOLA MUJER. 🚫👩‍🔬 La promocion interna en los Arsenales de la Marina sigue siendo un club masculino. Sueldos nivel 24 y complementos blindados. ¿Donde esta la paridad real? ⚓📉 #BOE #Opacidad #Transparencia",
+    "banderas_red_flags": [
+      "Brecha de genero absoluta: 0% de mujeres seleccionadas",
+      "Endogamia institucional via promocion interna",
+      "Concentracion de puestos tecnicos en centros logisticos militares de alta opacidad operativa"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Los 9 funcionarios seleccionados (Lopex, Ortega, Izquierdo, et al.)",
+        "Ministerio de Defensa (refuerzo de personal tecnico en arsenales)"
+      ],
+      "perdedores": [
+        "Mujeres ingenieras (exclusion total en la lista)",
+        "Candidatos externos al sector publico",
+        "Diversidad de genero en la funcion publica militar"
+      ]
+    },
+    "comunidad_autonoma": "Multiterritorial (Galicia, Madrid, Andalucia, Murcia, Canarias)",
+    "tipologia": "Nombramientos de Personal",
+    "banderas_rojas": [
+      "Brecha de genero absoluta: 0% de mujeres seleccionadas",
+      "Endogamia institucional via promocion interna",
+      "Concentracion de puestos tecnicos en centros logisticos militares de alta opacidad operativa"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

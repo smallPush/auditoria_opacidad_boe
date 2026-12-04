@@ -92,10 +92,10 @@ const App: React.FC = () => {
   const t = translations[lang];
   const requiredPasswordHash = import.meta.env.VITE_AGENT_PASSWORD_HASH;
   const historyNotice = (
-    <div role="status" className="flex flex-wrap items-center gap-3 p-4 text-sm text-slate-300">
+    <div role="status" className="flex flex-wrap items-center gap-3 p-4 text-sm text-ink">
       {historyStatus === "error" ? t.auditCatalogLoadFailed : t.loadingAuditHistory}
       {historyStatus === "error" && (
-        <button type="button" className="text-blue-300 underline" onClick={() => setHistoryAttempt(attempt => attempt + 1)}>
+        <button type="button" className="text-accent underline" onClick={() => setHistoryAttempt(attempt => attempt + 1)}>
           {t.retryBtn}
         </button>
       )}
@@ -311,25 +311,25 @@ const App: React.FC = () => {
         <button
           onClick={closeCredentials}
           aria-label={t.closeCredentialForm}
-          className="absolute top-6 right-6 text-slate-500 hover:text-white transition-colors"
+          className="absolute top-6 right-6 text-muted hover:text-ink transition-colors"
         >
           <ArrowLeft size={24} />
         </button>
 
-        {!isHome && <div className="inline-flex items-center justify-center w-20 h-20 bg-blue-600/10 rounded-3xl border border-blue-600/20 text-blue-500 mb-2 rotate-3">
+        {!isHome && <div className="inline-flex items-center justify-center w-20 h-20 bg-accent/10 rounded-3xl border border-accent/20 text-accent mb-2 rotate-3">
           <Lock size={40} />
         </div>}
 
         <div className="space-y-3">
-          <h2 id="credentials-title" className="text-3xl font-black text-white">{isHome ? t.homeSession : t.loginTitle}</h2>
-          {(!isHome || requiredPasswordHash) && <p className="text-slate-400 text-sm">{t.loginSubtitle}</p>}
+          <h2 id="credentials-title" className="text-3xl font-black text-ink">{isHome ? t.homeSession : t.loginTitle}</h2>
+          {(!isHome || requiredPasswordHash) && <p className="text-muted text-sm">{t.loginSubtitle}</p>}
         </div>
 
         <div className="space-y-4">
           {requiredPasswordHash && (
             <div className="space-y-4">
               <div className="relative group">
-                <div className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-blue-400 transition-colors">
+                <div className="absolute left-4 top-1/2 -translate-y-1/2 text-muted group-focus-within:text-accent transition-colors">
                   <KeyRound size={18} />
                 </div>
                 <input
@@ -339,22 +339,22 @@ const App: React.FC = () => {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleLogin()}
-                  className={`w-full bg-slate-950/50 border ${loginError ? "border-red-500 animate-shake" : "border-slate-800 group-hover:border-slate-700 focus:border-blue-500"} rounded-2xl py-4 pl-12 pr-4 outline-none text-white transition-all font-mono`}
+                  className={`w-full bg-canvas border ${loginError ? "border-danger animate-shake" : "border-line group-hover:border-line focus:border-accent"} rounded-md py-4 pl-12 pr-4 outline-none text-ink transition-all font-mono`}
                   autoFocus
                 />
                 {loginError && (
-                  <p className="text-[10px] text-red-400 mt-2 text-left font-medium">
+                  <p className="text-xs text-danger mt-2 text-left font-medium">
                     {t.invalidPassword}
                   </p>
                 )}
               </div>
               <button
                 onClick={handleLogin}
-                className="w-full bg-blue-600 hover:bg-blue-500 text-white py-4 rounded-2xl font-bold text-lg shadow-xl shadow-blue-900/20 transition-all active:scale-[0.98] flex items-center justify-center gap-2 group"
+                className="w-full bg-accent hover:bg-accent-strong text-on-accent py-4 rounded-md font-semibold text-lg transition-all flex items-center justify-center gap-2 group"
               >
                 <ShieldCheck
                   size={20}
-                  className="group-hover:scale-110 transition-transform"
+                  className="transition-transform"
                 />
                 {t.loginBtn}
               </button>
@@ -362,16 +362,16 @@ const App: React.FC = () => {
           )}
 
           <div className="relative py-4 flex items-center gap-4">
-            <div className="flex-1 h-px bg-slate-800"></div>
-            <span className="text-slate-600 text-xs font-bold uppercase tracking-widest">
+            <div className="flex-1 h-px bg-surface"></div>
+            <span className="text-muted text-xs font-bold uppercase tracking-widest">
               {isHome && !requiredPasswordHash ? t.configureAuditKey : t.orEnterApiKey}
             </span>
-            <div className="flex-1 h-px bg-slate-800"></div>
+            <div className="flex-1 h-px bg-surface"></div>
           </div>
 
           <div className="space-y-4">
             <div className="relative group">
-              <div className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-emerald-400 transition-colors">
+              <div className="absolute left-4 top-1/2 -translate-y-1/2 text-muted group-focus-within:text-success transition-colors">
                 <Database size={18} />
               </div>
               <input
@@ -381,13 +381,13 @@ const App: React.FC = () => {
                 value={tempApiKey}
                 onChange={(e) => setTempApiKey(e.target.value)}
                 onKeyDown={(e) => e.key === "Enter" && handleApiKeySubmit()}
-                className="w-full bg-slate-950/50 border border-slate-800 group-hover:border-slate-700 focus:border-emerald-500 rounded-2xl py-4 pl-12 pr-4 outline-none text-white transition-all font-mono text-sm"
+                className="w-full bg-canvas border border-line group-hover:border-line focus:border-success rounded-md py-4 pl-12 pr-4 outline-none text-ink transition-all font-mono text-sm"
               />
             </div>
 
             {isLoggedIn && (
               <div className="relative group">
-                <div className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 group-focus-within:text-blue-400 transition-colors">
+                <div className="absolute left-4 top-1/2 -translate-y-1/2 text-muted group-focus-within:text-accent transition-colors">
                   <ExternalLink size={18} />
                 </div>
                 <input
@@ -401,21 +401,21 @@ const App: React.FC = () => {
                       e.target.value,
                     );
                   }}
-                  className="w-full bg-slate-950/50 border border-slate-800 group-hover:border-slate-700 focus:border-blue-500 rounded-2xl py-4 pl-12 pr-4 outline-none text-white transition-all font-mono text-sm"
+                  className="w-full bg-canvas border border-line group-hover:border-line focus:border-accent rounded-md py-4 pl-12 pr-4 outline-none text-ink transition-all font-mono text-sm"
                 />
               </div>
             )}
-            <p className="text-[10px] text-slate-500 text-left px-2">
+            <p className="text-xs text-muted text-left px-2">
               {t.apiKeyNote}
             </p>
             <button
               onClick={handleApiKeySubmit}
               disabled={tempApiKey.length < 15}
-              className="w-full bg-emerald-600/10 hover:bg-emerald-600 text-emerald-500 hover:text-white border border-emerald-600/20 py-4 rounded-2xl font-bold text-lg transition-all active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 group"
+              className="w-full bg-success/10 hover:bg-success-strong text-success hover:text-on-accent border border-success/20 py-4 rounded-md font-semibold text-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 group"
             >
               <Zap
                 size={18}
-                className="group-hover:scale-110 transition-transform"
+                className="transition-transform"
               />
               {t.useApiKeyBtn}
             </button>
@@ -425,7 +425,7 @@ const App: React.FC = () => {
   );
 
   return (
-    <div className={isHome ? "home-page" : "min-h-screen bg-slate-950 text-slate-200 selection:bg-blue-500/30"}>
+    <div className={isHome ? "home-page" : "min-h-screen bg-canvas text-ink selection:bg-accent/30"}>
       <GoogleAnalytics />
       <Navbar
         currentView={getCurrentView()}
@@ -441,7 +441,7 @@ const App: React.FC = () => {
       />
 
       <div ref={routeContent} tabIndex={-1} className={isHome ? "outline-none" : "max-w-7xl mx-auto px-4 pt-4 pb-16 md:pt-4 md:pb-24 mt-20 md:mt-24 outline-none"}>
-        <Suspense fallback={<p role="status" className="p-4 text-slate-300">{t.loadingPage}</p>}>
+        <Suspense fallback={<p role="status" className="p-4 text-ink">{t.loadingPage}</p>}>
         <Routes>
           <Route path="/" element={
             <AuditHome
@@ -482,24 +482,24 @@ const App: React.FC = () => {
                     "Archivo",
                   ]}
                 />
-                <div className="border-b border-slate-800 pb-6 flex items-center justify-between">
+                <div className="border-b border-line pb-6 flex items-center justify-between">
                   <div>
-                    <h2 className="text-3xl font-black flex items-center gap-3 text-white">
-                      <History className="text-purple-500" size={32} />
+                    <h2 className="text-3xl font-semibold flex items-center gap-3 text-ink">
+                      <History className="text-accent" size={32} />
                       {t.historyTitle}
                     </h2>
-                    <p className="text-slate-500 text-sm font-medium uppercase tracking-widest mt-1">
+                    <p className="text-muted text-sm font-medium uppercase tracking-widest mt-1">
                       {t.historySubtitle}
                     </p>
                   </div>
                   {history.length > 0 && (
-                    <span className="bg-purple-950/40 text-purple-400 px-4 py-1.5 rounded-full text-xs font-bold border border-purple-900/50">
+                    <span className="bg-accent/15 text-accent px-4 py-1.5 rounded-full text-xs font-semibold border border-accent/50">
                       {history.length} Auditorías
                     </span>
                   )}
                 </div>
 
-                <div className="bg-slate-900/20 border border-slate-800 rounded-3xl min-h-[500px]">
+                <div className="bg-paper border border-line rounded-md min-h-[500px]">
                   {historyStatus === "ready" ? <HistoryDashboard
                     history={history}
                     onImport={canSaveAuditFiles ? handleImportData : undefined}
@@ -583,15 +583,15 @@ const App: React.FC = () => {
         </Routes>
         </Suspense>
 
-        {!isHome && <footer className="mt-24 pt-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+        {!isHome && <footer className="mt-24 pt-12 border-t border-line text-center text-muted text-sm">
           <p>&copy; 2026 Spanish BOE Transparency Auditor. {t.footerDesc}</p>
           <div className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-3">
-            <a href={FEED_PATH} className="inline-flex items-center gap-2 hover:text-blue-400 transition-colors">
+            <a href={FEED_PATH} className="inline-flex items-center gap-2 hover:text-accent transition-colors">
               <Rss size={16} aria-hidden="true" /> {t.followRss}
             </a>
             <Link
               to="/privacy"
-              className="hover:text-blue-400 transition-colors"
+              className="hover:text-accent transition-colors"
             >
               {t.privacyPolicy}
             </Link>
@@ -602,8 +602,8 @@ const App: React.FC = () => {
             {renderLoginForm()}
           </dialog>
         ) : (
-          <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-300">
-            <div className="w-full max-w-md bg-slate-900 border border-slate-800 p-8 md:p-12 rounded-[2.5rem] shadow-2xl text-center space-y-8 relative animate-in zoom-in duration-300">
+          <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-ink/40 animate-in fade-in duration-300">
+            <div className="w-full max-w-md bg-paper border border-line p-8 md:p-12 rounded-[2.5rem] shadow-2xl text-center space-y-8 relative animate-in zoom-in duration-300">
               {renderLoginForm()}
             </div>
           </div>

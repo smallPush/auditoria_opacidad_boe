@@ -1,0 +1,41 @@
+{
+  "boe_id": "BOE-A-2026-25031",
+  "title": "Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.",
+  "timestamp": "2026-11-29T07:11:48.087Z",
+  "publicationDate": "2026-11-28",
+  "department": "Comunidad Foral de Navarra",
+  "report": {
+    "nivel_transparencia": 6.5,
+    "analisis_critico": "La Ley Foral 16/2026 de Navarra presenta una estructura clásica de 'institucionalización de la participación'. Bajo el concepto innovador de 'Justicia Intergeneracional', la norma dedica gran parte de su articulado a la creación y blindaje de una burocracia específica (Instituto Navarro de la Juventud, Foro de la Juventud, Red de Profesionales). El riesgo principal reside en la ambigüedad del Artículo 79 ('Participación de las personas usuarias en la financiación'), que podría abrir la puerta a copagos en servicios públicos juveniles. Además, la creación de un 'Censo de organizaciones juveniles' (Art. 23) funciona como un mecanismo de control estatal sobre el asociacionismo civil, filtrando qué grupos tienen acceso a recursos según su grado de formalización.",
+    "resumen_ciudadano": "Esta ley reorganiza cómo Navarra gestiona su juventud (14-30 años). Crea nuevos órganos de participación y una 'Estrategia de Juventud', pero también establece un régimen sancionador para actividades juveniles y permite que los jóvenes tengan que pagar por usar ciertos servicios públicos. Se introduce un informe obligatorio para medir cómo las leyes afectan a las generaciones futuras.",
+    "resumen_tweet": "Navarra estrena Ley de Juventud 🏛️. Mucho 'empoderamiento' pero ojo al Art. 79: abre la puerta a que los jóvenes paguen por servicios públicos 💸. Se crea más burocracia y un censo para controlar asociaciones. #BOE #Opacidad #Transparencia #Navarra",
+    "banderas_red_flags": [
+      "Ambigüedad financiera en el copago de servicios (Art. 79)",
+      "Institucionalización del asociacionismo mediante censo obligatorio (Art. 23)",
+      "Creación de una estructura de inspectores con potestad sancionadora amplia (Art. 80-86)",
+      "Gastos en 'Informes de Impacto Intergeneracional' sin metodología vinculante definida"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Estructura administrativa del Instituto Navarro de la Juventud",
+        "Asociaciones juveniles formalizadas (acceso a subvenciones)",
+        "Cuerpo de inspectores y profesionales del sector juventud"
+      ],
+      "perdedores": [
+        "Grupos informales de jóvenes (quedan fuera del sistema de apoyo)",
+        "Usuarios de servicios públicos (posible copago futuro)",
+        "Contribuyentes (mantenimiento de nuevos órganos consultivos con funciones solapadas)"
+      ]
+    },
+    "comunidad_autonoma": "Navarra",
+    "tipologia": "Ley Foral de Juventud y Justicia Intergeneracional",
+    "banderas_rojas": [
+      "Ambigüedad financiera en el copago de servicios (Art. 79)",
+      "Institucionalización del asociacionismo mediante censo obligatorio (Art. 23)",
+      "Creación de una estructura de inspectores con potestad sancionadora amplia (Art. 80-86)",
+      "Gastos en 'Informes de Impacto Intergeneracional' sin metodología vinculante definida"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

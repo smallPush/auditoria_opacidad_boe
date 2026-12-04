@@ -28,13 +28,13 @@ const Pagination: React.FC<PaginationProps> = ({
 
   const start = Math.min((currentPage - 1) * itemsPerPage + 1, totalItems);
   const end = Math.min(currentPage * itemsPerPage, totalItems);
-  const buttonClass = editorialLabels ? "home-button" : "p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:bg-slate-800 disabled:opacity-30 disabled:hover:bg-slate-900 transition-colors";
+  const buttonClass = editorialLabels ? "home-button" : "p-2 rounded-lg bg-paper border border-line text-muted hover:text-ink hover:bg-surface disabled:opacity-30 disabled:hover:bg-paper transition-colors";
 
   return (
-    <div className={editorialLabels ? "home-pagination" : "flex items-center justify-between border-t border-slate-800 pt-4 mt-4"}>
+    <div className={editorialLabels ? "home-pagination" : "flex items-center justify-between border-t border-line pt-4 mt-4"}>
       {editorialLabels ? <p role="status">{editorialLabels.range(start, end, totalItems)}</p> : (
-        <div className="text-xs text-slate-500 font-mono">
-          Showing <span className="text-slate-300 font-bold">{start}</span> to <span className="text-slate-300 font-bold">{end}</span> of <span className="text-slate-300 font-bold">{totalItems}</span> {label}
+        <div className="text-xs text-muted font-mono">
+          Showing <span className="text-ink font-bold">{start}</span> to <span className="text-ink font-bold">{end}</span> of <span className="text-ink font-bold">{totalItems}</span> {label}
         </div>
       )}
       <div className="flex gap-2">
@@ -47,7 +47,7 @@ const Pagination: React.FC<PaginationProps> = ({
         >
           <ChevronLeft size={16} />
         </button>
-        <span className={editorialLabels ? "home-page-number" : "flex items-center justify-center px-4 rounded-lg bg-slate-900 border border-slate-800 text-xs font-bold text-slate-400"}>
+        <span className={editorialLabels ? "home-page-number" : "flex items-center justify-center px-4 rounded-lg bg-paper border border-line text-xs font-bold text-muted"}>
           {currentPage} / {totalPages}
         </span>
         <button

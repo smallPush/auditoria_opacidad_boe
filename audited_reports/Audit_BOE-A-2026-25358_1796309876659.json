@@ -1,0 +1,38 @@
+{
+  "boe_id": "BOE-A-2026-25358",
+  "title": "Orden HAC/1300/2026, de 24 de noviembre, por la que se modifica la Orden HAP/2662/2012, de 13 de diciembre, por la que se aprueba el modelo 696 de autoliquidación, y el modelo 695 de solicitud de devolución, de la tasa por ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social y se determinan el lugar, forma, plazos y los procedimientos de presentación.",
+  "timestamp": "2026-12-03T14:57:56.659Z",
+  "publicationDate": "2026-12-03",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 7,
+    "analisis_critico": "Esta orden ministerial consolida la digitalización forzosa de la administración tributaria en el ámbito judicial. Bajo la premisa de 'modernización', se elimina la posibilidad de gestión física (predeclaración) de las tasas, lo que supone un impacto de clase al ignorar la brecha digital de los sectores más vulnerables. Llama la atención que la eliminación de casillas declaradas inconstitucionales por el Tribunal Constitucional en 2016 se ejecute formalmente en estos modelos con una década de demora, lo que revela una inercia administrativa preocupante.",
+    "resumen_ciudadano": "Si tienes que pagar o pedir una devolución de tasas judiciales (Modelo 696/695), a partir de 2027 ya no podrás hacerlo en papel ni llevar el formulario al banco físicamente. El proceso será exclusivamente online. Se eliminan definitivamente las referencias a tasas en el orden social y contencioso que ya no eran legales.",
+    "resumen_tweet": "🏛️ El #BOE decreta el fin del papel en las tasas judiciales. Los modelos 696 y 695 serán 100% digitales en 2027. Menos burocracia para el Estado, pero más barreras para quienes no dominan internet. #Transparencia #Justicia #Opacidad",
+    "banderas_red_flags": [
+      "Exclusividad de vía electrónica (Brecha Digital)",
+      "Eliminación de la predeclaración presencial",
+      "Actualización normativa con 10 años de retraso respecto a sentencias del TC"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Agencia Tributaria (ahorro en gestión)",
+        "Grandes despachos de abogados (procesos automatizados)"
+      ],
+      "perdedores": [
+        "Ciudadanos de avanzada edad",
+        "Personas sin acceso a medios digitales",
+        "Pequeños contribuyentes"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Modificación de Modelos Tributarios",
+    "banderas_rojas": [
+      "Exclusividad de vía electrónica (Brecha Digital)",
+      "Eliminación de la predeclaración presencial",
+      "Actualización normativa con 10 años de retraso respecto a sentencias del TC"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}

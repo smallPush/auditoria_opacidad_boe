@@ -1,0 +1,40 @@
+{
+  "boe_id": "BOE-A-2026-25092",
+  "title": "Resolución de 20 de noviembre de 2026, de la Delegación del Gobierno en la Comunidad Autónoma de Cataluña, por la que se resuelve parcialmente la convocatoria de libre designación, efectuada por Resolución de 28 de septiembre de 2026.",
+  "timestamp": "2026-12-01T01:50:04.770Z",
+  "publicationDate": "2026-11-30",
+  "department": "Ministerio de Política Territorial y Memoria Democrática",
+  "report": {
+    "nivel_transparencia": 4,
+    "analisis_critico": "Se trata de un nombramiento bajo la modalidad de 'libre designación', un mecanismo legal que permite la elección discrecional de funcionarios para puestos de confianza, evitando el concurso de méritos abierto. La adjudicación de un nivel 29 (el segundo más alto en la administración española) a una funcionaria proveniente del Ministerio de Ciencia para dirigir la Oficina de Extranjería en Barcelona plantea dudas sobre la idoneidad técnica específica frente a la afinidad política o jerárquica. La opacidad reside en la 'valoración efectuada por los organismos competentes' que no se desglosa ni se justifica públicamente.",
+    "resumen_ciudadano": "El Gobierno ha asignado de forma discrecional la Jefatura de la Oficina de Extranjería en Barcelona a una funcionaria del grupo A1. El puesto conlleva un nivel de responsabilidad máximo y un complemento salarial de 19.667,48 euros adicionales al sueldo base. Al ser 'libre designación', no ha habido un proceso de competición pública basado estrictamente en puntuaciones de examen, sino en la confianza del órgano directivo.",
+    "resumen_tweet": "🚩 Nuevo 'dedazo' en el #BOE. Adjudicada por libre designación la Jefatura de Extranjería en Barcelona. Nivel 29 y +19k€ de complemento específico. ¿Mérito o confianza? La gestión de fronteras en manos de la élite administrativa. 🕵️‍♂️ #Transparencia #Opacidad",
+    "banderas_red_flags": [
+      "Procedimiento de libre designación (discrecionalidad)",
+      "Nivel administrativo de élite (Nivel 29)",
+      "Trasvase de personal entre ministerios no relacionados (Ciencia a Política Territorial)",
+      "Elevado complemento específico salarial"
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Diana Herrero Coronel (adjudicataria del puesto)",
+        "Ministerio de Política Territorial (coloca personal de confianza)"
+      ],
+      "perdedores": [
+        "Funcionarios con mayor experiencia en extranjería excluidos",
+        "Ciudadanía (por falta de transparencia en criterios de idoneidad)",
+        "Principio de meritocracia administrativa"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Nombramiento por Libre Designación",
+    "banderas_rojas": [
+      "Procedimiento de libre designación (discrecionalidad)",
+      "Nivel administrativo de élite (Nivel 29)",
+      "Trasvase de personal entre ministerios no relacionados (Ciencia a Política Territorial)",
+      "Elevado complemento específico salarial"
+    ],
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
