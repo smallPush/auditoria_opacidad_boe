@@ -138,9 +138,17 @@ function ExploreAudits({ history, lang }: { history?: AuditListing[]; lang: Lang
   );
 }
 
-function OfficialSummary({ summary, auditedIds, lang }: { summary: SummaryProps; auditedIds: Set<string>; lang: Language }) {
+function OfficialSummary({ summary, auditedIds, historyStatus, lang }: {
+  summary: SummaryProps;
+  auditedIds: Set<string>;
+  historyStatus: AuditHomeProps['historyStatus'];
+  lang: Language;
+}) {
   const t = translations[lang];
   const { edition, status, refresh, filter, onFilterChange, page, onPageChange } = summary;
+  const editionIds = new Set(edition?.articles.map(article => article.id));
+  const auditedCount = [...editionIds].filter(id => auditedIds.has(id)).length;
+  const number = new Intl.NumberFormat(lang);
   const term = normalizeSearch(filter.trim());
   const articles = edition?.articles.filter(article => (
     normalizeSearch(article.titulo).includes(term) || normalizeSearch(article.id).includes(term)
@@ -169,6 +177,15 @@ function OfficialSummary({ summary, auditedIds, lang }: { summary: SummaryProps;
             <dd><time dateTime={new Date(edition.fetchedAt).toISOString()}>
               {new Date(edition.fetchedAt).toLocaleString(lang, { dateStyle: 'short', timeStyle: 'short' })}
             </time></dd>
+          </div>
+          <div>
+            <dt>{t.radarEditionEntries}</dt>
+            <dd>{number.format(editionIds.size)}</dd>
+          </div>
+          <div>
+            <dt>{t.radarEditionAudited}</dt>
+            <dd>{historyStatus === 'ready' ? number.format(auditedCount)
+              : historyStatus === 'loading' ? t.radarCoverageLoading : t.radarCoverageUnknown}</dd>
           </div>
         </dl>
       )}
@@ -268,7 +285,7 @@ export default function AuditHome({ lang, search, history, historyStatus, retryH
           </section>
         )}
         <ExploreAudits history={historyStatus === 'ready' ? history : undefined} lang={lang} />
-        <OfficialSummary summary={summary} auditedIds={auditedIds} lang={lang} />
+        <OfficialSummary summary={summary} auditedIds={auditedIds} historyStatus={historyStatus} lang={lang} />
         <AuditMethod lang={lang} />
       </main>
       <footer className="home-footer home-shell">

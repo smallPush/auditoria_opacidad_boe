@@ -2,11 +2,12 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { GoogleGenAI, Type } from "@google/genai";
+import { GoogleGenAI } from "@google/genai";
 import { sendTweet } from './twitter-client.js';
 import { readAuditFiles, rebuildAuditIndex, writeAuditFile } from './audit-files.js';
 import { readBoePublication } from '../services/boePublication.js';
 import dotenv from 'dotenv';
+import { generateBoeAudit } from '../services/auditGeneration.js';
 
 // Standard __dirname for ESM
 const __filename = fileURLToPath(import.meta.url);
@@ -25,16 +26,6 @@ if (!fs.existsSync(AUDITED_REPORTS_DIR)) {
 }
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const SYSTEM_INSTRUCTION = `
-Eres un Agente de Inteligencia Cívica de Élite. Tu misión es desmantelar la opacidad del lenguaje legislativo español.
-Analiza el BOE buscando:
-- 'Gastos Fantasma': Partidas presupuestarias sin destino claro.
-- 'Incongruencia Ideológica': Comparar el texto con promesas electorales previas o lógica de transparencia.
-- 'Impacto de Género y Clase': Quiénes son los ganadores y perdedores socioeconómicos.
-
-Tu respuesta debe ser un objeto JSON válido.
-`;
-
 if (!GEMINI_API_KEY) {
   console.error("❌ GEMINI_API_KEY not found in environment.");
   process.exit(1);
@@ -49,57 +40,6 @@ async function shortenUrl(url) {
     return await response.text();
   } catch (e) {
     return url;
-  }
-}
-
-async function analyzeBOE(xmlContent) {
-  // Using the same pattern as geminiService.ts
-  const response = await ai.models.generateContent({
-    model: 'gemini-3-flash-preview', // Using the same model as in the UI service
-    contents: `AUDITA ESTA LEY DEL BOE (XML):
-
-    ${xmlContent.substring(0, 30000)}
-
-    La respuesta DEBE estar íntegramente en ESPAÑOL.
-    Proporciona un JSON con los campos especificados.`,
-    config: {
-      systemInstruction: SYSTEM_INSTRUCTION + "\nIMPORTANTE: Genera también un campo 'resumen_tweet' de máximo 250 caracteres que use emojis y hashtags (#BOE #Opacidad #Transparencia) para denunciar o informar sobre los hallazgos.",
-      responseMimeType: "application/json",
-      responseSchema: {
-        type: Type.OBJECT,
-        properties: {
-          nivel_transparencia: { type: Type.NUMBER },
-          analisis_critico: { type: Type.STRING },
-          resumen_ciudadano: { type: Type.STRING },
-          resumen_tweet: { type: Type.STRING },
-          banderas_red_flags: { type: Type.ARRAY, items: { type: Type.STRING } },
-          vencedores_vencidos: {
-            type: Type.OBJECT,
-            properties: {
-              ganadores: { type: Type.ARRAY, items: { type: Type.STRING } },
-              perdedores: { type: Type.ARRAY, items: { type: Type.STRING } }
-            }
-          },
-          comunidad_autonoma: { type: Type.STRING },
-          tipologia: { type: Type.STRING }
-        },
-        required: ["nivel_transparencia", "analisis_critico", "resumen_ciudadano", "resumen_tweet", "banderas_red_flags", "vencedores_vencidos", "comunidad_autonoma", "tipologia"]
-      }
-    }
-  });
-
-  const text = response.text;
-  if (!text) throw new Error("No response from AI");
-
-  try {
-    const rawData = JSON.parse(text.trim());
-    return {
-      ...rawData,
-      banderas_rojas: rawData.banderas_red_flags || rawData.banderas_rojas || []
-    };
-  } catch (e) {
-    console.error("Failed to parse JSON from AI response:", text);
-    throw new Error("Invalid response format from AI");
   }
 }
 
@@ -250,8 +190,9 @@ async function run() {
       console.log(`🤖 Auditing ${item.id}: ${item.titulo}...`);
       try {
         const itemXmlResponse = await fetchWithHeaders(`https://www.boe.es/diario_boe/xml.php?id=${item.id}`);
+        if (!itemXmlResponse.ok) throw new Error(`BOE document request failed: ${itemXmlResponse.status}`);
         const itemXml = await itemXmlResponse.text();
-        const audit = await analyzeBOE(itemXml);
+        const audit = await generateBoeAudit(ai, itemXml);
         let tweeted = false;
         if (audit.resumen_tweet) {
           const shortUrl = await shortenUrl(`https://radarboe.es/a/${item.id}`);

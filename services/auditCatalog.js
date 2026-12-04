@@ -1,4 +1,5 @@
 import { normalizePublicationDate } from './boePublication.js';
+import { readAuditProvenance, readFindingEvidence, readScoreBreakdown } from './auditRubric.js';
 
 export const boeIdPattern = /^BOE-[A-Z]-\d+-\d+$/;
 const nonEmpty = value => typeof value === 'string' && value.trim().length > 0;
@@ -19,7 +20,12 @@ export function normalizeAuditDocument(document) {
     return null;
   }
 
+  const { scoreBreakdown, findingEvidence, provenance, ...storedReport } = report;
   const flags = report.banderas_rojas ?? report.banderas_red_flags;
+  const findings = isStringList(flags) ? flags : [];
+  const breakdown = readScoreBreakdown(scoreBreakdown);
+  const evidence = readFindingEvidence(findingEvidence, findings);
+  const metadata = readAuditProvenance(provenance);
   const publicationDate = normalizePublicationDate(document.publicationDate);
   const department = nonEmpty(document.department) ? document.department.trim() : undefined;
   return {
@@ -29,8 +35,11 @@ export function normalizeAuditDocument(document) {
     ...(publicationDate && { publicationDate }),
     ...(department && { department }),
     audit: {
-      ...report,
-      banderas_rojas: isStringList(flags) ? flags : [],
+      ...storedReport,
+      banderas_rojas: findings,
+      ...(breakdown?.reduce((total, entry) => total + entry.points, 0) === report.nivel_transparencia && { scoreBreakdown: breakdown }),
+      ...(evidence && { findingEvidence: evidence }),
+      ...(metadata && { provenance: metadata }),
       resumen_tweet: typeof report.resumen_tweet === 'string' ? report.resumen_tweet : '',
       tweet_sent: document.tweeted === true || report.tweet_sent === true,
     },

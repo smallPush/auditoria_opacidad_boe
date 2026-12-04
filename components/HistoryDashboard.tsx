@@ -237,6 +237,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                 type="range"
                 min="0"
                 max="100"
+                aria-label={t.minTransparency}
                 value={minTransparency}
                 onChange={(e) => handleFilterChange('min', [e.target.value])}
                 className="w-20 h-1.5 bg-surface rounded-lg appearance-none cursor-pointer accent-accent"
@@ -251,6 +252,7 @@ const HistoryDashboard: React.FC<Props> = ({ history, onImport, lang, isLoggedIn
                 type="range"
                 min="0"
                 max="100"
+                aria-label={t.maxTransparency}
                 value={maxTransparency}
                 onChange={(e) => handleFilterChange('max', [e.target.value])}
                 className="w-20 h-1.5 bg-surface rounded-lg appearance-none cursor-pointer accent-danger"

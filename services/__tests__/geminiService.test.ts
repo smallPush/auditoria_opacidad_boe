@@ -1,87 +1,84 @@
 import { describe, it, expect, mock, beforeEach } from "bun:test";
 
-const expectedError = "La clave de Gemini falta o no es válida. Revisa la clave en el formulario de acceso.";
+const quote = "El presupuesto & el plazo se publicarán cada año.";
+const invented = "La disposición no incluye información presupuestaria.";
+const xml = "<documento><texto><p>El presupuesto &amp; el <em>plazo</em> se publicarán cada año.</p><p>Se publicará por separado.</p></texto></documento>";
 
-let mockResponseText = JSON.stringify({
-  nivel_transparencia: 80,
-  analisis_critico: "Test analysis",
-  resumen_ciudadano: "Test summary",
-  resumen_tweet: "Test tweet",
-  banderas_red_flags: [],
-  vencedores_vencidos: { ganadores: [], perdedores: [] },
-  comunidad_autonoma: "Estatal",
-  tipologia: "Social"
-});
-
-// Mock @google/genai before importing geminiService
-mock.module("@google/genai", () => {
+function auditResponse() {
   return {
-    GoogleGenAI: class {
-      constructor({ apiKey }: { apiKey: string }) {}
-      models = {
-        generateContent: async () => ({
-          text: mockResponseText
-        })
-      };
-    },
-    Type: {
-      OBJECT: "OBJECT",
-      STRING: "STRING",
-      NUMBER: "NUMBER",
-      ARRAY: "ARRAY"
-    }
+    nivel_transparencia: 99,
+    analisis_critico: "Análisis",
+    resumen_ciudadano: "Resumen",
+    resumen_tweet: "Mensaje para redes",
+    hallazgos: [{ finding: "Plazo anual", quote }, { finding: "Alerta sin cita", quote: invented }],
+    criterios: [
+      { id: "clarity", points: 25, reason: "Objetivo claro", quote },
+      { id: "implementation", points: 20, reason: "Plazo anual", quote: "se publicarán cada año. Se publicará por separado." },
+      { id: "resources", points: 15, reason: "Importe sin precisar", quote: invented },
+      { id: "accountability", points: 0, reason: "Sin supervisión acreditada", quote: "" },
+    ],
+    vencedores_vencidos: { ganadores: [], perdedores: [] },
+    comunidad_autonoma: "Estatal",
+    tipologia: "Social",
   };
-});
+}
 
-// Now we can import it
+let response = auditResponse();
+mock.module("@google/genai", () => ({
+  GoogleGenAI: class {
+    models = {
+      generateContent: async () => ({ text: JSON.stringify(response), modelVersion: "gemini-test-version" }),
+    };
+  },
+}));
+
 const { analyzeBOE } = await import("../geminiService");
+const { normalizeAuditDocument, toAuditDocument, toAuditListing } = await import("../auditCatalog.js");
+const apiKey = "valid-api-key-that-is-long-enough";
 
 describe("geminiService", () => {
   beforeEach(() => {
-    mockResponseText = JSON.stringify({
-      nivel_transparencia: 80,
-      analisis_critico: "Test analysis",
-      resumen_ciudadano: "Test summary",
-      resumen_tweet: "Test tweet",
-      banderas_red_flags: [],
-      vencedores_vencidos: { ganadores: [], perdedores: [] },
-      comunidad_autonoma: "Estatal",
-      tipologia: "Social"
-    });
+    response = auditResponse();
   });
 
-  it("should throw error if API key is missing", async () => {
-    try {
-      await analyzeBOE("<xml></xml>", "es");
-      expect(true).toBe(false); // Should not reach here
-    } catch (error: unknown) {
-      if (error instanceof Error) {
-        expect(error.message).toContain(expectedError);
-      } else {
-        expect(true).toBe(false); // Fail if not an Error object
-      }
-    }
+  it("requires a user API key", async () => {
+    await expect(analyzeBOE(xml, "es")).rejects.toThrow("La clave de Gemini falta o no es válida");
   });
 
-  it("should work if user API key is provided", async () => {
-    const result = await analyzeBOE("<xml></xml>", "es", "valid-api-key-that-is-long-enough");
-    expect(result.nivel_transparencia).toBe(80);
+  it("adds criterion points and retains literal excerpts from the supplied BOE text", async () => {
+    const audit = await analyzeBOE(xml, "es", apiKey);
+    expect(audit.nivel_transparencia).toBe(60);
+    expect(audit.scoreBreakdown?.map(criterion => criterion.quote)).toEqual([quote, undefined, undefined, undefined]);
+    expect(audit.banderas_rojas).toEqual(["Plazo anual", "Alerta sin cita"]);
+    expect(audit.findingEvidence).toEqual([{ finding: "Plazo anual", quote }]);
+    expect(audit.provenance).toEqual({ model: "gemini-test-version", methodologyVersion: "1.0", sourceTruncated: false });
+
+    const item = { boeId: "BOE-A-2026-1", timestamp: 0, title: "Informe", audit };
+    const reloaded = normalizeAuditDocument(JSON.parse(JSON.stringify(toAuditDocument(item))));
+    expect(reloaded?.audit.scoreBreakdown?.[0].quote).toBe(quote);
+    expect(reloaded?.audit.findingEvidence).toEqual(audit.findingEvidence);
+    expect(reloaded?.audit.provenance).toEqual(audit.provenance);
+    expect(toAuditListing(item).audit).not.toHaveProperty("provenance");
   });
 
-  it("should provide a fallback if resumen_tweet is missing from AI response", async () => {
-    mockResponseText = JSON.stringify({
-      nivel_transparencia: 50,
-      analisis_critico: "Critical analysis",
-      resumen_ciudadano: "Citizen summary",
-      // resumen_tweet is missing
-      banderas_red_flags: ["Flag 1"],
-      vencedores_vencidos: { ganadores: ["Winner"], perdedores: ["Loser"] },
-      comunidad_autonoma: "Estatal",
-      tipologia: "Political"
-    });
+  it("falls back to an empty social summary", async () => {
+    response.resumen_tweet = "";
+    expect((await analyzeBOE(xml, "es", apiKey)).resumen_tweet).toBe("");
+  });
 
-    const result = await analyzeBOE("<xml></xml>", "es", "valid-api-key-that-is-long-enough");
-    expect(result.resumen_tweet).toBeDefined();
-    expect(typeof result.resumen_tweet).toBe("string");
+  it("rejects a rubric with an invalid or repeated criterion", async () => {
+    response.criterios[1].id = "clarity";
+    await expect(analyzeBOE(xml, "es", apiKey)).rejects.toThrow("Invalid audit score breakdown");
+    response = auditResponse();
+    response.criterios[1].points = 26;
+    await expect(analyzeBOE(xml, "es", apiKey)).rejects.toThrow("Invalid audit score breakdown");
+  });
+
+  it("marks partial source text and excludes quotations after the input limit", async () => {
+    const longXml = xml.replace("<texto>", `<texto><p>${"x".repeat(30000)}</p>`);
+    const audit = await analyzeBOE(longXml, "es", apiKey);
+    expect(audit.provenance?.sourceTruncated).toBe(true);
+    expect(audit.scoreBreakdown?.[0].quote).toBeUndefined();
+    expect(audit.findingEvidence).toEqual([]);
   });
 });

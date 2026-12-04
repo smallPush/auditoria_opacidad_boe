@@ -12,11 +12,13 @@ export default function AuditCorrections({ report, lang }: { report: PublishedAu
   const labels: Record<AuditRevisionSection, string> = {
     title: t.documentTitle,
     score: t.transparencyLevel,
+    scoreBreakdown: t.auditScoreBreakdown,
     summary: t.citizenSummary,
     analysis: t.criticalAnalysis,
     findings: t.redFlags,
     impact: t.impactBalance,
     classification: t.filterByCategory,
+    provenance: t.auditProvenance,
   };
   const sectionLabel = section === 'general' ? t.auditGeneralSection : labels[section];
   const reportDate = new Date(report.timestamp).toISOString();

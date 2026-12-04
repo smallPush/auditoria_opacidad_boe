@@ -7,6 +7,21 @@ export interface BOEAuditIndexItem {
   fecha_auditoria: string;
 }
 
+export type AuditCriterion = keyof typeof import('./services/auditRubric.js').AUDIT_CRITERIA;
+
+export interface AuditScoreCriterion {
+  id: AuditCriterion;
+  points: number;
+  reason: string;
+  quote?: string;
+}
+
+export interface AuditProvenance {
+  model?: string;
+  methodologyVersion?: string;
+  sourceTruncated?: boolean;
+}
+
 export interface BOEAuditResponse {
   nivel_transparencia: number;
   analisis_critico: string;
@@ -20,6 +35,9 @@ export interface BOEAuditResponse {
   comunidad_autonoma?: string;
   tipologia?: string;
   tweet_sent?: boolean;
+  scoreBreakdown?: AuditScoreCriterion[];
+  findingEvidence?: { finding: string; quote: string }[];
+  provenance?: AuditProvenance;
 }
 
 export interface ScrapedLaw {
@@ -46,7 +64,7 @@ export interface AuditHistoryItem extends AuditListing {
   audit: BOEAuditResponse;
 }
 
-export type AuditRevisionSection = 'title' | 'score' | 'summary' | 'analysis' | 'findings' | 'impact' | 'classification';
+export type AuditRevisionSection = 'title' | 'score' | 'scoreBreakdown' | 'summary' | 'analysis' | 'findings' | 'impact' | 'classification' | 'provenance';
 
 export interface AuditRevision {
   timestamp: number;

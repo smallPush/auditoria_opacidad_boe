@@ -9,11 +9,13 @@ function getRevisionFields(item: AuditHistoryItem): Record<AuditRevisionSection,
   return {
     title: item.title,
     score: audit.nivel_transparencia,
+    scoreBreakdown: audit.scoreBreakdown,
     summary: audit.resumen_ciudadano,
     analysis: audit.analisis_critico,
-    findings: audit.banderas_rojas,
+    findings: [audit.banderas_rojas, audit.findingEvidence],
     impact: [audit.vencedores_vencidos.ganadores, audit.vencedores_vencidos.perdedores],
     classification: [audit.comunidad_autonoma, audit.tipologia],
+    provenance: audit.provenance,
   };
 }
 

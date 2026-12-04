@@ -29,6 +29,16 @@ To prevent excessive API usage or error loops, the application implements a stri
    `npm run dev`
 3. Enter your Gemini key in the app to generate a manual audit. Published reports can be read without a key.
 
+### Verify locally
+
+Run `bun test` for unit and component tests. Install Chromium with `npx playwright install chromium` and run `npm run test:e2e` to exercise the app on desktop and a mobile viewport. The browser tests use fixture reports and an example BOE edition. They require no Gemini key.
+
+### Read the transparency score
+
+Methodology 1.0 adds four scores of up to 25 points each for clarity, implementation, traceability and accountability. The dashboard explains the points and links the excerpts to the original BOE document. An excerpt is included when its wording matches a paragraph in the supplied XML. New reports also record the model, methodology version and whether the supplied XML was truncated. The report timestamp records when the audit was generated. Older reports retain their original score and display any available metadata.
+
+On the home page, edition coverage counts unique entries in the official summary and how many have a report in the published catalog. Filtering the summary changes the list. The totals cover the entire edition.
+
 ### Publish an audit report
 
 The public history is built from `audited_reports/Audit_*.json`. If a document has several report files, the site uses the latest valid audit. The scheduled audit writes the report and updates the index.

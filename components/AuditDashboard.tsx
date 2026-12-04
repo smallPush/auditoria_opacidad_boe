@@ -34,6 +34,7 @@ import { toAuditDocument } from "../services/auditCatalog.js";
 import { auditPath, copyText, shortenText, SITE_URL } from "../services/sharing";
 import pilotEvidence from "../data/audit-evidence.json";
 import SharePanel from "./SharePanel";
+import AuditScoreDetails, { AuditSourceExcerpt } from "./AuditScoreDetails";
 
 const auditEvidence: Partial<Record<string, {
   timestamp: number;
@@ -322,9 +323,6 @@ const AuditDashboard: React.FC<Props> = ({
             <span className="bg-surface px-3 py-1 rounded-full text-xs text-muted font-mono">
               ID: {boeId}
             </span>
-            <span className="bg-success/15 text-success px-3 py-1 rounded-full text-xs border border-success/50">
-              Gemini 3 Flash
-            </span>
             {data.comunidad_autonoma && (
               <span className="bg-accent/15 text-accent px-3 py-1 rounded-full text-xs border border-accent/50 flex items-center gap-1">
                 <MapPin size={10} />
@@ -363,6 +361,8 @@ const AuditDashboard: React.FC<Props> = ({
         </div>
       </div>
 
+      <AuditScoreDetails data={data} lang={lang} timestamp={timestamp} boeUrl={boeUrl} />
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="bg-paper border border-line rounded-md p-6">
           <h3 className="text-xl font-semibold flex items-center gap-2 mb-4 text-danger">
@@ -371,29 +371,20 @@ const AuditDashboard: React.FC<Props> = ({
           </h3>
           {citation && <p className="mb-4 text-sm text-ink">{t.auditEvidenceIntro}</p>}
           <ul className="space-y-3">
-            {data.banderas_rojas.map((flag, idx) => (
-              <li
-                key={idx}
-                className="flex gap-3 items-start bg-danger/10 border border-danger/30 p-3 rounded-lg"
-              >
-                <span className="text-danger mt-1" aria-hidden="true">•</span>
-                <div className="min-w-0 text-sm">
-                  <p className="text-ink">{flag}</p>
-                  {citation?.flag === flag && (
-                    <figure className="mt-3 border-l-2 border-line pl-3">
-                      <blockquote cite={boeUrl} lang="es" className="leading-relaxed text-ink">
-                        «{citation.quote}»
-                      </blockquote>
-                      <figcaption className="mt-2">
-                        <a href={boeUrl} target="_blank" rel="noopener noreferrer" className="rounded text-accent underline underline-offset-2 hover:text-accent focus-visible:outline focus-visible:outline-2">
-                          {t.auditSourceQuote} · <span lang="es">{citation.location}</span>
-                        </a>
-                      </figcaption>
-                    </figure>
-                  )}
-                </div>
-              </li>
-            ))}
+            {data.banderas_rojas.map((flag, idx) => {
+              const pilot = citation?.flag === flag ? citation : undefined;
+              const quote = pilot?.quote ?? data.findingEvidence?.find(entry => entry.finding === flag)?.quote;
+              return (
+                <li key={idx} className="flex gap-3 items-start bg-danger/10 border border-danger/30 p-3 rounded-lg">
+                  <span className="text-danger mt-1" aria-hidden="true">•</span>
+                  <div className="min-w-0 break-words text-sm">
+                    <p className="text-ink">{flag}</p>
+                    {quote ? <AuditSourceExcerpt boeUrl={boeUrl} label={t.auditSourceQuote} quote={quote} location={pilot?.location} />
+                      : data.scoreBreakdown && <p className="mt-2 text-muted">{t.auditExcerptUnavailable}</p>}
+                  </div>
+                </li>
+              );
+            })}
           </ul>
         </div>
 
