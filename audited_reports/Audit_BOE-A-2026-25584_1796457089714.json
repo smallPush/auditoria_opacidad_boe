@@ -1,0 +1,74 @@
+{
+  "boe_id": "BOE-A-2026-25584",
+  "title": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 1 de septiembre de 2026.",
+  "timestamp": "2026-12-05T07:51:29.714Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución adjudica cinco puestos de gerencia en el CSIC mediante el sistema de libre designación. Aunque el documento cumple escrupulosamente con la normativa de personal y transparencia formal (identificando nombres, niveles y complementos salariales), el procedimiento de libre designación es inherentemente discrecional. El texto afirma que se ha acreditado la observancia del procedimiento, pero no detalla los méritos específicos que han motivado la elección de estas personas sobre otros candidatos, lo cual es habitual en este tipo de actos administrativos pero limita la rendición de cuentas ante la ciudadanía. Se observa una transparencia reactiva adecuada al ofrecer vías de recurso, pero una transparencia proactiva limitada en cuanto a la justificación del criterio de selección.",
+    "resumen_ciudadano": "El Consejo Superior de Investigaciones Científicas (CSIC) ha designado a los nuevos gerentes de cinco de sus institutos de investigación (Cerámica y Vidrio, Economía, Estructura de la Materia, Física Fundamental y Recursos Naturales). Estas incorporaciones se realizan tras una convocatoria pública de libre designación (puestos de confianza o dirección). El documento detalla quiénes son los elegidos, de qué ministerios vienen, cuál será su nuevo sueldo base (complemento específico) y dónde trabajarán. Se abre ahora un periodo para que, si alguien no está de acuerdo con el proceso, pueda presentar recursos legales.",
+    "resumen_tweet": "El CSIC adjudica 5 puestos de gerencia para sus institutos mediante libre designación. Se publican nombres, destinos y salarios, pero el sistema permite la elección discrecional sin detallar méritos comparativos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se cubren cinco plazas de gerencia en distintos institutos del CSIC mediante designación discrecional.",
+      "El documento incluye datos retributivos específicos de los puestos adjudicados (Complemento Específico).",
+      "Se mencionan los recursos legales disponibles para los interesados que quieran impugnar la decisión."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Tamara Macía Varela",
+        "Aránzazu Brea Corbo",
+        "Porfirio José Cámara Sánchez",
+        "Vanesa Arias Burguillo",
+        "Leticia Martín Sánchez"
+      ],
+      "perdedores": [
+        "Otros candidatos que hubieran concurrido a la convocatoria de libre designación y no han sido seleccionados."
+      ]
+    },
+    "comunidad_autonoma": "Nacional",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es claro: resolver una convocatoria previa identificando los puestos y las personas adjudicatarias sin ambigüedades.",
+        "quote": "Resolver la referida convocatoria, en los términos que se señalan en el anexo adjunto."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define el marco legal de la toma de posesión y la autoridad que firma la resolución por delegación.",
+        "quote": "La toma de posesión del nuevo destino se realizará conforme a lo establecido en el artículo 48 del Real Decreto 364/1995, de 10 de marzo."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El anexo identifica perfectamente a los beneficiarios, sus niveles administrativos y las cuantías de sus complementos específicos."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se afirma que se han cumplido los requisitos, pero no se detallan los criterios de selección ni la valoración de méritos al ser libre designación.",
+        "quote": "acreditada la observancia del procedimiento debido y el cumplimiento por parte de los/las candidatos/as elegidos/as de los requisitos y especificaciones exigidos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se cubren cinco plazas de gerencia en distintos institutos del CSIC mediante designación discrecional.",
+        "quote": "se convocaron, para su provisión por el procedimiento de libre designación, cinco puestos de trabajo en la Agencia Estatal Consejo Superior de Investigaciones Científicas."
+      },
+      {
+        "finding": "Se mencionan los recursos legales disponibles para los interesados que quieran impugnar la decisión.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse potestativamente recurso de reposición en el plazo de un mes"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
