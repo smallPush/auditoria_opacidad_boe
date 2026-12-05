@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2026-25586",
+  "title": "Resolución de 25 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se nombra personal funcionario de cuerpos docentes universitarios.",
+  "timestamp": "2026-12-05T07:40:40.349Z",
+  "publicationDate": "2026-12-05",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal docente tras superar procesos selectivos competitivos. Cumple con los requisitos de transparencia en cuanto a la identidad de los beneficiarios y el fundamento legal de la decisión. Se detalla el órgano que nombra, el recurso posible y los datos técnicos de las plazas (código, área, departamento y facultad). La trazabilidad es alta respecto a la convocatoria de origen, aunque el texto es meramente ejecutivo y no detalla los méritos que llevaron a la elección, lo cual es habitual en este tipo de anuncios finales de nombramiento.",
+    "resumen_ciudadano": "La Universidad Complutense de Madrid (UCM) ha publicado el nombramiento oficial de cuatro nuevos docentes en su plantilla. Se trata de tres Profesores/as Titulares y una Catedrática, destinados a las facultades de Ciencias Económicas, Filología y Ciencias Físicas. Estos nombramientos son el resultado final de concursos públicos convocados en junio y julio de 2026. La resolución también explica que cualquier persona interesada que no esté de acuerdo con la decisión puede presentar recursos ante la propia universidad o ante los tribunales de Madrid.",
+    "resumen_tweet": "La Universidad Complutense de Madrid nombra nuevo personal docente en Economía, Filología y Física tras los concursos de 2026. Se publican nombres, áreas y códigos de plaza. #BOE #Transparencia #UCM",
+    "banderas_rojas": [
+      "Se identifican con precisión cuatro nombramientos específicos con nombres, apellidos y códigos de plaza únicos.",
+      "El documento especifica claramente las vías de recurso y los plazos legales para impugnar la decisión."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Mónica Díaz-Bustamante Ventisca",
+        "Federico Bedinelli Silvagni",
+        "Jacobo Ruiz de Elvira Carrascal",
+        "Josefina Fernández Guadaño"
+      ],
+      "perdedores": [
+        "Resto de candidatos participantes en los concursos 26061, 26063, 26070-I y 26071-PD que no resultaron propuestos."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: efectuar nombramientos de funcionarios docentes basados en concursos previos claramente referenciados.",
+        "quote": "ha resuelto efectuar los nombramientos que se relacionan en el anexo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Los plazos de toma de posesión suelen estar en las bases de convocatoria, pero la resolución detalla perfectamente el procedimiento de recurso y el responsable del acto.",
+        "quote": "Este Rectorado, en uso de las atribuciones conferidas por el artículo 92.3 de los Estatutos de la Universidad Complutense de Madrid"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se enumeran todos los destinatarios de los nombramientos y se vinculan a plazas presupuestarias codificadas en facultades específicas."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La decisión se fundamenta en propuestas de comisiones de juzgamiento y cita las convocatorias originales de junio y julio de 2026, permitiendo el control de la legalidad.",
+        "quote": "De conformidad con las propuestas elevadas por las Comisiones nombradas para juzgar los concursos para la provisión de plazas"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El documento especifica claramente las vías de recurso y los plazos legales para impugnar la decisión.",
+        "quote": "cabe interponer recurso contencioso-administrativo, ante la Sección de lo Contencioso-Administrativo del Tribunal de Instancia de Madrid, en el plazo de dos meses"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
