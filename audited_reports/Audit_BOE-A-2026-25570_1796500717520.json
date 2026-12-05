@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-25570",
+  "title": "Orden AUC/1326/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Numea, con categoría de Consulado Honorario, y se modifica la categoría de la Oficina Consular Honoraria de España en Papeete.",
+  "timestamp": "2026-12-05T19:58:37.520Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La orden responde a una necesidad logística evidente: la enorme dispersión geográfica de los territorios franceses en el Pacífico Sur. La creación de una oficina en Numea (Nueva Caledonia) y la elevación de categoría de la de Papeete (Tahití) busca paliar la desprotección de los ciudadanos españoles en zonas situadas a miles de kilómetros de la asistencia consular más cercana. El texto es transparente en su motivación geográfica y administrativa. Sin embargo, destaca la cláusula de 'no incremento del gasto público', habitual en la creación de oficinas consulares honorarias, lo que implica que el servicio se apoya en la voluntad de ciudadanos privados (agentes honorarios) que no perciben retribuciones del Estado, una externalización de funciones públicas de bajo coste para la administración pero con recursos limitados.",
+    "resumen_ciudadano": "El Gobierno ha creado una nueva oficina consular honoraria en Numea (Nueva Caledonia) y ha subido de categoría la de Papeete (Tahití) para mejorar la atención a los españoles que viven o viajan por el Pacífico Sur. La medida se justifica porque casi la mitad de los residentes españoles en esa zona del mundo se encuentran muy lejos de las oficinas actuales. Estas oficinas dependen del Consulado General en París. Al ser de carácter 'honorario', su funcionamiento no supondrá un gasto extra para las arcas públicas, ya que se basan en el servicio de voluntarios autorizados por el Estado.",
+    "resumen_tweet": "España crea un Consulado Honorario en Numea y refuerza el de Papeete para mejorar la asistencia a españoles en el Pacífico Sur. Una medida necesaria ante las enormes distancias geográficas y sin coste para el presupuesto. #BOE #Transparencia",
+    "banderas_rojas": [
+      "Casi la mitad de los españoles en el Pacífico Sur residen fuera de la zona de cobertura actual de la Polinesia Francesa.",
+      "Las distancias geográficas extremas impiden una asistencia consular eficaz desde las oficinas existentes.",
+      "La medida se implementa bajo un estricto criterio de austeridad, sin permitir nuevos gastos de personal o funcionamiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Residentes españoles en Nueva Caledonia y Wallis y Futuna",
+        "Turistas españoles en el Pacífico Sur",
+        "Ministerio de Asuntos Exteriores (amplía red sin coste)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, salvo la carga administrativa adicional para el Consulado General en París"
+      ]
+    },
+    "comunidad_autonoma": "No aplica (Extranjero)",
+    "tipologia": "Organización Administrativa Exterior",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de crear la oficina en Numea y modificar la de Papeete, así como sus circunscripciones, está claramente definido.",
+        "quote": "Se crea la Oficina Consular honoraria de España en Numea, con categoría de Consulado Honorario y circunscripción consular en las Colectividades de Ultramar de Nueva Caledonia"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece la dependencia jerárquica, la categoría de los titulares y la fecha de entrada en vigor de forma precisa.",
+        "quote": "El Consulado Honorario de España en Numea dependerá del Consulado General de España en París."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se especifica con claridad que la norma no conlleva gasto público adicional y se financiará con presupuestos existentes.",
+        "quote": "La aplicación de esta orden se hará sin aumento del coste de funcionamiento de los servicios y no supondrá incremento del gasto público."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan los informes previos recabados y la justificación basada en la distribución de la población española y la reciprocidad internacional.",
+        "quote": "adecuándolo así a la categoría de otras Oficinas Consulares honorarias del resto de países europeos en la región."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Casi la mitad de los españoles en el Pacífico Sur residen fuera de la zona de cobertura actual de la Polinesia Francesa.",
+        "quote": "casi la mitad de la colonia española en el Pacífico Sur reside fuera de la Polinesia Francesa, en las colectividades de ultramar (COM) de Nueva Caledonia y Wallis y Futuna"
+      },
+      {
+        "finding": "La medida se implementa bajo un estricto criterio de austeridad, sin permitir nuevos gastos de personal o funcionamiento.",
+        "quote": "Las medidas incluidas en esta norma se atenderán con las dotaciones presupuestarias ordinarias y no podrán suponer incremento de dotaciones ni de retribuciones"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
