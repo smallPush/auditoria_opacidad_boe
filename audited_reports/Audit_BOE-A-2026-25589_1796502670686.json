@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-25589",
+  "title": "Resolución de 30 de noviembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Inspectores del SOIVRE, convocado por Resolución de 22 de diciembre de 2025.",
+  "timestamp": "2026-12-05T20:31:10.686Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución es un acto administrativo de trámite reglado que cumple con los estándares de transparencia en la publicación de resultados de procesos selectivos. Destaca positivamente la mención al uso del Sistema de Verificación de Datos de Identidad, lo que implica una reducción de la carga burocrática para los aspirantes al comprobar de oficio el cumplimiento de requisitos académicos e identitarios. Sin embargo, como es habitual en estas fases, el documento no proporciona fechas concretas para el inicio del curso selectivo o el nombramiento como funcionarios en prácticas, remitiendo a futuras resoluciones, lo que genera una incertidumbre temporal típica en la administración pública. La trazabilidad de los seleccionados es completa dentro de la normativa de protección de datos.",
+    "resumen_ciudadano": "Esta resolución publica la lista oficial de las 7 personas que han aprobado los exámenes para convertirse en Inspectores del SOIVRE (Servicio Oficial de Inspección, Vigilancia y Regulación del Comercio Exterior). El documento confirma que los aprobados cumplen con los requisitos de titulación y capacidad. A partir de ahora, estos aspirantes serán nombrados funcionarios en prácticas y deberán superar un curso selectivo antes de elegir su destino definitivo y ser nombrados funcionarios de carrera. Aquellos que ya trabajen para el Estado deben elegir qué sueldo prefieren cobrar durante el periodo de prácticas.",
+    "resumen_tweet": "Publicada la lista de aprobados de la fase de oposición para el Cuerpo de Inspectores del SOIVRE. Siete aspirantes pasan a la fase de funcionarios en prácticas tras verificar de oficio sus requisitos. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se utiliza la verificación de datos de oficio, evitando que el ciudadano tenga que aportar documentos físicos ya en posesión de la Administración.",
+      "El documento no establece plazos temporales concretos para el inicio de la siguiente fase (curso selectivo), dejándolo para una resolución posterior."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Los 7 aspirantes que figuran en el Anexo I (Claudia Pérez Carles y otros), quienes avanzan hacia el nombramiento como funcionarios."
+      ],
+      "perdedores": [
+        "Aspirantes que no han alcanzado la puntuación de corte o no figuran en la lista, quienes quedan fuera del proceso para esta convocatoria."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y los pasos siguientes para los interesados están claramente definidos y redactados.",
+        "quote": "Hacer pública la relación de aspirantes aprobados en la fase de oposición por el sistema general de acceso libre y promoción interna, por orden de puntuación obtenida"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Se identifican los responsables y el procedimiento, aunque las fechas exactas de ejecución dependen de actos administrativos futuros.",
+        "quote": "Por resolución de la autoridad convocante, se procederá al nombramiento de funcionarios en prácticas, en la que se determinará la fecha en que empezará a surtir efecto"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La lista de beneficiarios (aprobados) es explícita, con nombres, DNI parcial y puntuación obtenida.",
+        "quote": "Hacer pública la relación de aspirantes aprobados en la fase de oposición por el sistema general de acceso libre y promoción interna, por orden de puntuación obtenida, que figura en el anexo I"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican claramente los recursos administrativos y judiciales disponibles para quien quiera impugnar la lista.",
+        "quote": "podrá interponerse recurso contencioso-administrativo en el plazo de dos meses a partir de su notificación, ante la Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se utiliza la verificación de datos de oficio, evitando que el ciudadano tenga que aportar documentos físicos ya en posesión de la Administración.",
+        "quote": "de acuerdo con la información que consta en el Sistema de Verificación de Datos de Identidad y Registros Nacionales de titulaciones académicas de la Administración General del Estado."
+      },
+      {
+        "finding": "El documento no establece plazos temporales concretos para el inicio de la siguiente fase (curso selectivo), dejándolo para una resolución posterior.",
+        "quote": "se procederá al nombramiento de funcionarios en prácticas, en la que se determinará la fecha en que empezará a surtir efecto dicho nombramiento, así como la fecha de inicio del curso selectivo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
