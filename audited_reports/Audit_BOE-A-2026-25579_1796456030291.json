@@ -1,0 +1,84 @@
+{
+  "boe_id": "BOE-A-2026-25579",
+  "title": "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.",
+  "timestamp": "2026-12-05T07:33:50.291Z",
+  "publicationDate": "2026-12-05",
+  "department": "Comunidad Autónoma de Castilla-La Mancha",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "La Ley 6/2026 de Castilla-La Mancha moderniza el régimen de espectáculos públicos, tratando de equilibrar el derecho al ocio con el derecho al descanso. El texto destaca por una estructura clara y la transición hacia la administración electrónica. Sin embargo, existe un riesgo de opacidad operativa, ya que gran parte de la eficacia de la ley (como el Plan de Inspección o el funcionamiento del nuevo Registro Autonómico) se delega a desarrollos reglamentarios posteriores que no se detallan aquí. Se aprecia un esfuerzo por simplificar trámites para eventos menores mediante declaraciones responsables, pero se mantiene un control estricto y preventivo sobre actividades que afectan a la seguridad ciudadana o al patrimonio cultural.",
+    "resumen_ciudadano": "Esta ley regula cómo se organizan y controlan los eventos de ocio, conciertos, fiestas y actividades deportivas en Castilla-La Mancha, incluyendo por primera vez de forma clara los espacios abiertos y las 'fiestas rave'. Su objetivo principal es asegurar que la gente pueda divertirse sin impedir el descanso de los vecinos, controlando el ruido y la seguridad. Para ello, crea un Registro Autonómico de infractores y de personal de seguridad, establece reglas para la venta de entradas y protege especialmente a los menores de edad. Además, define quién es responsable de vigilar (ayuntamientos o región) y cómo se sancionarán los incumplimientos, permitiendo incluso el decomiso de equipos en fiestas ilegales.",
+    "resumen_tweet": "Nueva Ley 6/2026 de Espectáculos en Castilla-La Mancha: busca el equilibrio entre ocio y descanso vecinal. Crea un Registro Autonómico y refuerza el control sobre fiestas ilegales y seguridad. ¡Atención a los reglamentos! #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se introduce la regulación de espectáculos en espacios abiertos para responder a cambios sociales tras la COVID-19.",
+      "Creación de un registro para controlar la reincidencia de infractores y habilitaciones profesionales.",
+      "Uso del decomiso de equipos como medida específica contra fiestas ilegales (denominadas 'fiestas rave').",
+      "Preferencia por la relación electrónica obligatoria entre organizadores y administración."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Vecinos y residentes (mayor protección contra el ruido y derecho al descanso)",
+        "Administraciones Públicas (nuevas herramientas de control como el Registro y el decomiso)",
+        "Empresas de seguridad (estandarización de requisitos para personal de control de acceso)"
+      ],
+      "perdedores": [
+        "Organizadores de fiestas ilegales/rave (sanciones más duras y pérdida de equipos)",
+        "Organizadores de eventos masivos (mayores requisitos de autorización para aforos >150)",
+        "Menores de edad (restricciones de acceso más estrictas y vigiladas)"
+      ]
+    },
+    "comunidad_autonoma": "Castilla-La Mancha",
+    "tipologia": "Ley de Espectáculos Públicos y Actividades Recreativas",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 22,
+        "reason": "La ley define claramente su objeto, ámbito y la jerarquía de normas. Los conceptos se exponen en la exposición de motivos y el índice es exhaustivo.",
+        "quote": "La presente ley persigue asimismo favorecer una gestión administrativa más ágil, eficiente y accesible, promoviendo la simplificación de los procedimientos"
+      },
+      {
+        "id": "implementation",
+        "points": 18,
+        "reason": "Se identifican responsables (CCAA vs Ayuntamientos) y tipos de títulos habilitantes, pero los plazos y procedimientos específicos dependen de desarrollos reglamentarios futuros.",
+        "quote": "la ley determina las competencias que corresponde ejercer a cada Administración, así como, el carácter transversal que tiene con otras materias"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se mencionan herramientas como el Registro y seguros de responsabilidad civil, pero no hay detalle sobre la dotación presupuestaria para la nueva Comisión o el mantenimiento del Registro.",
+        "quote": "creación del registro autonómico de los espectáculos públicos y de actividades recreativas, con una doble finalidad"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece un régimen sancionador completo y un Plan de Inspección, aunque la eficacia del control dependerá de la coordinación efectiva entre administraciones.",
+        "quote": "estableciendo la aprobación de un Plan de inspección de espectáculos públicos y actividades recreativas, que fije los objetivos y prioridades"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se introduce la regulación de espectáculos en espacios abiertos para responder a cambios sociales tras la COVID-19.",
+        "quote": "la ley amplía su objeto respecto de la Ley 7/2011, de 21 de marzo, regulando las condiciones y requisitos de los espectáculos públicos y las actividades recreativas que se desarrollen en los espacios abiertos"
+      },
+      {
+        "finding": "Creación de un registro para controlar la reincidencia de infractores y habilitaciones profesionales.",
+        "quote": "posibilite apreciar la reincidencia de los infractores y permitir, de este modo, sancionar adecuadamente a quienes de modo voluntario y reiterado incurren en conductas infractoras"
+      },
+      {
+        "finding": "Uso del decomiso de equipos como medida específica contra fiestas ilegales (denominadas 'fiestas rave').",
+        "quote": "introduciendo, como novedad, la regulación del decomiso con la pretensión de optimizar la prevención y la lucha contra los espectáculos públicos y actividades recreativas que no cumplen los requisitos"
+      },
+      {
+        "finding": "Preferencia por la relación electrónica obligatoria entre organizadores y administración.",
+        "quote": "promoviendo la simplificación de los procedimientos, la utilización de medios electrónicos, la reducción de cargas administrativas innecesarias"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
