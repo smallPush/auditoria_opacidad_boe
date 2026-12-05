@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-25571",
+  "title": "Orden AUC/1327/2026, de 26 de noviembre, por la que se crea la Oficina Consular Honoraria de España en Santo Domingo Este, con categoría de Consulado Honorario, en la República Dominicana.",
+  "timestamp": "2026-12-05T07:25:06.361Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La orden ministerial define con precisión la creación de una nueva oficina consular en la República Dominicana, motivada por el volumen de españoles residentes (19.000) y el flujo turístico. Se ampara en el Reglamento de Agentes Consulares Honorarios de 2007. El texto destaca por su claridad geográfica y funcional, pero incurre en la habitual ambigüedad de los consulados honorarios al declarar un coste cero. Aunque el cargo es honorífico y no remunerado, la supervisión y tramitación que genera para el consulado de carrera dependiente suelen implicar costes operativos indirectos no detallados en la memoria económica adjunta.",
+    "resumen_ciudadano": "España ha decidido abrir un nuevo Consulado Honorario en Santo Domingo Este (República Dominicana). Esta oficina dará servicio a los españoles que viven o visitan los municipios de Boca Chica, Santo Domingo Este y la provincia de San Pedro de Macorís. Su función principal es ofrecer asistencia y protección en una zona estratégica que incluye el aeropuerto principal, puertos y numerosos hoteles. Al tratarse de un cargo honorario, el Gobierno indica que esta medida no supondrá un gasto adicional para las arcas públicas.",
+    "resumen_tweet": "España abre un Consulado Honorario en Santo Domingo Este para asistir a 19.000 residentes y 180.000 turistas anuales en puntos clave como el Aeropuerto de las Américas. Medida sin coste público directo. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se justifica la creación por la presencia de infraestructuras críticas para la seguridad de los nacionales, como prisiones y el aeropuerto principal.",
+      "La población española afectada directamente por la nueva circunscripción supera las 19.000 personas.",
+      "El texto asegura explícitamente que la apertura no implica una mayor inversión presupuestaria ni contratación de personal remunerado."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Ciudadanos españoles residentes en Santo Domingo Este y Boca Chica (acceso más cercano a trámites)",
+        "Turistas españoles (mayor protección cerca del aeropuerto principal)",
+        "Ministerio de Asuntos Exteriores (expande su red exterior a coste nominal cero)"
+      ],
+      "perdedores": [
+        "Personal del Consulado General en Santo Domingo (potencial aumento de carga de supervisión administrativa sin refuerzo de plantilla)"
+      ]
+    },
+    "comunidad_autonoma": "No aplica (Ámbito exterior / República Dominicana)",
+    "tipologia": "Creación de órgano consular",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la norma y el ámbito geográfico de actuación están definidos con total exactitud.",
+        "quote": "Se crea el Consulado Honorario de España en Santo Domingo Este, con circunscripción consular en los municipios de Boca Chica y Santo Domingo Este"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece claramente la jerarquía administrativa y la fecha de entrada en vigor tras la publicación.",
+        "quote": "El Consulado Honorario de España en Santo Domingo Este dependerá del Consulado General de España en Santo Domingo."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica a los beneficiarios (residentes y turistas) y niega impacto presupuestario, aunque no detalla la logística de la sede física.",
+        "quote": "La aplicación de esta orden se hará sin aumento del coste de funcionamiento de los servicios y no supondrá incremento del gasto público."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Menciona los informes preceptivos internos, pero no establece mecanismos de evaluación pública posterior para la oficina creada.",
+        "quote": "Durante la tramitación de esta orden se ha recabado informe de la Dirección General de Españoles en el Exterior y de Asuntos Consulares"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se justifica la creación por la presencia de infraestructuras críticas para la seguridad de los nacionales, como prisiones y el aeropuerto principal.",
+        "quote": "se encuentran el Aeropuerto Internacional de las Américas, punto de acceso principal de los más de 180 000 turistas españoles que visitan el país cada año"
+      },
+      {
+        "finding": "La población española afectada directamente por la nueva circunscripción supera las 19.000 personas.",
+        "quote": "En dicha área residen más de 19 000 ciudadanos con nacionalidad española"
+      },
+      {
+        "finding": "El texto asegura explícitamente que la apertura no implica una mayor inversión presupuestaria ni contratación de personal remunerado.",
+        "quote": "Las medidas incluidas en esta norma se atenderán con las dotaciones presupuestarias ordinarias y no podrán suponer incremento de dotaciones ni de retribuciones"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
