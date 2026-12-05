@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-25576",
+  "title": "Resolución de 4 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+  "timestamp": "2026-12-05T20:19:32.279Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "El documento es una resolución administrativa estándar para la actualización de precios de mercado minorista en el sector del tabaco. Cumple con una función de transparencia informativa hacia el consumidor y el minorista (estancos). Se fundamenta en la Ley 13/1998, delegando la fijación de precios en las propuestas de fabricantes e importadores, lo cual limita la discrecionalidad administrativa pero no detalla los motivos comerciales o fiscales específicos tras cada variación de precio. Es un texto técnico-informativo altamente estructurado.",
+    "resumen_ciudadano": "El Comisionado para el Mercado de Tabacos ha actualizado los precios oficiales de venta al público de diversas marcas de cigarrillos, puros, cigarritos y picadura de liar en los estancos de la Península e Islas Baleares. Estos precios incluyen ya todos los impuestos correspondientes. Entre las marcas afectadas se encuentran nombres comunes como Fortuna, Ducados, Nobel, West y Davidoff. La medida busca asegurar que tanto consumidores como vendedores conozcan el precio legal de venta para evitar cobros indebidos.",
+    "resumen_tweet": "Publicados en el #BOE los nuevos precios de venta al público de cigarrillos, puros y picadura de liar para estancos de la Península y Baleares. Afecta a marcas como Fortuna, Ducados o West. #Transparencia #Tabaco",
+    "banderas_rojas": [
+      "Los precios publicados han sido determinados por iniciativa privada (fabricantes e importadores) y no por decisión directa del Gobierno.",
+      "El ámbito geográfico de aplicación está limitado, excluyendo a Canarias, Ceuta y Melilla.",
+      "Se incluyen productos de lujo con precios significativamente elevados, superando los 40 euros por unidad."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Fabricantes e importadores (ajustan sus márgenes)",
+        "Hacienda Pública (mantenimiento de recaudación vía impuestos indirectos)"
+      ],
+      "perdedores": [
+        "Consumidores finales (asumen el coste publicado)",
+        "Estanqueros (obligados a aplicar precios fijos sin margen de negociación)"
+      ]
+    },
+    "comunidad_autonoma": "Nacional",
+    "tipologia": "Regulación de Precios",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito es nítido: informar de los precios de venta. El lenguaje es directo y la estructura de tablas facilita la comprensión de las obligaciones de precio.",
+        "quote": "se publican los precios de venta al público (PVP) de determinadas labores de tabaco"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Define claramente dónde se aplican los precios (estancos del monopolio) y quiénes son los responsables de proponerlos.",
+        "quote": "en Expendedurías de Tabaco y Timbre del área del Monopolio"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La trazabilidad de los importes es absoluta, desglosando el precio exacto por unidad, cajetilla o envase según el producto.",
+        "quote": "PVP – Euros/cajetilla"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Existe control mediante la publicación oficial, aunque el texto no especifica los mecanismos de supervisión para asegurar que los estancos respeten estos precios.",
+        "quote": "En virtud de lo establecido en el artículo 4 de la Ley 13/1998, de 4 de mayo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Los precios publicados han sido determinados por iniciativa privada (fabricantes e importadores) y no por decisión directa del Gobierno.",
+        "quote": "han sido propuestos por los correspondientes fabricantes e importadores."
+      },
+      {
+        "finding": "El ámbito geográfico de aplicación está limitado, excluyendo a Canarias, Ceuta y Melilla.",
+        "quote": "en Expendedurías de Tabaco y Timbre de la Península e Illes Balears"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
