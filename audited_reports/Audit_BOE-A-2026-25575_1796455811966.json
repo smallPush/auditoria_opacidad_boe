@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-25575",
+  "title": "Orden AUC/1331/2026, de 26 de noviembre, por la que se eleva a la categoría de Consulado Honorario la Oficina Consular Honoraria de España en Thorshavn (Islas Feroe).",
+  "timestamp": "2026-12-05T07:30:11.966Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden AUC/1331/2026 responde a un proceso de reestructuración de la red consular española en Dinamarca iniciado en 2021. La elevación de categoría en las Islas Feroe se justifica por el peso del sector pesquero y un número de ciudadanos españoles superior al de Groenlandia. Administrativamente, es un acto de autoorganización que no conlleva gasto público, lo cual es habitual en consulados honorarios donde el titular no recibe remuneración estatal. La transparencia es adecuada en cuanto a motivación, aunque como es frecuente en estos nombramientos, no se detallan indicadores de desempeño específicos para evaluar la eficacia de esta mejora de categoría a futuro.",
+    "resumen_ciudadano": "España ha decidido mejorar el estatus de su oficina consular en Thorshavn (Islas Feroe), pasando de ser un Viceconsulado a un Consulado Honorario. Este cambio busca dar una mejor atención a los españoles que viven allí y fortalecer las relaciones comerciales, especialmente en el sector de la pesca. Este cambio de categoría no costará dinero extra a las arcas públicas, ya que se gestionará con los recursos actuales y los cónsules honorarios no suelen percibir sueldo del Estado.",
+    "resumen_tweet": "España eleva a Consulado Honorario su oficina en las Islas Feroe para mejorar la atención a españoles y potenciar el sector pesquero, sin coste adicional para el presupuesto público. #BOE #Transparencia #AcciónExterior",
+    "banderas_rojas": [
+      "Motivación económica específica basada en el sector pesquero y demografía de españoles en la zona.",
+      "Garantía de neutralidad presupuestaria, indicando que no hay incremento de gasto público."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Ciudadanos españoles residentes en las Islas Feroe (mayor rango administrativo para sus gestiones)",
+        "Sector pesquero español (fortalecimiento del apoyo institucional en la zona)"
+      ],
+      "perdedores": [
+        "No se identifican perjudicados, al ser un cambio administrativo sin coste presupuestario."
+      ]
+    },
+    "comunidad_autonoma": "No aplicable (Ámbito internacional)",
+    "tipologia": "Administrativa/Servicio Exterior",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo (elevar la categoría) y el ámbito geográfico (Islas Feroe) están perfectamente definidos.",
+        "quote": "Se eleva a la categoría de Consulado Honorario la Oficina Consular honoraria de España en Thorshavn, que abarcará todo el territorio de las Islas Feroe."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica la entrada en vigor inmediata y el marco legal que permite la potestad de organización.",
+        "quote": "La presente orden entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La disposición adicional única aclara explícitamente que no se requieren recursos financieros adicionales ni habrá aumento de personal.",
+        "quote": "Las medidas incluidas en esta norma se atenderán con las dotaciones presupuestarias ordinarias"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se mencionan los informes preceptivos de las direcciones generales competentes, aunque no se establecen mecanismos de rendición de cuentas post-implementación.",
+        "quote": "Durante la tramitación de esta orden se ha recabado informe de la Dirección General de Españoles en el Exterior y de Asuntos Consulares"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Motivación económica específica basada en el sector pesquero y demografía de españoles en la zona.",
+        "quote": "Las relaciones económicas y comerciales con España son especialmente relevantes en el sector pesquero."
+      },
+      {
+        "finding": "Garantía de neutralidad presupuestaria, indicando que no hay incremento de gasto público.",
+        "quote": "La aplicación de esta orden se hará sin aumento del coste de funcionamiento de los servicios y no supondrá incremento del gasto público."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
