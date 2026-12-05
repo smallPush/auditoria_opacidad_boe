@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-25573",
+  "title": "Orden AUC/1329/2026, de 26 de noviembre, por la que se crean las Oficinas Consulares Honorarias de España en Banská Bystrica, Zilina y Nitra, con categoría de Consulados Honorarios, en la República Eslovaca.",
+  "timestamp": "2026-12-05T07:28:37.738Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La creación de tres nuevas Oficinas Consulares Honorarias en Eslovaquia responde a una necesidad real detectada por el aumento de la presencia española en sectores estratégicos como la automoción y la defensa. La norma destaca por su transparencia en cuanto a la justificación geográfica y económica de cada sede. No obstante, existe un grado de opacidad común en este tipo de disposiciones: se remite a una 'Memoria del Análisis de Impacto Normativo' que no es pública ni accesible directamente desde el texto, y se afirma el 'coste cero' para el erario público sin detallar cómo se cubrirán los gastos operativos que, aunque sean honorarios, suelen requerir infraestructura mínima proporcionada por el cónsul o la Administración.",
+    "resumen_ciudadano": "España amplía su red consular en la República Eslovaca con la apertura de tres nuevos consulados honorarios en las ciudades de Banská Bystrica, Zilina y Nitra. El objetivo es dar soporte a los españoles residentes y turistas, así como apoyar a las empresas españolas (especialmente del sector del automóvil) que operan allí. Estos consulados no tendrán un coste adicional para los presupuestos del Estado, ya que se gestionan con recursos ordinarios y la figura del cónsul honorario no percibe sueldo público. Estas oficinas dependerán directamente de la Embajada de España en Bratislava.",
+    "resumen_tweet": "España refuerza su presencia en Eslovaquia con tres nuevos consulados honorarios en Banská Bystrica, Zilina y Nitra para atender a ciudadanos y empresas, sin coste adicional para el Estado. #BOE #Transparencia #Eslovaquia #AcciónExterior",
+    "banderas_rojas": [
+      "Detección de necesidades específicas por sectores económicos, destacando la industria automotriz en las regiones de Zilina y Trenčín.",
+      "Motivación por presencia militar española en la región de Banská Bystrica.",
+      "Declaración explícita de ausencia de impacto presupuestario negativo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Empresas españolas del sector automoción en Zilina y Trenčín",
+        "Militares españoles destinados en Banská Bystrica",
+        "Ciudadanos españoles residentes o turistas en regiones alejadas de Bratislava"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, al ser una ampliación de servicios sin coste presupuestario."
+      ]
+    },
+    "comunidad_autonoma": "Extranjero",
+    "tipologia": "Servicios Exteriores",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con total claridad el propósito (creación de oficinas), las ciudades sede, las demarcaciones territoriales y la categoría de las jefaturas.",
+        "quote": "Se crea la Oficina Consular honoraria de España en Banská Bystrica, con categoría de Consulado Honorario, con circunscripción consular en la región de Banská Bystrica"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece la dependencia jerárquica clara y el marco jurídico bajo el cual operarán (Convenio de Viena).",
+        "quote": "La Oficina Consular honoraria de España en Zilina dependerá de la Embajada de España en Bratislava."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se especifica que no hay gasto público extra y que se utilizarán dotaciones ordinarias, cumpliendo con la transparencia financiera requerida para estas figuras.",
+        "quote": "Las medidas incluidas en esta norma se atenderán con las dotaciones presupuestarias ordinarias"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque menciona que la motivación figura en una memoria de impacto, no se facilita acceso a la misma ni se establecen mecanismos de evaluación de desempeño de las nuevas oficinas.",
+        "quote": "su motivación y objetivos figuran en la Memoria del Análisis de Impacto Normativo elaborada durante su tramitación."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Detección de necesidades específicas por sectores económicos, destacando la industria automotriz en las regiones de Zilina y Trenčín.",
+        "quote": "concentran una de las mayores densidades de inversión y presencia empresarial española del país, vinculada de forma directa a la industria de automoción."
+      },
+      {
+        "finding": "Motivación por presencia militar española en la región de Banská Bystrica.",
+        "quote": "La apertura de una Oficina Consular honoraria en Banská Bystrica se apoya en la convergencia de cuatro factores: la presencia militar española"
+      },
+      {
+        "finding": "Declaración explícita de ausencia de impacto presupuestario negativo.",
+        "quote": "La aplicación de esta orden se hará sin aumento del coste de funcionamiento de los servicios y no supondrá incremento del gasto público."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
