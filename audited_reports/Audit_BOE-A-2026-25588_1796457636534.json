@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2026-25588",
+  "title": "Orden PJC/1333/2026, de 1 de diciembre, por la que se convoca concurso específico para la provisión de puestos de trabajo para el Cuerpo de Letrados de la Administración de Justicia.",
+  "timestamp": "2026-12-05T08:00:36.534Z",
+  "publicationDate": "2026-12-05",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La Orden PJC/1333/2026 destaca por una estructura técnica muy detallada que minimiza la discrecionalidad administrativa en la provisión de puestos para Letrados de la Administración de Justicia (LAJ). El baremo de méritos es exhaustivo, ponderando no solo la antigüedad, sino también la formación específica en transformación digital y ciberseguridad, lo cual es coherente con la modernización de la Justicia. Sin embargo, la obligatoriedad de presentar una 'memoria' de hasta 10 folios por cada puesto solicitado introduce una carga de trabajo considerable para el aspirante y un componente de evaluación cualitativa que, aunque baremado con 10 puntos, depende de la interpretación de la Comisión de Valoración. La transparencia es elevada al desglosar en los anexos no solo las plazas, sino los complementos salariales exactos vinculados a cada una.",
+    "resumen_ciudadano": "Se convoca un concurso de méritos para que los Letrados de la Administración de Justicia (antiguos secretarios judiciales) puedan acceder a puestos de trabajo específicos o singularizados. El proceso se basa en una puntuación máxima de 100 puntos repartidos en dos fases: méritos generales (antigüedad, idiomas, cursos) y méritos específicos (experiencia en gestión y una memoria técnica). Los interesados deben presentar su solicitud de forma telemática en un plazo de 10 días hábiles. Esta norma afecta directamente a los profesionales del cuerpo de Letrados que deseen cambiar de destino o ascender a puestos de jefatura o adjuntos en Servicios Comunes de la Oficina Judicial.",
+    "resumen_tweet": "Convocado concurso de méritos para Letrados de la Administración de Justicia. Se valorará antigüedad, idiomas y formación en ciberseguridad. Plazo: 10 días hábiles. Transparencia en sueldos y plazas en el anexo. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Se incentiva específicamente la formación en nuevas tecnologías con un aumento de puntuación.",
+      "Exigencia de una memoria técnica de análisis del puesto con un límite de extensión riguroso.",
+      "Uso obligatorio de una aplicación específica (AINO@) para la inscripción telemática."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Letrados de la Administración de Justicia con alta antigüedad y formación en ciberseguridad",
+        "Funcionarios con títulos de Doctorado o Másteres específicos"
+      ],
+      "perdedores": [
+        "Letrados en situación de suspensión firme o excedencia voluntaria por interés particular",
+        "Sancionados con traslado forzoso que no hayan cumplido los plazos de rehabilitación"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos y Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto, los requisitos de participación y las causas de exclusión están definidos con total precisión jurídica sin ambigüedades.",
+        "quote": "La presente convocatoria tiene por objeto la provisión, por concurso específico de méritos, de puestos de trabajo singularizados comprendidos en las relaciones de puestos de trabajo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos claros (10 días para solicitar, 4 meses para resolver) y un procedimiento telemático bien definido.",
+        "quote": "El presente concurso será resuelto por el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes en el plazo de cuatro meses, contados desde el día siguiente a la finalización"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los anexos identifican individualmente cada puesto, su ubicación, ID de posición y, de forma muy transparente, las cuantías de sus complementos salariales."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detalla la composición de la Comisión de Valoración, los criterios de desempate y las vías de recurso administrativo y judicial.",
+        "quote": "Contra la presente orden que pone fin a la vía administrativa cabe interponer recurso contencioso-administrativo ante los Juzgados Centrales de lo Contencioso-Administrativo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se incentiva específicamente la formación en nuevas tecnologías con un aumento de puntuación.",
+        "quote": "Los cursos de Transformación Digital y Ciberseguridad se incrementará la puntuación indicada anteriormente en un 50 %."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
