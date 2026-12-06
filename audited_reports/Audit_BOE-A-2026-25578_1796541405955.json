@@ -1,0 +1,67 @@
+{
+  "boe_id": "BOE-A-2026-25578",
+  "title": "Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+  "timestamp": "2026-12-06T07:16:45.955Z",
+  "publicationDate": "2026-12-05",
+  "department": "Comisión Nacional del Mercado de Valores",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La Circular 1/2026 de la CNMV representa un esfuerzo de modernización técnica y simplificación administrativa, alineándose con directivas europeas y la Ley 6/2023. El cambio fundamental radica en la transición hacia un modelo de reporte estadístico 'cerrado' y más ligero (de 14 a 4 cuadros básicos) para facilitar la automatización y comparabilidad mediante tecnología XBRL/XML. Si bien esto reduce la carga para el emisor, el texto deja claro que la responsabilidad de la veracidad recae en el consejo de administración mediante certificados de responsabilidad. Un punto crítico es la prohibición de enviar documentos escaneados o imágenes sin capa de texto, lo que garantiza el derecho a la reutilización de datos. No obstante, la eliminación de los informes financieros trimestrales y la reducción del detalle en los estados financieros primarios estadísticos (como el estado de flujos de efectivo sin desglose de cobros y pagos) podría suponer una pérdida de granularidad inmediata para los analistas minoristas, aunque se compense con la obligación de adjuntar las cuentas completas del emisor.",
+    "resumen_ciudadano": "La Comisión Nacional del Mercado de Valores (CNMV) ha aprobado una nueva norma que cambia la forma en que las empresas que cotizan en bolsa deben presentar sus resultados financieros cada seis meses. La principal novedad es que se simplifica la cantidad de datos estadísticos que deben rellenar en formularios automáticos, pasando de catorce a cuatro tablas principales (balance, resultados, flujos de caja e información específica). Además, se prohíbe definitivamente el envío de documentos escaneados o fotos: toda la información debe ser en formato digital que permita buscar y copiar texto. Esta medida busca que los supervisores y los inversores puedan procesar la información de forma más rápida y eficiente, reduciendo el papeleo innecesario para las empresas y adaptándose a las últimas normativas contables europeas sobre seguros y presentación de resultados.",
+    "resumen_tweet": "La @CNMV_medios simplifica los informes financieros semestrales: menos burocracia para empresas, más digitalización (XBRL) y adiós a los PDF escaneados. El objetivo es mejorar la transparencia y comparabilidad de datos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se reduce drásticamente el volumen de información estadística etiquetada (XBRL) que los emisores deben remitir obligatoriamente.",
+      "Se establece una prohibición técnica estricta contra formatos no procesables para asegurar la transparencia de los datos.",
+      "La CNMV detectó que la flexibilidad previa impedía el análisis comparativo, lo que motiva el cambio a modelos cerrados."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Emisores de valores (reducción de carga administrativa al eliminarse informes trimestrales y simplificarse cuadros estadísticos)",
+        "CNMV (mejoras en la automatización y análisis de datos gracias a los modelos cerrados y formatos XBRL)",
+        "Analistas de datos (garantía de recepción de documentos con capa de texto y formatos procesables)"
+      ],
+      "perdedores": [
+        "Inversores que requirieran un nivel de detalle extremo en el etiquetado estadístico previo (se reduce el desglose mínimo en flujos de efectivo)",
+        "Empresas con sistemas tecnológicos obsoletos (prohibición de documentos escaneados e imágenes)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Financiera y Mercados",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con total precisión el objeto (informes semestrales), el alcance (emisores en mercados regulados donde España es Estado de origen) y las obligaciones de cada tipo de entidad."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detallan los canales de envío (Sede Electrónica), los plazos (3 meses) y los formatos técnicos requeridos (XBRL/XML).",
+        "quote": "será remitida por vía telemática a través de la Sede Electrónica de la Comisión Nacional del Mercado de Valores, u otro similar que se establezca, de acuerdo con los requerimientos técnicos establecidos a estos efectos en cada momento."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no implica gasto público, identifica los recursos documentales y técnicos (anexos con modelos específicos para banca, seguros y modelo general) necesarios para el cumplimiento."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Establece mecanismos claros de control: certificados de secretaría, declaración de responsabilidad de administradores y procedimientos en caso de reformulación de cuentas por errores."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece una prohibición técnica estricta contra formatos no procesables para asegurar la transparencia de los datos.",
+        "quote": "No se admitirán documentos escaneados, fotografías, ni ficheros en formato imagen, ni documentos electrónicos generados como imagen sin capa de texto."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
