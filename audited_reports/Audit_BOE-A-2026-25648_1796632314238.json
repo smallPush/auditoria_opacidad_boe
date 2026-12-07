@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-25648",
+  "title": "Resolución de 26 de noviembre de 2026, de la Universidad de León, por la que se nombra Profesor Titular de Universidad a don Alberto González García.",
+  "timestamp": "2026-12-07T08:31:54.238Z",
+  "publicationDate": "2026-12-07",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal funcionario docente tras un concurso-oposición. La transparencia es elevada en lo que respecta al acto administrativo concreto: se identifica claramente al beneficiario, la plaza obtenida (con código específico), el área de conocimiento y el departamento. Se especifican los plazos de toma de posesión y los recursos administrativos disponibles, lo cual garantiza la seguridad jurídica. No se aprecian sesgos ni falta de información relevante para este tipo de disposiciones, cumpliendo con la normativa de protección de datos al omitir parte del DNI.",
+    "resumen_ciudadano": "La Universidad de León ha nombrado oficialmente a Alberto González García como Profesor Titular de Universidad en el área de Enfermería. Este nombramiento es el resultado de un concurso de plazas convocado en septiembre de 2026. El nuevo profesor dispone de un plazo de veinte días hábiles para incorporarse a su puesto de trabajo. Cualquier persona interesada que considere que este proceso ha vulnerado sus derechos tiene un plazo de dos meses para presentar una reclamación ante los juzgados de León.",
+    "resumen_tweet": "La Universidad de León nombra a Alberto González García como Profesor Titular en el área de Enfermería. El proceso cumple los trámites legales y establece 20 días para la toma de posesión. #BOE #Transparencia #UniversidadLeón",
+    "banderas_rojas": [
+      "Se identifica con precisión el código de la plaza asignada, lo que facilita la trazabilidad administrativa interna.",
+      "El nombramiento se basa en una propuesta de una comisión técnica previa, asegurando la separación entre la evaluación y el nombramiento formal."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Alberto González García (obtiene plaza de funcionario)",
+        "Universidad de León (cubre vacante en el área de Enfermería)"
+      ],
+      "perdedores": [
+        "Otros candidatos del concurso (no obtienen la plaza DF001228)"
+      ]
+    },
+    "comunidad_autonoma": "Castilla y León",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo de la resolución es inequívoco: el nombramiento de un profesor titular tras un proceso selectivo.",
+        "quote": "ha resuelto nombrar a don Alberto González García, DNI número ***6801**, Profesor Titular de Universidad"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define un plazo temporal concreto para la ejecución del acto (toma de posesión).",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se especifica la plaza exacta y su adscripción, permitiendo identificar el recurso humano y su ubicación organizativa.",
+        "quote": "en el área de conocimiento de «Enfermería», adscrita al Departamento de Enfermería y Fisioterapia, en la plaza código DF001228."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan exhaustivamente las vías de recurso, plazos y órganos ante los que reclamar."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión el código de la plaza asignada, lo que facilita la trazabilidad administrativa interna.",
+        "quote": "adscrita al Departamento de Enfermería y Fisioterapia, en la plaza código DF001228."
+      },
+      {
+        "finding": "El nombramiento se basa en una propuesta de una comisión técnica previa, asegurando la separación entre la evaluación y el nombramiento formal.",
+        "quote": "Vista la propuesta formulada por la comisión correspondiente que ha juzgado el concurso"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
