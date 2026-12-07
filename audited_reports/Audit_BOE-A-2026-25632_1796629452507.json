@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-25632",
+  "title": "Orden CNU/1340/2026, de 27 de noviembre, por la que se crean y regulan el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, y se establecen sus funciones, su composición y su régimen de funcionamiento.",
+  "timestamp": "2026-12-07T07:44:12.507Z",
+  "publicationDate": "2026-12-07",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La Orden CNU/1340/2026 formaliza la estructura de gobernanza para la tecnología disruptiva en España. Aunque define con precisión la composición de los órganos (Consejo Asesor y Alianza), el texto revela dos debilidades críticas desde la perspectiva de la auditoría ciudadana: la naturaleza puramente consultiva (no vinculante) de las recomendaciones y la falta de una dotación presupuestaria específica, delegando el coste a recursos existentes. La exclusión de trámites de consulta pública previa bajo el argumento de ser una 'disposición organizativa' limita la participación social inicial. Además, la discrecionalidad en la selección de las vocalías del ecosistema privado (mencionada en un artículo 14 incompleto en el extracto) y el peso equilibrado pero cerrado de la Alianza podrían favorecer a actores ya consolidados frente a nuevos entrantes.",
+    "resumen_ciudadano": "El Gobierno crea dos nuevos organismos para impulsar las tecnologías avanzadas (Deep Tech) en España hasta 2030. El primero es un Consejo Asesor formado por hasta 20 expertos de prestigio que darán consejos técnicos. El segundo es la Alianza Deep Tech, un grupo de 64 personas que servirá para que las empresas y los inversores hablen con el Gobierno y las Comunidades Autónomas. Aunque estos grupos ayudarán a decidir dónde invertir en ciencia y tecnología, sus opiniones no obligan al Gobierno a tomar decisiones concretas. Además, se indica que no costarán dinero extra al Estado porque se usarán los recursos y el personal que ya tienen los ministerios.",
+    "resumen_tweet": "España crea el Consejo Asesor y la Alianza Deep Tech para liderar en tecnología estratégica 2026-2030. Órganos de consulta con 64 miembros para coordinar ciencia y empresa, pero sin carácter vinculante. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Las decisiones y recomendaciones de los nuevos órganos no tienen carácter obligatorio para la Administración.",
+      "Se ha omitido la participación ciudadana previa en la elaboración de la norma al considerarse un tema puramente interno.",
+      "La norma asegura no incrementar el gasto público al apoyarse en medios materiales y humanos ya disponibles."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Grandes empresas industriales (empresas tractoras)",
+        "Startups tecnológicas con acceso a la Alianza",
+        "Expertos académicos de prestigio (vocalías del Consejo Asesor)"
+      ],
+      "perdedores": [
+        "Ciudadanía general (sin cauces de participación directa en estos órganos)",
+        "Pequeñas empresas de base tecnológica que queden fuera de la selección discrecional de la Alianza"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Creación de órganos colegiados y gobernanza tecnológica",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "La norma define claramente su propósito (creación y regulación de órganos) y define qué se entiende por tecnología Deep Tech en el contexto de la estrategia nacional."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detallan los procesos de selección (convocatoria bianual), la duración de los mandatos (dos años) y quiénes presiden y coordinan los órganos.",
+        "quote": "Las personas que formen parte del Consejo Asesor serán nombradas por la persona titular de la Presidencia del Comité, previa selección efectuada a partir de una convocatoria pública"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque identifica quiénes participan, no hay una memoria económica con importes específicos; se menciona que el gasto se absorbe por la estructura actual.",
+        "quote": "los medios personales y financieros a utilizar son los ya existentes en los diferentes departamentos ministeriales, organismos y entidades"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se mencionan mecanismos de seguimiento y transparencia, pero la falta de carácter vinculante de los informes diluye la responsabilidad sobre los resultados finales."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Las decisiones y recomendaciones de los nuevos órganos no tienen carácter obligatorio para la Administración.",
+        "quote": "Los informes, propuestas y recomendaciones del Consejo Asesor no tendrán carácter vinculante."
+      },
+      {
+        "finding": "Se ha omitido la participación ciudadana previa en la elaboración de la norma al considerarse un tema puramente interno.",
+        "quote": "no se han sustanciado los trámites de consulta pública previa ni de audiencia e información pública, por tratarse de una disposición de carácter organizativo"
+      },
+      {
+        "finding": "La norma asegura no incrementar el gasto público al apoyarse en medios materiales y humanos ya disponibles.",
+        "quote": "prevé que los medios personales y financieros a utilizar son los ya existentes en los diferentes departamentos ministeriales"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
