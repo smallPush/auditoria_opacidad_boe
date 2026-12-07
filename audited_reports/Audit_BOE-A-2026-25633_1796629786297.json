@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-25633",
+  "title": "Orden CNU/1341/2026, de 27 de noviembre, por la que se establecen los requisitos para la verificación de los planes de estudios conducentes a la obtención de los títulos universitarios oficiales que habiliten para el ejercicio de la profesión de Dentista.",
+  "timestamp": "2026-12-07T07:49:46.297Z",
+  "publicationDate": "2026-12-07",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La Orden CNU/1341/2026 actualiza los requisitos mínimos para la formación de dentistas en España, sustituyendo una normativa de 2008 para alinearse con directivas europeas recientes y el avance tecnológico. El texto destaca por su exhaustividad en la definición de competencias, integrando conceptos modernos como la inteligencia artificial generativa, la sostenibilidad y la perspectiva de género en la práctica clínica. Un punto clave es la prohibición de la enseñanza no presencial, justificándola en la naturaleza clínica de la profesión. Aunque el nivel de detalle técnico es alto, lo que favorece la homogeneidad del título en todo el país, deja un margen de autonomía a las universidades para distribuir 30 de los 300 créditos totales. La transición es pausada, otorgando a los centros hasta el curso 2030-2031 para la plena adaptación, lo que previene disrupciones académicas pero ralentiza la modernización del sistema.",
+    "resumen_ciudadano": "Esta norma establece qué deben estudiar y qué prácticas deben realizar los futuros dentistas para obtener su título oficial en España. A partir de ahora, todas las facultades de Odontología deberán seguir un programa que incluye al menos 300 créditos y una formación obligatoriamente presencial, prohibiendo los grados a distancia en esta materia. El nuevo plan de estudios incorpora el uso de tecnologías digitales e inteligencia artificial en el diagnóstico, así como formación en ética, igualdad y atención a personas con discapacidad. También se fijan las horas mínimas que los alumnos deben pasar haciendo prácticas con pacientes reales y en laboratorios de simulación antes de graduarse. Las universidades tienen de plazo hasta el año 2030 para poner en marcha estos cambios de forma progresiva.",
+    "resumen_tweet": "Nueva regulación para el Grado de Odontología: formación 100% presencial, uso de IA en diagnósticos y más horas de práctica clínica. Las universidades tienen hasta 2030 para adaptar sus planes de estudio. #BOE #Odontología #Transparencia",
+    "banderas_rojas": [
+      "Se prohíbe explícitamente la formación a distancia para la carrera de odontología debido a su carácter práctico.",
+      "La normativa introduce el uso de inteligencia artificial como parte de las competencias diagnósticas obligatorias.",
+      "Se establece un calendario de transición largo, fijando el límite de adaptación en el curso 2030-2031."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Estudiantes de Odontología (recibirán formación actualizada en IA y sostenibilidad)",
+        "Pacientes (garantía de formación presencial y clínica supervisada)",
+        "Consejo General de Dentistas (participación directa en la definición de la norma)"
+      ],
+      "perdedores": [
+        "Universidades con modelos híbridos o a distancia (obligadas a la presencialidad total)",
+        "Centros que no cuenten con convenios de prácticas clínicas acreditadas (deberán cumplir requisitos de supervisión estricta)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Regulación académica y profesional",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "La orden define con absoluta claridad su propósito de actualizar los requisitos de verificación y detalla específicamente las competencias (CON, HAB, COMP) que deben adquirirse.",
+        "quote": "resulta procedente establecer los requisitos a los que deberán adecuarse los planes de estudios conducentes a la obtención de los títulos universitarios oficiales"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican los responsables (Universidades y Consejo de Universidades), el procedimiento de verificación y los plazos de implantación progresiva.",
+        "quote": "La implantación de los nuevos planes de estudios se realizará de forma progresiva, curso a curso, comenzando por el primero"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La norma detalla con precisión los recursos temporales y de contenido: 300 créditos ECTS y horas mínimas exactas de prácticas clínicas y de laboratorio por módulo."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Establece los mecanismos de supervisión docente para las prácticas y los órganos que han intervenido en el proceso consultivo, como el Consejo de Universidades.",
+        "quote": "En el proceso de elaboración de la orden han participado la Conferencia de Decanos y Responsables Académicos de Facultades y Escuelas de Odontología de España"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se prohíbe explícitamente la formación a distancia para la carrera de odontología debido a su carácter práctico.",
+        "quote": "las enseñanzas correspondientes se impartan exclusivamente en modalidad presencial, entendida como aquella que exige coincidencia física y temporal"
+      },
+      {
+        "finding": "La normativa introduce el uso de inteligencia artificial como parte de las competencias diagnósticas obligatorias.",
+        "quote": "incluyendo herramientas de apoyo digitales, basadas en algoritmos o en sistemas de inteligencia artificial, para establecer un diagnóstico preciso"
+      },
+      {
+        "finding": "Se establece un calendario de transición largo, fijando el límite de adaptación en el curso 2030-2031.",
+        "quote": "universidades a partir del curso académico 2030-2031 deberán cumplir los requisitos establecidos en esta orden"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
