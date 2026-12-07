@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-25638",
+  "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación de don Perfecto Blanes Pérez, registrador de la propiedad de Adeje.",
+  "timestamp": "2026-12-07T07:51:31.949Z",
+  "publicationDate": "2026-12-07",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de un acto administrativo reglado de gestión de recursos humanos dentro del Cuerpo de Registradores de la Propiedad. La resolución es transparente y cumple con la normativa vigente sobre la edad de jubilación forzosa y las prórrogas de servicio activo. No se aprecian anomalías ni falta de información, ya que el fundamento legal y los datos del afectado son explícitos. La trazabilidad es completa para un acto de esta naturaleza.",
+    "resumen_ciudadano": "La Dirección General de Seguridad Jurídica y Fe Pública ha declarado formalmente la jubilación de don Perfecto Blanes Pérez, quien ejercía como Registrador de la Propiedad en Adeje. Esta jubilación se produce de forma legal al cumplir el interesado la edad de 72 años el día 4 de diciembre de 2026, tras haber agotado el periodo de permanencia en servicio activo permitido por la ley.",
+    "resumen_tweet": "Publicada la jubilación de don Perfecto Blanes Pérez, Registrador de la Propiedad de Adeje, al alcanzar la edad legal de 72 años. Un trámite administrativo ordinario conforme a la Ley Hipotecaria. #BOE #Transparencia",
+    "banderas_rojas": [
+      "Identificación clara del sujeto afectado y su posición en el escalafón del cuerpo profesional.",
+      "Causa específica de la jubilación: cumplimiento de la edad máxima permitida tras prórroga."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Administración Pública (liberación de plaza para nuevos aspirantes)",
+        "Perfecto Blanes Pérez (pasa a situación de jubilación conforme a derecho)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores, es un proceso administrativo de jubilación estándar."
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es inequívoco: declarar la jubilación de un funcionario específico por alcanzar la edad legal.",
+        "quote": "ha acordado jubilar, con efectos de 4 de diciembre de 2026, a don Perfecto Blanes Pérez, Registrador de la Propiedad de Adeje"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión la fecha de efectos y la autoridad competente que dicta la resolución.",
+        "quote": "Esta Dirección General, en uso de las facultades atribuidas por el artículo 7.1.h) del Real Decreto 204/2024, de 27 de febrero"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está perfectamente identificado con nombre, apellidos, cargo, categoría y número de escalafón."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se citan exhaustivamente las leyes y reglamentos que fundamentan la decisión administrativa.",
+        "quote": "De conformidad con lo dispuesto en los artículos 291 de la Ley Hipotecaria, 542 de su Reglamento, y artículo primero de la Ley 29/1983"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Causa específica de la jubilación: cumplimiento de la edad máxima permitida tras prórroga.",
+        "quote": "cumple los 72 años de edad, edad en que legalmente procede su jubilación tras habérsele concedido la prolongación de la permanencia en el servicio activo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
