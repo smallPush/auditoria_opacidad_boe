@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-25635",
+  "title": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación de la Magistrada doña María Ángeles Vivas Larruy.",
+  "timestamp": "2026-12-08T01:51:20.005Z",
+  "publicationDate": "2026-12-07",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "El texto es un acto administrativo estándar de gestión de personal dentro de la judicatura. No presenta problemas de opacidad significativos para su naturaleza, dado que la causa específica de la incapacidad está protegida por el derecho a la intimidad. Sin embargo, desde una perspectiva de transparencia proactiva, el documento no especifica la cuantía de los 'derechos pasivos' ni indica los recursos que la interesada podría interponer frente al acuerdo, algo habitual en las resoluciones administrativas para garantizar la tutela judicial efectiva.",
+    "resumen_ciudadano": "El Consejo General del Poder Judicial (CGPJ) ha formalizado la jubilación forzosa de la magistrada María Ángeles Vivas Larruy, quien ejercía como presidenta de la Sección de Apelación Penal en el Tribunal Superior de Justicia de Cataluña. El motivo de la jubilación es una incapacidad permanente total para el servicio. Esta resolución implica que la magistrada deja su cargo activo y pasa a percibir la pensión o derechos pasivos que legalmente le correspondan.",
+    "resumen_tweet": "El CGPJ declara la jubilación por incapacidad permanente de la Magistrada María Ángeles Vivas Larruy, del TSJ de Cataluña. Se formaliza su retiro y el acceso a derechos pasivos conforme a la ley. #BOE #Transparencia #PoderJudicial",
+    "banderas_rojas": [
+      "Se identifica claramente el cargo de la persona afectada y su destino previo a la jubilación.",
+      "Se especifica la base legal que sustenta la decisión, incluyendo leyes orgánicas y reglamentos de la carrera judicial.",
+      "El acuerdo establece una fecha de efectos inmediata, coincidiendo con la fecha de la reunión de la Comisión Permanente."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Ángeles Vivas Larruy (obtiene el reconocimiento legal de su incapacidad y acceso a la pensión de Clases Pasivas)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, salvo la pérdida de una magistrada experimentada en la Sección de Apelación Penal del TSJ de Cataluña"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Nombramientos, situaciones e incidencias",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: declarar la jubilación de una magistrada específica por una causa legalmente prevista.",
+        "quote": "Vengo en declarar la jubilación por incapacidad permanente para el servicio, en el grado de total, de la Magistrada doña María Ángeles Vivas Larruy"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica al órgano responsable (Comisión Permanente del CGPJ), el procedimiento (acuerdo en reunión) y la fecha de efectividad.",
+        "quote": "por Acuerdo de la Comisión Permanente del Consejo General del Poder Judicial adoptado en su reunión del día 1 de diciembre de 2026."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se mencionan los derechos pasivos como recurso económico derivado, pero no se cuantifican ni se detalla el presupuesto afectado, lo cual es normal en este tipo de declaraciones de estatus.",
+        "quote": "con los derechos pasivos que le correspondan por dicha causa."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "El control se ejerce mediante la cita de la normativa habilitante, pero no se mencionan los plazos o vías de recurso para la revisión del acto administrativo.",
+        "quote": "De conformidad con lo establecido en los artículos 385.2, 387 y 388 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica claramente el cargo de la persona afectada y su destino previo a la jubilación.",
+        "quote": "presidenta de la Sección de Apelación Penal de la Sala de lo Civil y Penal del Tribunal Superior de Justicia de Cataluña"
+      },
+      {
+        "finding": "Se especifica la base legal que sustenta la decisión, incluyendo leyes orgánicas y reglamentos de la carrera judicial.",
+        "quote": "artículos 385.2, 387 y 388 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial; los artículos 267 y siguientes del Reglamento 2/2011"
+      },
+      {
+        "finding": "El acuerdo establece una fecha de efectos inmediata, coincidiendo con la fecha de la reunión de la Comisión Permanente.",
+        "quote": "con efectos de 1 de diciembre de 2026 y con los derechos pasivos que le correspondan por dicha causa."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
