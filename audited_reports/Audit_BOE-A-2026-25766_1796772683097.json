@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-25766",
+  "title": "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Moaña (Pontevedra), referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-08T23:31:23.097Z",
+  "publicationDate": "2026-12-08",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "Se trata de una resolución estándar del Ayuntamiento de Moaña para la provisión de plazas mediante promoción interna. El texto cumple con la formalidad de anunciar la convocatoria y remitir a las bases publicadas en el Boletín Oficial de la Provincia (BOP) y el Diario Oficial de Galicia (DOG). No obstante, para un ciudadano o aspirante, la fragmentación de la información (el BOE solo da el plazo, el BOP contiene las bases y el DOG el extracto) dificulta el acceso inmediato a los requisitos específicos. La transparencia es puramente procedimental, obligando al interesado a realizar una búsqueda externa para conocer los criterios de selección.",
+    "resumen_ciudadano": "El Ayuntamiento de Moaña (Pontevedra) ha convocado cuatro plazas de empleo público destinadas exclusivamente a la promoción interna de su personal actual. Las plazas incluyen un Técnico de Gestión, un Arquitecto Técnico, un Administrativo de Archivo y un Auxiliar Administrativo de Registro. El proceso se realizará mediante los sistemas de concurso-oposición u oposición. Los interesados disponen de 20 días naturales, a partir del día siguiente de la publicación en el BOE, para presentar sus solicitudes siguiendo las bases publicadas previamente en el Boletín de la Provincia de Pontevedra.",
+    "resumen_tweet": "El Ayuntamiento de Moaña convoca 4 plazas de promoción interna (Técnico, Arquitecto Técnico, Administrativo y Auxiliar). 20 días naturales para solicitudes. Las bases completas están en el BOP de Pontevedra. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se detallan las plazas específicas y la subescala a la que pertenecen, permitiendo identificar el nivel administrativo.",
+      "Todas las plazas están reservadas para personal interno, lo que excluye la participación de ciudadanos externos.",
+      "El plazo para presentar solicitudes es breve y se define de forma absoluta en días naturales."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal funcionario actual del Ayuntamiento de Moaña que cumple los requisitos para el ascenso profesional."
+      ],
+      "perdedores": [
+        "Ciudadanos desempleados o profesionales externos que no pueden acceder a estas plazas al ser de promoción interna exclusiva."
+      ]
+    },
+    "comunidad_autonoma": "Galicia",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las plazas convocadas están claramente identificados en el texto.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer:"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de presentación de solicitudes y el responsable de la firma.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifican las plazas pero no los requisitos específicos ni los recursos económicos asociados, remitiendo a boletines provinciales.",
+        "quote": "Una plaza de Arquitecto/a técnico/a, perteneciente a la escala de Administración Especial"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "La fiscalización y el seguimiento dependen de bases que no están presentes en este documento, aunque se indica dónde encontrarlas.",
+        "quote": "se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detallan las plazas específicas y la subescala a la que pertenecen, permitiendo identificar el nivel administrativo.",
+        "quote": "Una plaza de Técnico/a de gestión, perteneciente a la escala de Administración General, subescala Gestión"
+      },
+      {
+        "finding": "Todas las plazas están reservadas para personal interno, lo que excluye la participación de ciudadanos externos.",
+        "quote": "por el sistema de concurso-oposición, en turno de promoción interna."
+      },
+      {
+        "finding": "El plazo para presentar solicitudes es breve y se define de forma absoluta en días naturales.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
