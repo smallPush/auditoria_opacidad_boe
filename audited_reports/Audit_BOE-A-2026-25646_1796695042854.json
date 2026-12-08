@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-25646",
+  "title": "Resolución de 25 de noviembre de 2026, de la Universidad de Alicante, por la que se nombra Profesor Titular de Universidad a don Francisco Javier Escaplés Jover.",
+  "timestamp": "2026-12-08T01:57:22.854Z",
+  "publicationDate": "2026-12-07",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo estándar de nombramiento de personal funcionario docente e investigador. La transparencia es alta en términos de trazabilidad administrativa, ya que cita específicamente el código de la plaza (DF03305) y la resolución de la convocatoria previa (16 de julio de 2026), lo que permite a cualquier ciudadano reconstruir el historial del proceso selectivo. El texto sigue el formalismo legal requerido por la Ley Orgánica 2/2023 del Sistema Universitario, asegurando que el nombramiento emana de una comisión evaluadora y que se han cumplido los requisitos documentales. No presenta ambigüedades relevantes ni falta de información crítica para este tipo de disposiciones.",
+    "resumen_ciudadano": "La Universidad de Alicante ha nombrado oficialmente a Francisco Javier Escaplés Jover como Profesor Titular de Universidad en el área de Expresión Gráfica en la Ingeniería. Este nombramiento es el paso final tras un proceso selectivo (oposición o concurso) iniciado en julio de 2026. El nuevo profesor quedará adscrito al Departamento de Expresión Gráfica, Composición y Proyectos. Contra esta decisión se pueden presentar recursos legales si alguien considera que el proceso no fue correcto.",
+    "resumen_tweet": "La Universidad de Alicante nombra a Francisco Javier Escaplés Jover como Profesor Titular en Expresión Gráfica en la Ingeniería tras superar el proceso selectivo correspondiente. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica el código específico de la plaza, facilitando el seguimiento del puesto en la relación de puestos de trabajo (RPT).",
+      "El nombramiento está condicionado a la validación de una comisión técnica evaluadora."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Francisco Javier Escaplés Jover"
+      ],
+      "perdedores": [
+        "No aplica (proceso individual finalizado)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: nombrar a una persona concreta para un puesto docente específico, sin lenguaje ambiguo.",
+        "quote": "ha resuelto nombrar a don Francisco Javier Escaplés Jover, profesor titular de universidad"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican claramente el órgano responsable (Rectorado), el procedimiento (concurso/oposición previo) y la base legal habilitante.",
+        "quote": "Este Rectorado, en uso de las atribuciones conferidas por la Ley Orgánica 2/2023, de 22 de marzo"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario es único y está plenamente identificado, al igual que el área de conocimiento y el código de la plaza presupuestaria."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma exhaustiva los plazos y órganos ante los cuales se pueden interponer recursos administrativos y judiciales.",
+        "quote": "puede el interesado interponer recurso contencioso-administrativo ante la Sección de lo Contencioso-Administrativo del Tribunal de Instancia de Alicante"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica el código específico de la plaza, facilitando el seguimiento del puesto en la relación de puestos de trabajo (RPT).",
+        "quote": "plaza de profesor/a titular de universidad (DF03305), convocada por Resolución de 9 de julio de 2026"
+      },
+      {
+        "finding": "El nombramiento está condicionado a la validación de una comisión técnica evaluadora.",
+        "quote": "De conformidad con la propuesta elevada por la comisión nombrada para juzgar la plaza"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
