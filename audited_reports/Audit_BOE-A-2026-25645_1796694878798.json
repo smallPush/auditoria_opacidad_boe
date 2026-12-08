@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-25645",
+  "title": "Resolución de 25 de noviembre de 2026, de la Universidad Autónoma de Barcelona, por la que se nombran Catedráticas de Universidad.",
+  "timestamp": "2026-12-08T01:54:38.798Z",
+  "publicationDate": "2026-12-07",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto administrativo estándar de nombramiento de personal funcionario docente de carrera. Cumple rigurosamente con la normativa vigente al citar tanto la Ley Orgánica del Sistema Universitario estatal como la ley autonómica de Cataluña. La transparencia es alta respecto a la identidad de las seleccionadas y las vías de impugnación. No obstante, como es común en este tipo de publicaciones de extractos en el BOE, no se incluye información sobre la baremación o los méritos específicos que determinaron la elección por parte de la comisión evaluadora, remitiendo implícitamente a los tablones de la universidad o al expediente del concurso.",
+    "resumen_ciudadano": "La Universidad Autónoma de Barcelona (UAB) ha formalizado el nombramiento de cuatro nuevas Catedráticas de Universidad. Las profesoras seleccionadas pertenecen a las áreas de Análisis Geográfico Regional (María Asunción Blanco Romero), Organización de Empresas (María Teresa Bolívar Ramos y Alexandra Simon Villar) y Teoría de la Señal y Comunicaciones (María Ángeles Vázquez Castro). Estos nombramientos son el resultado de un concurso público iniciado en septiembre de 2026 y permiten a estas docentes acceder al máximo grado en la carrera académica universitaria.",
+    "resumen_tweet": "La Universidad Autónoma de Barcelona nombra a cuatro nuevas catedráticas tras superar el concurso de 2026. Procedimiento claro y vías de recurso identificadas. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se identifica con precisión a las cuatro personas nombradas y su adscripción departamental.",
+      "Se especifica la convocatoria previa que dio origen a estos nombramientos para permitir su trazabilidad."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Asunción Blanco Romero",
+        "María Teresa Bolívar Ramos",
+        "Alexandra Simon Villar",
+        "María Ángeles Vázquez Castro",
+        "Universidad Autónoma de Barcelona (UAB)"
+      ],
+      "perdedores": [
+        "Candidatos no seleccionados en el concurso de provisión de plazas"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito y el lenguaje es técnico-administrativo pero perfectamente comprensible."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el cumplimiento de los pasos previos y la autoridad responsable (el Rectorado).",
+        "quote": "habiendo cumplido los requisitos establecidos en la base décima de la convocatoria."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios están identificados con nombre y apellidos, así como las áreas de conocimiento a las que se destinan las plazas.",
+        "quote": "María Teresa Bolívar Ramos, Catedrática de Universidad del departamento de Empresa"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se informa detalladamente sobre los recursos administrativos y judiciales disponibles, incluyendo plazos y sedes.",
+        "quote": "recurso contencioso-administrativo ante los Juzgados de lo Contencioso-Administrativo de Barcelona, en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión a las cuatro personas nombradas y su adscripción departamental.",
+        "quote": "María Asunción Blanco Romero, Catedrática de Universidad del departamento de Geografía, en el área de conocimiento Análisis Geográfico Regional."
+      },
+      {
+        "finding": "Se especifica la convocatoria previa que dio origen a estos nombramientos para permitir su trazabilidad.",
+        "quote": "convocado por resolución de esta Universidad de 17 de septiembre de 2026 (BOE núm. 236 de 24 de septiembre de 2026)"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
