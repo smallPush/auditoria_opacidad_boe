@@ -1,0 +1,67 @@
+{
+  "boe_id": "BOE-A-2026-25767",
+  "title": "Resolución de 25 de noviembre de 2026, de la Diputación Provincial de Guadalajara, referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-08T23:35:47.018Z",
+  "publicationDate": "2026-12-08",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento cumple con la función estándar de anuncio oficial de oferta de empleo público. La transparencia es adecuada en términos de plazos y número de plazas, aunque, como es habitual en estas resoluciones de ámbito local publicadas en el BOE, se limita a remitir al Boletín Oficial de la Provincia (BOP) para consultar el detalle íntegro de las bases (requisitos específicos, temarios, méritos). Esto obliga al ciudadano a realizar una búsqueda adicional para obtener la información completa de la convocatoria.",
+    "resumen_ciudadano": "La Diputación Provincial de Guadalajara convoca un proceso selectivo para cubrir un total de 11 plazas de administrativo mediante el sistema de concurso-oposición. Del total, 10 plazas son de acceso libre y una está reservada exclusivamente para personas con discapacidad. El plazo para presentar las solicitudes es de 20 días hábiles, empezando a contar desde el día siguiente a la publicación de este anuncio en el BOE.",
+    "resumen_tweet": "La @dipuguadalajara convoca 11 plazas de Administrativo/a (10 libres, 1 para personas con discapacidad) mediante concurso-oposición. 20 días hábiles para solicitudes tras publicación en el #BOE. #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se establece un cupo de reserva específico para fomentar la inclusión de personas con discapacidad.",
+      "La información detallada sobre el proceso no está en el BOE, sino que se remite al boletín provincial previo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Opositores a la administración local",
+        "Personas con discapacidad con perfil administrativo",
+        "Diputación de Guadalajara (refuerzo de plantilla)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos en este anuncio de convocatoria de empleo público."
+      ]
+    },
+    "comunidad_autonoma": "Castilla-La Mancha",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la convocatoria y el número de plazas están claramente definidos, diferenciando por turnos de acceso."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica con precisión el plazo de presentación de solicitudes y el sistema de selección.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el número de beneficiarios (plazas) y la subescala administrativa a la que pertenecen.",
+        "quote": "pertenecientes a la escala de Administración General, subescala Administrativa"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se indica dónde se publicarán los futuros actos administrativos derivados de la convocatoria para su seguimiento.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "La información detallada sobre el proceso no está en el BOE, sino que se remite al boletín provincial previo.",
+        "quote": "En el «Boletín Oficial de la Provincia de Guadalajara» número 226, de 25 de noviembre de 2026, se han publicado las bases"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
