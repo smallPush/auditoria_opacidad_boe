@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-25848",
+  "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Murcia, por la que se integra en el Cuerpo de Profesoras y Profesores Titulares de Universidad a doña Myriam Rodríguez Pasquín.",
+  "timestamp": "2026-12-09T11:09:28.425Z",
+  "publicationDate": "2026-12-09",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución es un acto administrativo reglado que formaliza el cambio de estatus de una docente en la Universidad de Murcia, pasando del cuerpo de Profesores Titulares de Escuelas Universitarias al de Profesores Titulares de Universidad. Este proceso es una consecuencia directa de la Disposición Adicional Undécima de la LOSU (Ley Orgánica del Sistema Universitario), que busca la unificación de cuerpos docentes siempre que se cumplan los requisitos de titulación. El texto es breve y directo, cumpliendo con la transparencia en la identificación de la beneficiaria, aunque como es habitual en este tipo de extractos de nombramientos en el BOE, se omiten los recursos administrativos que el interesado o terceros podrían interponer contra la resolución.",
+    "resumen_ciudadano": "La Universidad de Murcia ha aprobado la integración de la profesora Myriam Rodríguez Pasquín en el Cuerpo de Profesores Titulares de Universidad. Esta docente, que ya formaba parte de la universidad en el área de Economía Aplicada como Profesora de Escuelas Universitarias, mantiene su plaza actual pero con una nueva categoría administrativa superior, en aplicación de la actual ley de universidades (LOSU). El cambio tiene efectos desde el 30 de noviembre de 2026.",
+    "resumen_tweet": "La Universidad de Murcia integra a una profesora en el Cuerpo de Profesores Titulares de Universidad siguiendo la LOSU. Un trámite administrativo transparente que reconoce la trayectoria en el área de Economía Aplicada. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se identifica de forma inequívoca a la persona afectada y su área de especialización.",
+      "La integración no supone un cambio de puesto de trabajo físico o funcional, sino de categoría funcionarial.",
+      "Se especifica el área de conocimiento específica para la que es válida la integración."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Myriam Rodríguez Pasquín (mejora su estatus administrativo y profesional)",
+        "Universidad de Murcia (actualiza su plantilla conforme a la LOSU)"
+      ],
+      "perdedores": [
+        "No se identifican perjudicados directos, es un trámite de promoción/integración interna."
+      ]
+    },
+    "comunidad_autonoma": "Región de Murcia",
+    "tipologia": "Nombramiento",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es absolutamente claro y el lenguaje es directo, sin ambigüedades sobre el acto administrativo que se realiza.",
+        "quote": "Resuelvo, en uso de las atribuciones que me están conferidas en la mencionada Ley Orgánica, integrar en el Cuerpo de Profesores Titulares de Universidad"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica al responsable (Rector) y la fecha de efectos de la decisión, que coincide con la firma de la resolución.",
+        "quote": "con efectos de la fecha de la presente resolución."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica plenamente a la destinataria mediante nombre, apellidos, DNI parcial y el recurso (plaza) sobre el que se aplica."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Si bien cita la base legal habilitante, el texto no informa sobre las vías de recurso o impugnación disponibles para la ciudadanía o interesados.",
+        "quote": "De conformidad con lo establecido en la disposición adicional décima primera de la Ley Orgánica 2/2023, de 22 de marzo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica de forma inequívoca a la persona afectada y su área de especialización.",
+        "quote": "integrar en el Cuerpo de Profesores Titulares de Universidad a la Profesora Titular de Escuelas Universitarias que se cita a continuación"
+      },
+      {
+        "finding": "La integración no supone un cambio de puesto de trabajo físico o funcional, sino de categoría funcionarial.",
+        "quote": "en su misma plaza, con efectos de la fecha de la presente resolución."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
