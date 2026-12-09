@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-25851",
+  "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Infraestructuras Judiciales y Recursos Humanos, de la Consejería de Turismo, Justicia, Desregulación y Administración Local, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación, en el Servicio Común General de Granada.",
+  "timestamp": "2026-12-09T11:40:42.949Z",
+  "publicationDate": "2026-12-09",
+  "department": "Comunidad Autónoma de Andalucía",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución convoca la provisión de una plaza de personal funcionario en el ámbito judicial de Granada mediante el sistema de libre designación (LD). Aunque el proceso cumple con la normativa de publicación, el sistema de LD es intrínsecamente discrecional, lo que reduce la transparencia en comparación con el concurso de méritos. El criterio de selección se basa en la 'idoneidad', un concepto jurídico indeterminado que permite a la administración elegir basándose en la confianza o perfil profesional sin necesidad de una baremación pública de méritos. Se detalla con precisión el complemento salarial, lo cual es positivo para la trazabilidad económica, pero el plazo de presentación de tan solo cinco días hábiles es extremadamente breve, lo que podría favorecer a candidatos que ya conocen la vacante o dificultar la concurrencia competitiva.",
+    "resumen_ciudadano": "La Consejería de Justicia de la Junta de Andalucía ha convocado una plaza de funcionario para trabajar en la Secretaría Personal de la Presidencia de la Audiencia Provincial de Granada. El puesto pertenece al cuerpo de Tramitación Procesal y Administrativa y se elegirá a la persona mediante 'libre designación', es decir, por elección discrecional del responsable basándose en la idoneidad de los candidatos. Los interesados tienen 5 días hábiles desde la publicación oficial para presentar su currículum y documentación a través del registro electrónico. El puesto conlleva un sueldo extra (complemento específico) de casi 10.000 euros anuales.",
+    "resumen_tweet": "Andalucía convoca una plaza de libre designación para la Secretaría de la Presidencia de la Audiencia de Granada. 5 días para solicitarla. Complemento de 9.893€/año. #BOE #Transparencia #Granada",
+    "banderas_rojas": [
+      "El sistema de elección es discrecional ('libre designación'), lo que limita la fiscalización ciudadana sobre los méritos reales del elegido.",
+      "El plazo de presentación de solicitudes es muy reducido (5 días hábiles), lo que puede comprometer la concurrencia.",
+      "El criterio de decisión final es subjetivo, basado en la apreciación de 'idoneidad' por parte de la autoridad."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal funcionario del cuerpo de Tramitación Procesal y Administrativa en activo.",
+        "La persona finalmente designada por la administración para el puesto en Granada."
+      ],
+      "perdedores": [
+        "Candidatos que prefieran sistemas basados estrictamente en baremos de méritos puntuables.",
+        "Funcionarios en situación de excedencia voluntaria por interés particular que no han cumplido el tiempo mínimo."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito, el cuerpo al que debe pertenecer el solicitante y los requisitos de exclusión están claramente definidos.",
+        "quote": "Podrá participar en la presente convocatoria el personal funcionario que reúna los requisitos de pertenencia al cuerpo necesario"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican claramente los plazos de solicitud, los responsables del informe previo y el plazo máximo para resolver.",
+        "quote": "Los nombramientos deberán efectuarse en el plazo máximo de dos meses contados desde la finalización del plazo de presentación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el puesto exacto, su código en el sistema de recursos humanos, su ubicación y su retribución complementaria.",
+        "quote": "Complemento específico: 9.893,64 €/año."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se mencionan informes previos de cargos judiciales, el criterio de 'idoneidad' no es medible ni público, restando transparencia al control de la decisión.",
+        "quote": "con propuesta de nombramiento a la Dirección General de Infraestructuras Judiciales y Recursos Humanos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El sistema de elección es discrecional ('libre designación'), lo que limita la fiscalización ciudadana sobre los méritos reales del elegido.",
+        "quote": "Se convoca la provisión de un puesto de trabajo, por el sistema de libre designación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
