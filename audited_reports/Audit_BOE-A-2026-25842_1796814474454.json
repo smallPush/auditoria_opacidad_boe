@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-25842",
+  "title": "Resolución de 27 de noviembre de 2026, de la Universitat Politècnica de València, por la que se nombra Catedrático de Universidad a don Raúl Esteve Bosch.",
+  "timestamp": "2026-12-09T11:07:54.454Z",
+  "publicationDate": "2026-12-09",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo estándar de nombramiento de personal funcionario docente e investigador. La resolución es transparente en cuanto al resultado final del proceso selectivo y la fundamentación legal (Ley Orgánica 2/2023). No obstante, como es habitual en este tipo de publicaciones individuales, la trazabilidad del proceso de selección (puntuaciones de otros candidatos o criterios específicos de la comisión) no se incluye, remitiendo a la convocatoria original de julio de 2026. La información es completa para el fin que persigue: oficializar el nombramiento y establecer los plazos de recurso.",
+    "resumen_ciudadano": "La Universitat Politècnica de València (UPV) ha nombrado formalmente a Raúl Esteve Bosch como Catedrático de Universidad en el área de Tecnología Electrónica. Este nombramiento es el resultado final de un concurso público iniciado en julio de 2026. El texto detalla quién firma el nombramiento (el Rector), la plaza específica obtenida y las vías legales que tienen otros posibles interesados para impugnar esta decisión si consideraran que el proceso no fue correcto.",
+    "resumen_tweet": "Nombramiento en la UPV: Raúl Esteve Bosch es nombrado Catedrático de Universidad en Tecnología Electrónica tras superar el concurso correspondiente. Se detallan recursos de alzada y plazos legales. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica con precisión la plaza y el departamento de destino.",
+      "El documento omite el DNI completo por protección de datos, usando una máscara parcial.",
+      "Se hace referencia explícita a la convocatoria previa que originó el proceso."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Raúl Esteve Bosch (obtiene la plaza de Catedrático)",
+        "Universitat Politècnica de València (cubre la plaza vacante)"
+      ],
+      "perdedores": [
+        "Otros candidatos del concurso 018/26 (no seleccionados)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es unívoco: el nombramiento de un catedrático. El alcance y la autoridad que lo dicta están claramente expuestos."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se cita la base legal que faculta al Rector para realizar el nombramiento y el procedimiento administrativo seguido (propuesta de la Comisión).",
+        "quote": "De conformidad con la propuesta elevada por la Comisión de Selección encargada de juzgar el concurso convocado por Resolución de 13 de julio de 2026"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está plenamente identificado, así como la plaza y la ubicación orgánica (departamento) del puesto de trabajo.",
+        "quote": "Catedrático de Universidad de la Universitat Politècnica de València, del área de conocimiento «Tecnología Electrónica», adscrita al Departamento de Ingeniería Electrónica."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican con detalle los recursos administrativos y judiciales disponibles, los plazos y los órganos ante los que deben presentarse.",
+        "quote": "podrá interponerse recurso contencioso-administrativo ante la Sección de lo Contencioso-Administrativo del Tribunal de Instancia de Valencia, en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la plaza y el departamento de destino.",
+        "quote": "Catedrático de Universidad de la Universitat Politècnica de València, del área de conocimiento «Tecnología Electrónica», adscrita al Departamento de Ingeniería Electrónica."
+      },
+      {
+        "finding": "El documento omite el DNI completo por protección de datos, usando una máscara parcial.",
+        "quote": "con documento nacional de identidad núm. ****762**"
+      },
+      {
+        "finding": "Se hace referencia explícita a la convocatoria previa que originó el proceso.",
+        "quote": "concurso convocado por Resolución de 13 de julio de 2026 de esta Universitat, código concurso 018/26 (Plaza Cód.: 8148) (BOE de 21 de julio de 2026)"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
