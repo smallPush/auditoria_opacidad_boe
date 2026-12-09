@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-25835",
+  "title": "Orden EFD/1349/2026, de 1 de diciembre, por la que, a propuesta de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes de la Comunidad Autónoma de Canarias, se nombra personal funcionario de carrera del Cuerpo de Maestros a las personas seleccionadas en el procedimiento selectivo, convocado por Orden de 11 de abril de 2025.",
+  "timestamp": "2026-12-09T10:58:09.033Z",
+  "publicationDate": "2026-12-09",
+  "department": "Ministerio de Educación, Formación Profesional y Deportes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La orden ministerial analizada cumple rigurosamente con los estándares de publicidad activa y seguridad jurídica requeridos para el nombramiento de funcionarios de carrera. La disposición es el cierre administrativo de un proceso iniciado en 2025, vinculando correctamente las resoluciones previas de la Comunidad Autónoma de Canarias con la competencia estatal de nombramiento. El texto es transparente en cuanto a la identificación de los beneficiarios y la base legal que sustenta la decisión. No obstante, desde una perspectiva de auditoría ciudadana, la dependencia de referencias a boletines autonómicos (BOC) obliga al ciudadano a realizar una búsqueda externa para comprender el historial completo del expediente, aunque esto es una práctica habitual en la arquitectura administrativa española. La protección de datos se gestiona mediante el enmascaramiento parcial del DNI y NRP, conforme a la normativa vigente.",
+    "resumen_ciudadano": "El Ministerio de Educación ha publicado el nombramiento oficial como funcionarios de carrera de los maestros que superaron las oposiciones y el periodo de prácticas en las Islas Canarias. Este documento es el paso final para que estos docentes obtengan su plaza fija, con efectos retroactivos al 1 de septiembre de 2026. La orden incluye un listado detallado (anexo) con los nombres de los nuevos maestros de Inglés, Francés y Educación Física, sus números de identificación parciales y la nota obtenida en el proceso selectivo. También se explican los plazos y ante qué organismos pueden reclamar aquellas personas que no estén de acuerdo con la resolución.",
+    "resumen_tweet": "🎓 El Ministerio de Educación oficializa el nombramiento de nuevos maestros en Canarias tras las oposiciones de 2025. Listado público con nombres, DNI y puntuaciones. Transparencia garantizada en el acceso al empleo público. #BOE #Transparencia #Educación",
+    "banderas_rojas": [
+      "Se identifica claramente el origen del proceso selectivo y la oferta de empleo público correspondiente.",
+      "La disposición establece una fecha de efectos económicos y administrativos previa a la publicación del nombramiento.",
+      "Se utiliza el enmascaramiento de datos personales (DNI y NRP) para cumplir con la normativa de protección de datos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Docentes seleccionados (obtienen estabilidad laboral y plaza fija como funcionarios de carrera)",
+        "Sistema educativo canario (consolidación de plantillas)"
+      ],
+      "perdedores": [
+        "Aspirantes no seleccionados (agotan la vía ordinaria para la obtención de plaza en esta convocatoria)"
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la orden (nombrar funcionarios) y su alcance (Cuerpo de Maestros en Canarias) están definidos sin ambigüedad en el primer párrafo y el apartado primero.",
+        "quote": "Nombrar funcionarios de carrera del Cuerpo de Maestros a los seleccionados en el procedimiento selectivo convocado por Orden de 11 de abril de 2025"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica la fecha exacta de entrada en vigor de los nombramientos y el órgano responsable de la firma.",
+        "quote": "se considerarán ingresados como funcionarios de carrera del Cuerpo de Maestros, con fecha de efectos de 1 de septiembre de 2026."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios están plenamente identificados en el anexo con sus nombres, apellidos y puntuaciones obtenidas, permitiendo la trazabilidad del proceso.",
+        "quote": "relacionados en el anexo a esta orden, con indicación del número de registro de personal, documento nacional de identidad, turno, especialidad y puntuación"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan con precisión los recursos administrativos y judiciales disponibles, los plazos para interponerlos y los órganos competentes.",
+        "quote": "podrá interponerse potestativamente recurso de reposición ante el mismo órgano que la ha dictado, en el plazo de un mes, contado a partir del día siguiente al de su publicación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica claramente el origen del proceso selectivo y la oferta de empleo público correspondiente.",
+        "quote": "convocó procedimiento selectivo para ingreso en el Cuerpo de Maestros en el ámbito de la Comunidad Autónoma de Canarias, correspondiente a la Oferta de Empleo Público de 2023."
+      },
+      {
+        "finding": "La disposición establece una fecha de efectos económicos y administrativos previa a la publicación del nombramiento.",
+        "quote": "Los nombrados a través de la presente orden se considerarán ingresados como funcionarios de carrera del Cuerpo de Maestros, con fecha de efectos de 1 de septiembre de 2026."
+      },
+      {
+        "finding": "Se utiliza el enmascaramiento de datos personales (DNI y NRP) para cumplir con la normativa de protección de datos.",
+        "quote": "figuran relacionados en el anexo a esta orden, con indicación del número de registro de personal, documento nacional de identidad, turno, especialidad y puntuación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
