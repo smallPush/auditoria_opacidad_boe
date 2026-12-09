@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-25852",
+  "title": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Ourense, de corrección de errores de la de 28 de julio de 2026, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+  "timestamp": "2026-12-09T11:24:34.553Z",
+  "publicationDate": "2026-12-09",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución rectifica un error en la descripción técnica de una plaza de libre designación en el Ayuntamiento de Ourense. Al eliminar la mención explícita a escalas y subescalas específicas en la denominación oficial del puesto, se simplifica el texto, aunque no se detalla si esto implica un cambio en los requisitos de acceso o simplemente una corrección de estilo. El aspecto más relevante para la transparencia es la reapertura del plazo de presentación de solicitudes, lo cual garantiza que cualquier persona que se viera disuadida por la redacción anterior pueda participar ahora en condiciones de igualdad. No obstante, la demora producida por este error administrativo retrasa la cobertura del puesto.",
+    "resumen_ciudadano": "El Ayuntamiento de Ourense ha corregido la descripción oficial de la plaza de 'Jefatura del Órgano de Gestión Económica y Presupuestaria'. Como consecuencia de este cambio en la convocatoria, se ha abierto un nuevo plazo de 20 días hábiles para que los interesados puedan presentar sus solicitudes. Este puesto se cubrirá mediante el sistema de libre designación, un proceso donde la administración elige al candidato basándose en criterios de confianza y capacidad profesional.",
+    "resumen_tweet": "El Ayuntamiento de Ourense corrige la descripción de la plaza de Jefatura de Gestión Económica y reabre el plazo de 20 días para presentar solicitudes tras un error en la convocatoria original. #BOE #Ourense #Transparencia",
+    "banderas_rojas": [
+      "Se reabre el plazo de solicitud debido a una corrección en la definición del puesto de trabajo.",
+      "La corrección consiste en eliminar la clasificación administrativa detallada del nombre del puesto."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Potenciales aspirantes que no se presentaron en el primer plazo por la redacción anterior o que ahora disponen de una segunda oportunidad."
+      ],
+      "perdedores": [
+        "Aspirantes que ya habían presentado su solicitud y verán retrasado el proceso de selección debido a la reapertura de plazos."
+      ]
+    },
+    "comunidad_autonoma": "Galicia",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito: corregir un error en una publicación previa y ajustar el texto de la convocatoria."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece con total claridad el nuevo plazo y el momento de inicio del cómputo para los aspirantes.",
+        "quote": "de veinte días hábiles a partir del siguiente a la publicación de la presente resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifica el recurso (el puesto de trabajo) y la administración responsable, aunque al ser una corrección remite a la convocatoria original para más detalles.",
+        "quote": "Advertido error en la inserción de la Resolución de 28 de julio de 2026, del Ayuntamiento de Ourense, referente a la convocatoria para proveer puesto de trabajo"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "La resolución está firmada por el Alcalde y se publica oficialmente, permitiendo el control público del proceso de subsanación de errores.",
+        "quote": "Ourense, 30 de noviembre de 2026.–El Alcalde, Gonzalo Pérez Jácome."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se reabre el plazo de solicitud debido a una corrección en la definición del puesto de trabajo.",
+        "quote": "Se abre un nuevo plazo de presentación de instancias, exclusivamente para las plazas o puestos objeto de esta corrección, de veinte días hábiles a partir del siguiente a la publicación"
+      },
+      {
+        "finding": "La corrección consiste en eliminar la clasificación administrativa detallada del nombre del puesto.",
+        "quote": "donde dice: «Un puesto de Jefatura del Órgano de Gestión Económica y Presupuestaria, perteneciente a la escala de Administración General/Especial, varias subescalas y clase Superior», debe decir: «Un puesto de Jefatura del Órgano de Gestión Económica y Presupuestaria»"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
