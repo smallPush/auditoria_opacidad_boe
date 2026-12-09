@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-25845",
+  "title": "Resolución de 30 de noviembre de 2026, de la Universidad de Almería, por la que se nombra Profesora Titular de Universidad a doña María Verónica Membrive Pérez.",
+  "timestamp": "2026-12-09T11:11:08.878Z",
+  "publicationDate": "2026-12-09",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal docente funcionario. No presenta anomalías en su estructura ni en la información proporcionada dentro de los marcos legales de la Ley Orgánica 2/2023 (LOSU). La transparencia es alta en cuanto a la identificación de la beneficiaria y el puesto, aunque como es habitual en estos extractos, no se detallan las puntuaciones del concurso ni los nombres de los miembros de la comisión evaluadora, remitiendo a actos administrativos previos.",
+    "resumen_ciudadano": "La Universidad de Almería ha nombrado a María Verónica Membrive Pérez como Profesora Titular de Universidad en el área de Filología Inglesa. Este nombramiento es el resultado de un concurso de acceso convocado en mayo de 2026. La interesada tiene ahora un plazo de veinte días hábiles para tomar posesión de su cargo de forma oficial.",
+    "resumen_tweet": "La Universidad de Almería nombra a María Verónica Membrive Pérez como Profesora Titular de Filología Inglesa. El nombramiento surte efecto tras la toma de posesión en un plazo de 20 días. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Nombramiento específico de una plaza de funcionaria docente tras superar un proceso selectivo.",
+      "Se establece un plazo máximo para que la interesada formalice su incorporación al puesto."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Verónica Membrive Pérez (obtiene la plaza en propiedad)"
+      ],
+      "perdedores": [
+        "No se identifican, aunque otros candidatos que no obtuvieron la plaza podrían considerarse afectados"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramiento",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es claro: el nombramiento de una persona específica para un área y departamento concretos."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el procedimiento inmediato de toma de posesión y los plazos de ejecución de la resolución.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días, a contar desde el día siguiente de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La destinataria está plenamente identificada por nombre y DNI parcial, así como la adscripción orgánica de la plaza.",
+        "quote": "adscrita al Departamento de Filología de la Universidad de Almería."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se mencionan los recursos administrativos y judiciales disponibles, así como la base legal que ampara la decisión.",
+        "quote": "podrá recurrirse en vía contencioso-administrativa en el plazo de dos meses, a contar desde el día siguiente a su publicación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Nombramiento específico de una plaza de funcionaria docente tras superar un proceso selectivo.",
+        "quote": "nombrar a doña María Verónica Membrive Pérez, con DNI ***9808** Profesora Titular de Universidad en el Área de Filología Inglesa"
+      },
+      {
+        "finding": "Se establece un plazo máximo para que la interesada formalice su incorporación al puesto.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días, a contar desde el día siguiente de la publicación de la presente resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
