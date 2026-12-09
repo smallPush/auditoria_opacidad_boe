@@ -1,0 +1,65 @@
+{
+  "boe_id": "BOE-A-2026-25834",
+  "title": "Ley Foral 17/2026, de 5 de noviembre, de concesión de un suplemento de crédito por importe de 346.333,00 euros y de un crédito extraordinario por importe total de 5.271.250,00 euros en varios departamentos del Gobierno de Navarra en el Presupuesto de 2026.",
+  "timestamp": "2026-12-09T11:00:40.849Z",
+  "publicationDate": "2026-12-09",
+  "department": "Comunidad Foral de Navarra",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La Ley Foral 17/2026 es un ajuste presupuestario de finales de ejercicio que moviliza casi 6 millones de euros. Si bien la trazabilidad contable es excelente (se detallan partidas de origen y destino), la justificación política y técnica es escueta. Llama la atención el uso de 5 millones de euros del Fondo de Contingencia para el sector agrario bajo un epígrafe genérico de 'crisis extraordinarias', sin especificar la naturaleza de dicha crisis. Asimismo, se observa una redistribución de recursos interna: en el municipio de Cirauqui se detrae dinero de un consultorio médico para financiar la reforma de unas antiguas escuelas, y en el ámbito de innovación, se financia una fundación mediante recortes en becas Fulbright y contratación de investigadores, lo que sugiere una priorización de estructuras fundacionales sobre el capital humano directo.",
+    "resumen_ciudadano": "El Gobierno de Navarra ha aprobado un cambio en sus presupuestos de 2026 para inyectar dinero extra en proyectos específicos. Las principales partidas incluyen 5 millones de euros para ayudas al sector agrario por crisis, 346.333 euros para una fundación de automoción y diversas cuantías para obras en ayuntamientos (Cirauqui, Villava, Antsoain) y proyectos sociales. Este dinero se obtiene quitándolo de otras partidas que no se iban a gastar o del fondo de reserva (Fondo de Contingencia). Afecta directamente a los agricultores que puedan recibir ayudas y a los vecinos de los municipios mencionados que verán mejoras en sus instalaciones.",
+    "resumen_tweet": "Navarra modifica su presupuesto de 2026: 5M€ para crisis agrarias y 346k€ para I+D. Se detraen fondos de becas Fulbright y un consultorio médico para financiar obras locales y fundaciones. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Redirección de fondos de salud a urbanismo: Se quitan 48.000€ previstos para un consultorio médico para reformar un edificio de usos múltiples.",
+      "Inyección masiva al sector agrario sin detalle: Se destinan 5 millones de euros a crisis agrarias sin especificar el tipo de crisis o el procedimiento de reparto.",
+      "Recortes en investigación para financiar una fundación: El suplemento para la Fundación I+D Automoción se nutre de partidas de personal investigador y becas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Sector Agrario (5 millones de euros para crisis)",
+        "Fundación I+D Automoción y Mecatrónica",
+        "Ayuntamientos de Cirauqui, Villava, Antsoain",
+        "Fundación Civil San Francisco Javier"
+      ],
+      "perdedores": [
+        "Usuarios del consultorio médico de Cirauqui (pierde 48.000€)",
+        "Candidatos a Becas Fulbright en Navarra (recorte de fondos)",
+        "Personal investigador y tecnológico (reducción en partidas de contratación)"
+      ]
+    },
+    "comunidad_autonoma": "Navarra",
+    "tipologia": "Modificación Presupuestaria",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de cada suplemento y crédito extraordinario está claramente definido por su destino y el departamento responsable.",
+        "quote": "concesión de un suplemento de crédito por importe de 346.333,00 euros y de un crédito extraordinario por importe total de 5.271.250,00 euros"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Se identifican los responsables (departamentos) y los destinatarios finales (ayuntamientos, fundaciones), aunque el procedimiento de ejecución de las ayudas agrarias no se detalla.",
+        "quote": "remiten informes acerca de la necesidad de atender varios gastos en 2026, para los que no existe crédito en partida presupuestaria adecuada"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La trazabilidad de los importes es absoluta, especificando la partida presupuestaria de origen y la de destino con sus códigos correspondientes.",
+        "quote": "La financiación del suplemento de crédito se realizará con cargo al crédito disponible en las siguientes partidas de gastos de 2026"
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "No se establecen criterios de seguimiento, evaluación de resultados o transparencia adicional para el gasto de los 5 millones de euros del fondo de contingencia."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
