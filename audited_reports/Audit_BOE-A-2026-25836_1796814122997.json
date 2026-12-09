@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-25836",
+  "title": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se resuelve el concurso específico, convocado por Resolución de 20 de septiembre de 2026.",
+  "timestamp": "2026-12-09T11:02:02.997Z",
+  "publicationDate": "2026-12-09",
+  "department": "Ministerio de Educación, Formación Profesional y Deportes",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución es un acto administrativo estándar para la finalización de concursos de méritos en la Administración General del Estado. Cumple con la normativa de transparencia al publicar los nombres de los adjudicatarios y los códigos de los puestos. Sin embargo, desde la perspectiva de la auditoría ciudadana, existe una opacidad intrínseca en este tipo de documentos: no se desglosan las puntuaciones obtenidas por los candidatos ni se especifican los motivos técnicos por los cuales ciertos puestos quedan desiertos, limitándose a fórmulas genéricas como 'no haber alcanzado ninguno la puntuación mínima exigida'. Esto dificulta la fiscalización externa de si la valoración de la Comisión fue realmente objetiva sin consultar el expediente completo. El texto es claro en cuanto a plazos de toma de posesión y recursos legales disponibles.",
+    "resumen_ciudadano": "Este documento publica los resultados finales de un concurso para cubrir puestos de trabajo en el Ministerio de Educación, Formación Profesional y Deportes. Se indica quién ha ganado cada plaza (nombre y apellidos), qué puestos han quedado libres por falta de candidatos aptos y los plazos que tienen los trabajadores para incorporarse a sus nuevos destinos (3 días si no hay mudanza, 1 mes si la hay). También informa de que, una vez asignados, los trabajadores no pueden rechazar el puesto a menos que hayan obtenido otro por otro proceso distinto.",
+    "resumen_tweet": "El Ministerio de Educación publica la resolución del concurso de méritos para diversos puestos. Se detallan adjudicaciones en Madrid, Ceuta y Melilla y los plazos legales para la toma de posesión. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Varios puestos de trabajo han sido declarados desiertos a pesar de la convocatoria.",
+      "Los plazos de incorporación varían significativamente dependiendo de si el trabajador debe mudarse de ciudad.",
+      "La aceptación del puesto es obligatoria y no conlleva compensaciones económicas por el traslado."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal funcionario seleccionado (ej. Rosa Maria Parrado Nicolas, M. Mar Figal Morate, Francisco J. Garcia Crespo)",
+        "Ministerio de Educación, Formación Profesional y Deportes (al cubrir vacantes estructurales)"
+      ],
+      "perdedores": [
+        "Candidatos que no alcanzaron la puntuación mínima exigida",
+        "Unidades administrativas cuyos puestos han quedado desiertos (ej. Gabinete Técnico de FP, Instituto Nacional de Evaluación Educativa)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las obligaciones de los adjudicatarios están claramente definidos, incluyendo plazos y condiciones de renuncia.",
+        "quote": "Los interesados deberán tomar posesión de los nuevos destinos en el plazo de tres días hábiles si no implica cambio de residencia"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican con exactitud los plazos de cese y toma de posesión, así como el momento en que empiezan a contar.",
+        "quote": "Dicho plazo comenzará a contar a partir del día siguiente al del cese, que deberá efectuarse dentro de los tres días hábiles siguientes a la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El anexo identifica claramente a los beneficiarios de las plazas con nombre, apellidos y parte del DNI/NRP, además del nivel del puesto."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se menciona la Comisión de Valoración y se detallan los recursos posibles, aunque no se publican las actas de puntuación en este extracto."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Varios puestos de trabajo han sido declarados desiertos a pesar de la convocatoria.",
+        "quote": "Declarar desiertos los puestos que se especifican en el citado anexo por falta de candidatos o por no haber alcanzado ninguno la puntuación mínima exigida."
+      },
+      {
+        "finding": "Los plazos de incorporación varían significativamente dependiendo de si el trabajador debe mudarse de ciudad.",
+        "quote": "tomar posesión de los nuevos destinos en el plazo de tres días hábiles si no implica cambio de residencia, o de un mes, si comporta cambio de residencia"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
