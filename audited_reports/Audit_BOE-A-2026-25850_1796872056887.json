@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-25850",
+  "title": "Resolución de 30 de noviembre de 2026, del Departamento de Justicia y Calidad Democrática, por la que se publica la relación de plazas correspondientes al ámbito de Cataluña, que se ofrecen a las personas aprobadas en el proceso selectivo extraordinario para acceso, por el turno libre, en el Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, convocado por la Orden JUS/1327/2022, de 28 de diciembre.",
+  "timestamp": "2026-12-10T03:07:36.887Z",
+  "publicationDate": "2026-12-09",
+  "department": "Comunidad Autónoma de Cataluña",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución cumple con los estándares de transparencia para procesos de empleo público. La información es estructurada, vincula directamente a los beneficiarios con las plazas disponibles mediante códigos identificadores únicos (ID Puesto) y establece un cronograma claro. Sin embargo, la brevedad del plazo (cinco días hábiles) para un trámite de adjudicación de plaza definitiva, sumada a la obligatoriedad del destino forzoso si no se solicita un número suficiente de plazas, impone una presión considerable sobre el aspirante. Se destaca la digitalización total del proceso, prohibiendo explícitamente el uso de papel, lo cual es eficiente pero requiere que la plataforma de la Generalitat sea robusta durante el breve plazo habilitado.",
+    "resumen_ciudadano": "El Departamento de Justicia de la Generalitat de Cataluña ha publicado la lista de plazas disponibles para las personas que han aprobado las oposiciones al Cuerpo de Gestión Procesal y Administrativa (turno libre). El documento incluye los nombres de los aprobados, sus puntuaciones y el listado detallado de oficinas judiciales donde pueden trabajar. Los interesados disponen de solo cinco días hábiles para solicitar su destino preferido a través de internet. Si no piden plazas suficientes, la administración les asignará una de forma obligatoria. Una vez asignada, no podrán pedir un traslado en dos años.",
+    "resumen_tweet": "Cataluña publica las plazas para los nuevos funcionarios de Gestión Procesal. Los aprobados tienen solo 5 días hábiles para pedir destino vía telemática. La adjudicación es forzosa según nota. #BOE #Transparencia #Justicia #Oposiciones",
+    "banderas_rojas": [
+      "Se establece un sistema de adjudicación forzosa basado estrictamente en el orden de puntuación obtenido en el proceso selectivo.",
+      "Se prohíbe explícitamente la presentación de solicitudes en formato físico, obligando al uso de la sede electrónica.",
+      "Existe una penalización de permanencia: los adjudicatarios no podrán participar en concursos de traslado durante dos años."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Las 12 personas listadas en el Anexo 2 (como Cristina Conde Morales y Alicia Sedeño Guerrero) que obtienen plaza fija de funcionario.",
+        "La Administración de Justicia de Cataluña, que logra cubrir 42 vacantes en diversas localidades (Figueres, Granollers, Manresa, etc.)."
+      ],
+      "perdedores": [
+        "Aspirantes que, habiendo aprobado, no realicen la solicitud en el brevísimo plazo de 5 días, quedando sujetos a destino forzoso alfabético.",
+        "Personas que prefieran el soporte papel, al quedar excluidas del proceso de solicitud."
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las obligaciones de los aspirantes están definidos de forma clara y sin ambigüedades."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica el órgano responsable, el procedimiento telemático con URL específica y el plazo exacto de cinco días.",
+        "quote": "deben dirigirse a la Secretaría para la Administración de Justicia, en el plazo de cinco días hábiles"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La resolución identifica individualmente a los beneficiarios por nombre y DNI parcial, así como cada plaza con su ID de puesto y ubicación.",
+        "quote": "Hacer pública, por orden alfabético de localidades, la relación de plazas desiertas en el ámbito territorial de Cataluña (anexo 1)"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan los criterios de asignación, las consecuencias de la inacción y los recursos administrativos y judiciales disponibles.",
+        "quote": "Contra esta resolución, que agota la vía administrativa, las personas interesadas pueden interponer, con carácter potestativo, un recurso de reposición"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece un sistema de adjudicación forzosa basado estrictamente en el orden de puntuación obtenido en el proceso selectivo.",
+        "quote": "La adjudicación de destinos se realiza con carácter forzoso según el orden obtenido por el aspirante en todo el proceso selectivo"
+      },
+      {
+        "finding": "Se prohíbe explícitamente la presentación de solicitudes en formato físico, obligando al uso de la sede electrónica.",
+        "quote": "No se admitirá ninguna solicitud de plazas en formato papel."
+      },
+      {
+        "finding": "Existe una penalización de permanencia: los adjudicatarios no podrán participar en concursos de traslado durante dos años.",
+        "quote": "las personas adjudicatarias no pueden participar en un nuevo concurso hasta que no hayan transcurrido dos años desde la fecha de la resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
