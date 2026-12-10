@@ -1,0 +1,82 @@
+{
+  "boe_id": "BOE-A-2026-25843",
+  "title": "Resolución de 27 de noviembre de 2026, de la Universitat Politècnica de València, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+  "timestamp": "2026-12-10T02:54:07.498Z",
+  "publicationDate": "2026-12-09",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto administrativo estándar de nombramiento de personal docente tras superar procesos selectivos competitivos. El texto cumple con los requisitos legales de identificación de los beneficiarios, su adscripción técnica y los fundamentos jurídicos (LOSU). No presenta problemas de opacidad significativos en su redacción, dado que es la culminación de un proceso previo publicado anteriormente. Sin embargo, para una fiscalización ciudadana completa, el lector debería remitirse a la convocatoria original de julio de 2026 para conocer los baremos de puntuación aplicados.",
+    "resumen_ciudadano": "El Rectorado de la Universitat Politècnica de València ha oficializado el nombramiento de nueve nuevas profesoras y profesores titulares de universidad. Estas personas han superado concursos de acceso específicos para diversas áreas como Proyectos de Ingeniería, Construcciones Arquitectónicas, Ingeniería del Terreno, Bioquímica, Ingeniería Mecánica y Biblioteconomía. La resolución detalla el nombre de cada docente, su DNI parcial, el número de concurso y el departamento al que se incorporan, además de indicar los recursos legales disponibles para quienes deseen impugnar los nombramientos.",
+    "resumen_tweet": "La Universitat Politècnica de València nombra a 9 nuevos Profesores Titulares tras superar los concursos de acceso en diversas áreas técnicas. Resolución clara con transparencia en los destinos y vías de recurso. #BOE #Transparencia #UPV",
+    "banderas_rojas": [
+      "Identificación precisa de las plazas mediante códigos de concurso y códigos de plaza específicos.",
+      "Trazabilidad del proceso administrativo al citar la convocatoria original y su publicación previa en el BOE.",
+      "Protección de datos personales mediante el enmascaramiento parcial del DNI de los nombrados."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Mónica Arroyo Vázquez",
+        "María José Bastante Ceca",
+        "Nuria Castilla Cabanes",
+        "Álvaro Fernández-Baldor Martínez",
+        "Victoria Lerma Arce",
+        "Víctor Martínez Ibáñez",
+        "Ricardo Mir Moreno",
+        "Ana María Pedrosa Sánchez",
+        "Jorge Ignacio Serrano Cobos"
+      ],
+      "perdedores": [
+        "Otros aspirantes a las plazas de concurso que no resultaron seleccionados en las propuestas de las comisiones."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito: efectuar nombramientos de profesores titulares, fundamentados en la ley vigente."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican claramente los responsables (Rector), el procedimiento (concursos de acceso) y el resultado inmediato (nombramiento).",
+        "quote": "De conformidad con las propuestas elevadas por las Comisiones de Selección encargadas de juzgar los concursos de acceso"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se enumeran todos los destinatarios con sus respectivos destinos académicos y departamentos, permitiendo la trazabilidad del recurso humano.",
+        "quote": "Profesora Titular de Universidad de la Universitat Politècnica de València, del área de conocimiento Proyectos de Ingeniería"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan exhaustivamente los plazos, órganos y tipos de recursos (contencioso y reposición) para garantizar el control de legalidad.",
+        "quote": "podrá interponerse recurso contencioso-administrativo ante la Sección de lo Contencioso-Administrativo del Tribunal de Instancia de Valencia"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación precisa de las plazas mediante códigos de concurso y códigos de plaza específicos.",
+        "quote": "Concurso n.º 101/26 (Plaza Cód.: 8233); se nombra a doña Mónica Arroyo Vázquez"
+      },
+      {
+        "finding": "Trazabilidad del proceso administrativo al citar la convocatoria original y su publicación previa en el BOE.",
+        "quote": "convocados por Resolución de esta Universitat, de fecha 13 de julio de 2026 (BOE de 21 de julio de 2026)"
+      },
+      {
+        "finding": "Protección de datos personales mediante el enmascaramiento parcial del DNI de los nombrados.",
+        "quote": "con documento nacional de identidad n.º ****554**"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
