@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-25839",
+  "title": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 15 de octubre de 2026.",
+  "timestamp": "2026-12-10T02:52:03.886Z",
+  "publicationDate": "2026-12-09",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento resuelve un proceso de 'libre designación', un sistema de provisión de puestos de trabajo que, aunque legal, permite una alta discrecionalidad a la autoridad administrativa. La principal crítica desde la perspectiva de transparencia es la ausencia de una motivación pública que explique por qué la persona seleccionada es la más idónea frente a otros posibles candidatos. Aunque se citan las leyes habilitantes, el ciudadano no puede verificar los méritos específicos que justifican este nombramiento en particular.",
+    "resumen_ciudadano": "El Ministerio de Economía ha nombrado a Maday Mesa Silva como Directora de Programa en el Gabinete del Vicepresidente Primero del Gobierno. Este puesto es de Nivel 26 y se ha adjudicado mediante el sistema de libre designación, lo que significa que el cargo se cubre por confianza o elección directa entre funcionarios que cumplen los requisitos básicos, tras una convocatoria previa en octubre de 2026.",
+    "resumen_tweet": "El Ministerio de Economía nombra nueva Directora de Programa para el Gabinete del Vicepresidente Primero mediante libre designación. Un proceso discrecional que limita la fiscalización de méritos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Nombramiento por libre designación de un puesto de nivel 26.",
+      "Identificación completa de la adjudicataria y su procedencia.",
+      "Ausencia de justificación cualitativa de la elección."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Maday Mesa Silva (adjudicataria del puesto de Nivel 26)"
+      ],
+      "perdedores": [
+        "Otros posibles candidatos funcionarios que no fueron seleccionados para el puesto de confianza"
+      ]
+    },
+    "comunidad_autonoma": "Madrid",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y el puesto de destino están claramente definidos en el texto y el anexo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican los plazos de toma de posesión y los recursos administrativos o judiciales posibles.",
+        "quote": "podrá interponerse recurso contencioso-administrativo en el plazo de dos meses a partir de su notificación"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifica al destinatario y el nivel del puesto (26), lo que permite estimar el rango salarial, aunque no figure el importe exacto.",
+        "quote": "GABINETE DEL VICEPRESIDENTE PRIMERO DEL GOBIERNO. DIRECTOR / DIRECTORA DE PROGRAMA (3555297)."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque el control jurisdiccional es posible, el documento no detalla los criterios de decisión que llevaron a elegir a esta persona sobre otros candidatos.",
+        "quote": "acreditada la observancia del procedimiento y el cumplimiento por parte de la candidata elegida de los requisitos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Ausencia de justificación cualitativa de la elección.",
+        "quote": "una vez acreditada la observancia del procedimiento y el cumplimiento por parte de la candidata elegida de los requisitos"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
