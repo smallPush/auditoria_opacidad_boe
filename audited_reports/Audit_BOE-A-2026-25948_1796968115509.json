@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-25948",
+  "title": "Resolución de 30 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+  "timestamp": "2026-12-11T05:48:35.509Z",
+  "publicationDate": "2026-12-10",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución de la AEAT para el concurso de méritos destaca por una estructuración técnica rigurosa y una baremación detallada que favorece la objetividad. Sin embargo, se observa un margen de discrecionalidad en la base cuarta, punto 3, que permite a la Comisión de Valoración reducir las puntuaciones mínimas exigidas para puestos considerados 'indispensables'. Aunque esta medida busca la eficiencia administrativa, podría comprometer la equidad del proceso si no se justifican claramente tales necesidades. Por otro lado, la inclusión de criterios específicos de conciliación familiar y de igualdad de género es un avance positivo en la humanización de la gestión de recursos humanos pública.",
+    "resumen_ciudadano": "La Agencia Tributaria (AEAT) ha convocado un concurso para que funcionarios de carrera (principalmente del subgrupo C1) puedan optar a puestos vacantes en el organismo. El proceso evalúa méritos como la experiencia previa en laboratorios y análisis físico-químicos, la antigüedad, cursos de formación y situaciones de conciliación familiar (cuidado de hijos o familiares). Los interesados tienen 15 días hábiles desde la publicación para presentar su solicitud, preferiblemente por vía telemática. Es una oportunidad de movilidad laboral interna donde se premia la especialización técnica y la permanencia en el servicio.",
+    "resumen_tweet": "La AEAT convoca concurso para cubrir plazas del subgrupo C1. Se valoran méritos técnicos, antigüedad y conciliación familiar. Plazo de 15 días para presentar instancias. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se establece una reserva de flexibilidad que permite bajar el listón de puntuación mínima por 'necesidades del servicio'.",
+      "El concurso incluye de forma explícita la valoración de la conciliación de la vida personal, familiar y laboral.",
+      "Se permite la participación de funcionarios de otras administraciones (CCAA y Local) debido a una clave específica en la RPT."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios con experiencia en análisis físico-químicos",
+        "Personal con necesidades de conciliación familiar acreditadas",
+        "Funcionarios de la escala de Ayudantes de Investigación"
+      ],
+      "perdedores": [
+        "Funcionarios en situación de suspensión firme",
+        "Personal que no alcance la puntuación mínima de 10 puntos en méritos específicos",
+        "Funcionarios con menos de dos años en su destino definitivo actual (con excepciones)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la convocatoria, los sujetos legitimados para participar y las bases están definidos con total precisión y lenguaje técnico adecuado.",
+        "quote": "Esta Presidencia, acuerda convocar concurso general (2026G01) para cubrir los puestos vacantes que se relacionan en el anexo I de esta resolución"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican claramente los plazos de presentación, los registros habilitados y el canal telemático preferente para los empleados actuales.",
+        "quote": "se presentarán en el plazo de quince días hábiles, contados a partir del siguiente al de la publicación de la presente convocatoria"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se indica que los puestos están dotados presupuestariamente, aunque el detalle de las cuantías económicas de cada puesto depende de anexos externos al cuerpo del texto principal.",
+        "quote": "cubrir los puestos vacantes que se relacionan en el anexo I de esta resolución, dotados presupuestariamente."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se definen los baremos de puntuación y la existencia de una comisión de valoración, aunque no se detalla la composición específica de dicha comisión ni los mecanismos de impugnación inmediata.",
+        "quote": "La valoración de los méritos para la adjudicación de los puestos de trabajo se efectuará de acuerdo con el siguiente baremo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece una reserva de flexibilidad que permite bajar el listón de puntuación mínima por 'necesidades del servicio'.",
+        "quote": "la Comisión de Valoración podrá acordar, a propuesta de la Administración, la reducción de las puntuaciones mínimas exigidas para que el puesto de trabajo pueda ser adjudicado"
+      },
+      {
+        "finding": "Se permite la participación de funcionarios de otras administraciones (CCAA y Local) debido a una clave específica en la RPT.",
+        "quote": "podrán participar también el personal funcionario de carrera de la Administración de las comunidades autónomas y de la Administración local que pertenezcan al subgrupo C1"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
