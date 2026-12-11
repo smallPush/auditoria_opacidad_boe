@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-25954",
+  "title": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Granadilla de Abona (Santa Cruz de Tenerife), referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-11T05:53:52.537Z",
+  "publicationDate": "2026-12-10",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La disposicion presenta un formato estandar de anuncio de empleo publico. Sin embargo, desde una perspectiva de auditoria ciudadana, se observa una dispersion informativa significativa: el BOE actua solo como aviso, remitiendo al Boletin Oficial de la Provincia (BOP) para las bases detalladas. Esto obliga al interesado a navegar por multiples plataformas oficiales para comprender los requisitos especificos de los puestos y los criterios de evaluacion, lo cual dificulta la transparencia proactiva. Aunque el plazo y los puestos estan definidos, la falta de informacion directa sobre salarios, requisitos academicos exactos o temarios en este documento reduce su utilidad inmediata.",
+    "resumen_ciudadano": "El Ayuntamiento de Granadilla de Abona (Santa Cruz de Tenerife) convoca 4 plazas de ingenieria mediante el sistema de concurso-oposicion (examen mas valoracion de meritos). Las plazas se dividen en 3 para Ingenieria Tecnica Industrial y 1 para Ingenieria Tecnica de Obras Publicas. Los interesados disponen de 20 dias habiles, a partir del dia siguiente a la publicacion, para presentar sus solicitudes siguiendo las instrucciones detalladas en el boletin provincial.",
+    "resumen_tweet": "Granadilla de Abona convoca 4 plazas de ingenieria (3 Industriales, 1 Obras Publicas). Sistema de concurso-oposicion. Plazo: 20 dias habiles desde mañana. Consulta bases en el BOP de Santa Cruz de Tenerife. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Informacion fragmentada: el texto remite a otro diario oficial para conocer las reglas del proceso.",
+      "Plazo de solicitud claramente definido como dias habiles."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Profesionales de ingenieria tecnica industrial y de obras publicas que buscan empleo publico"
+      ],
+      "perdedores": [
+        "Ciudadanos que no tengan acceso o conocimiento para consultar el Boletin Oficial de la Provincia para ver los detalles especificos"
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo y las plazas convocadas estan perfectamente identificados en el texto.",
+        "quote": "Tres plazas de Ingeniero/a Técnico/a Industrial, pertenecientes a la escala de Administración Especial"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica claramente el plazo de 20 dias habiles y el inicio del computo del tiempo.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifican los puestos, pero no los requisitos personales ni los recursos economicos asociados (salario), remitiendo a las bases.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se indica el sistema de seleccion, pero el control y seguimiento posterior dependen de anuncios en otros canales segun las bases.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Informacion fragmentada: el texto remite a otro diario oficial para conocer las reglas del proceso.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer"
+      },
+      {
+        "finding": "Plazo de solicitud claramente definido como dias habiles.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
