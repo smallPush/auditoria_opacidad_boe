@@ -1,0 +1,78 @@
+{
+  "boe_id": "BOE-A-2026-25935",
+  "title": "Resolución de 3 de diciembre de 2026, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 20 de septiembre de 2026.",
+  "timestamp": "2026-12-11T05:26:05.373Z",
+  "publicationDate": "2026-12-10",
+  "department": "Ministerio de Educación, Formación Profesional y Deportes",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución es un acto administrativo estándar para la provisión de puestos de trabajo. Presenta una estructura clara con plazos de toma de posesión y mecanismos de recurso bien definidos. Sin embargo, desde una perspectiva de transparencia ciudadana, el documento omite los criterios de puntuación específicos obtenidos por cada candidato, remitiendo implícitamente a procesos internos previos. Es relevante notar que un porcentaje significativo de las plazas (aproximadamente un 36% en el fragmento analizado) se declaran desiertas, lo que podría sugerir una falta de adecuación entre los requisitos exigidos y los perfiles de los candidatos, o bien una falta de atractivo de los puestos ofrecidos en determinadas ubicaciones como Ceuta o Melilla.",
+    "resumen_ciudadano": "Este documento publica los resultados de un concurso para cubrir puestos de trabajo en el Ministerio de Educación, Formación Profesional y Deportes. Se indica quién ha ganado cada plaza, qué puestos han quedado vacantes (sin nadie asignado) y los plazos para que los empleados se incorporen a sus nuevos destinos (3 días si no cambian de ciudad, 1 mes si deben mudarse). También explica cómo reclamar si algún participante no está de acuerdo con la decisión.",
+    "resumen_tweet": "El Ministerio de Educación resuelve el concurso de traslados. Se adjudican plazas en Madrid, Ceuta y Melilla, aunque varias quedan desiertas. Plazos de incorporación: 3 días o 1 mes. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se identifican múltiples puestos que quedan sin cubrir por falta de idoneidad o candidatos.",
+      "Los traslados se consideran voluntarios y no conllevan indemnización económica por mudanza.",
+      "Existen plazos diferenciados para la incorporación según si el trabajador debe cambiar de residencia."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Raquel Viruel de Cos (adjudicataria en Ceuta)",
+        "Yolanda Martín Romero (adjudicataria en Melilla)",
+        "Abdel-Yalil Mohamed Mohamed (traslado de Madrid a Melilla)",
+        "Andrés García Vázquez (traslado de Pamplona a Melilla)",
+        "Socaina Kabbouch El Founti (traslado de Madrid a Melilla)"
+      ],
+      "perdedores": [
+        "Candidatos que no alcanzaron la puntuación mínima en los 7 puestos declarados desiertos en este fragmento.",
+        "La Administración General del Estado, que mantiene vacantes puestos técnicos y de gestión en servicios periféricos."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos y Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las obligaciones de los adjudicatarios están claramente expuestos.",
+        "quote": "La adjudicación de los puestos de trabajo convocados conforme al anexo de la presente resolución."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican con total precisión los plazos de cese y toma de posesión, así como el inicio del cómputo de los mismos.",
+        "quote": "Dicho plazo comenzará a contar a partir del día siguiente al del cese, que deberá efectuarse dentro de los tres días hábiles siguientes a la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifican los beneficiarios por nombre y DNI parcial, así como los puestos y niveles, aunque no se detallan las cuantías retributivas asociadas."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detalla el órgano que realiza la propuesta y las vías de recurso administrativo y judicial disponibles."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifican múltiples puestos que quedan sin cubrir por falta de idoneidad o candidatos.",
+        "quote": "Declarar desiertos los puestos que se especifican en el citado anexo por falta de candidatos o por no haber alcanzado ninguno la puntuación mínima exigida."
+      },
+      {
+        "finding": "Los traslados se consideran voluntarios y no conllevan indemnización económica por mudanza.",
+        "quote": "se considerarán de carácter voluntario y, en consecuencia, no generarán derecho al cobro de indemnización por concepto alguno."
+      },
+      {
+        "finding": "Existen plazos diferenciados para la incorporación según si el trabajador debe cambiar de residencia.",
+        "quote": "plazo de tres días hábiles si no implica cambio de residencia, o de un mes, si comporta cambio de residencia"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
