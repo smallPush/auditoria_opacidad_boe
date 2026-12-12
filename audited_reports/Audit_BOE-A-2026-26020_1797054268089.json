@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-26020",
+  "title": "Orden ECM/1352/2026, de 2 de diciembre, por la que se acuerda la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas del Conjunto Arqueológico de Mérida.",
+  "timestamp": "2026-12-12T05:44:28.089Z",
+  "publicationDate": "2026-12-11",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La orden ministerial cumple con todos los estándares técnicos y procedimentales para la emisión de moneda conmemorativa según la normativa de la Unión Europea. La disposición es exhaustiva en cuanto a especificaciones técnicas y diseño artístico, asegurando que la moneda sea legalmente indistinguible de una de 2 euros estándar en términos de valor, pero diferenciada por su motivo cultural. No se detectan lagunas de transparencia significativas, ya que el procedimiento de rendición de cuentas entre el Banco de España, la FNMT y el Tesoro está claramente protocolizado, incluyendo la gestión de excedentes y la liquidación mensual de saldos.",
+    "resumen_ciudadano": "El Gobierno de España ha aprobado la emisión de una moneda conmemorativa de 2 euros dedicada al Conjunto Arqueológico de Mérida (Extremadura), que entrará en circulación durante el primer trimestre de 2027. La moneda mostrará en una de sus caras el Templo de Diana. Se fabricarán un máximo de 1,5 millones de unidades. Estas monedas podrán usarse para pagar cualquier bien o servicio en toda la zona euro, exactamente igual que las monedas de 2 euros habituales, aunque están especialmente destinadas a coleccionistas y a la promoción del patrimonio cultural español.",
+    "resumen_tweet": "España emitirá en 2027 una moneda de 2€ conmemorativa del Conjunto Arqueológico de Mérida (Templo de Diana). Tirada máxima: 1,5 millones de unidades. #BOE #Transparencia #Mérida #Numismática #Patrimonio",
+    "banderas_rojas": [
+      "Se establece un límite específico de unidades para evitar distorsiones en la masa monetaria y asegurar la exclusividad para coleccionistas.",
+      "Se detalla el diseño exacto para evitar falsificaciones y asegurar la correcta identificación del motivo conmemorativo.",
+      "El Banco de España tiene la obligación de rendir cuentas trimestralmente sobre el movimiento de estas monedas al Tesoro Público."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Coleccionistas y numismáticos (obtienen una nueva pieza de colección)",
+        "Ciudad de Mérida y Extremadura (promoción turística a través del patrimonio)",
+        "FNMT-RCM (entidad encargada de la fabricación con cargo al Estado)"
+      ],
+      "perdedores": [
+        "No se identifican perjudicados, ya que la emisión se ajusta a las cuotas permitidas por la UE y no supone un gasto extraordinario fuera de la gestión monetaria habitual."
+      ]
+    },
+    "comunidad_autonoma": "Extremadura",
+    "tipologia": "Moneda y Banca",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la orden (emitir la moneda) y el diseño de la misma están descritos con total precisión técnica y estética.",
+        "quote": "se acuerda, para el año 2027, la emisión, acuñación y puesta en circulación de monedas de 2 euro conmemorativas del Conjunto Arqueológico de Mérida."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen los responsables (FNMT y Banco de España) y el plazo temporal de ejecución (primer trimestre de 2027).",
+        "quote": "La fecha inicial de emisión y puesta en circulación de las monedas tendrá lugar durante el primer trimestre del año 2027."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se indica la cantidad máxima de monedas, aunque no se especifica el presupuesto total de acuñación, que se cubre mediante anticipos.",
+        "quote": "procederá a otorgar a la Fábrica Nacional de Moneda y Timbre-Real Casa de la Moneda un anticipo destinado a cubrir los costes de acuñación de moneda."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establecen mecanismos de control mensual y trimestral sobre la puesta en circulación y los abonos al Tesoro.",
+        "quote": "el Banco de España elaborará un resumen que refleje el movimiento de moneda metálica recibida en depósito, puesta en circulación y retirada durante el mes natural"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece un límite específico de unidades para evitar distorsiones en la masa monetaria y asegurar la exclusividad para coleccionistas.",
+        "quote": "El volumen máximo de monedas que se acuñen será 1.500.000 piezas."
+      },
+      {
+        "finding": "Se detalla el diseño exacto para evitar falsificaciones y asegurar la correcta identificación del motivo conmemorativo.",
+        "quote": "En el anverso se reproduce una imagen del Templo de Diana, en Mérida; a su derecha se sitúa la marca de Ceca."
+      },
+      {
+        "finding": "El Banco de España tiene la obligación de rendir cuentas trimestralmente sobre el movimiento de estas monedas al Tesoro Público.",
+        "quote": "Los resúmenes mensuales y los ingresos y cargos resultantes de los mismos serán reflejados en la cuenta trimestral que el Banco de España debe rendir"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
