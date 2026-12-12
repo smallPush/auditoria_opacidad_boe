@@ -1,0 +1,78 @@
+{
+  "boe_id": "BOE-A-2026-26035",
+  "title": "Orden ECM/1353/2026, de 27 de noviembre, por la que se dispone el cese y nombramiento de vocales titulares y suplentes del Comité de Auditoría de Cuentas del Instituto de Contabilidad y Auditoría de Cuentas.",
+  "timestamp": "2026-12-12T05:51:53.040Z",
+  "publicationDate": "2026-12-11",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La disposición regula cambios en la composición del Comité de Auditoría de Cuentas del ICAC, un organismo fundamental para la supervisión de la transparencia financiera en España. El texto cumple escrupulosamente con la normativa vigente (Ley 22/2015), pero desde una perspectiva de transparencia ciudadana, presenta el habitual 'déficit de motivación' en los ceses y nombramientos. Si bien se especifica que los nombramientos son a propuesta del Instituto de Censores Jurados de Cuentas de España (ICJCE), no se detallan los méritos específicos de los nuevos vocales ni las razones de los relevos más allá de la sustitución orgánica. Esto permite el cumplimiento legal pero dificulta el control social sobre la idoneidad de quienes supervisan a los auditores del país. La estructura es técnica y se limita a ejecutar relevos de nombres, manteniendo la inercia institucional sin añadir información sobre el proceso selectivo interno de la entidad proponente.",
+    "resumen_ciudadano": "El Ministerio de Economía ha actualizado la lista de representantes en el Comité de Auditoría de Cuentas del Instituto de Contabilidad y Auditoría de Cuentas (ICAC). Este comité es el grupo de expertos que supervisa cómo se revisan las cuentas de las empresas en España. En concreto, se han cambiado tres puestos: un vocal titular y dos suplentes. Estas personas han sido elegidas a propuesta del Instituto de Censores Jurados de Cuentas de España, que es la asociación profesional del sector. Los nuevos responsables son Rodrigo Cabrejas Sanz (titular), Javier Quintana Navío y César Ferrer Pastor (suplentes), quienes sustituyen a los anteriores ocupantes de dichos cargos.",
+    "resumen_tweet": "Cambios en el ICAC: El Ministerio de Economía nombra nuevos vocales en el Comité de Auditoría de Cuentas a propuesta del sector profesional. Rodrigo Cabrejas Sanz asume la vocalía titular. #BOE #Transparencia #Auditoría",
+    "banderas_rojas": [
+      "Se identifica con precisión la base legal que permite estos cambios de personal.",
+      "Se especifica que la selección de los nombres no es directa del Gobierno, sino una propuesta corporativa.",
+      "La entrada en vigor es inmediata tras la publicación oficial."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Rodrigo Cabrejas Sanz",
+        "Javier Quintana Navío",
+        "César Ferrer Pastor",
+        "Instituto de Censores Jurados de Cuentas de España (ICJCE)"
+      ],
+      "perdedores": [
+        "Carmen Rodríguez Menéndez",
+        "Carlos Soria Sendrá",
+        "Francisco Serrano Moracho"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define perfectamente el propósito (cese y nombramiento) y el marco legal que lo sustenta, sin ambigüedades en las identidades de los afectados."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Los plazos de efectividad y los responsables de la firma están claramente indicados, permitiendo conocer exactamente cuándo el cambio es oficial.",
+        "quote": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no implica gasto presupuestario directo detallado, se identifican nominalmente los destinatarios de los nombramientos y la entidad que los propone."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se cumple la norma de publicidad, pero no hay información sobre los criterios de idoneidad, el proceso de selección de la corporación proponente o los motivos de los ceses.",
+        "quote": "el Instituto de Censores Jurados de Cuentas de España propone la designación de don Rodrigo Cabrejas Sanz como vocal titular"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la base legal que permite estos cambios de personal.",
+        "quote": "La Ley 22/2015, de 20 de julio, de Auditoría de Cuentas, regula en sus artículos 56 a 59 los órganos rectores del Instituto de Contabilidad y Auditoría de Cuentas."
+      },
+      {
+        "finding": "Se especifica que la selección de los nombres no es directa del Gobierno, sino una propuesta corporativa.",
+        "quote": "incluye en su letra g), cuatro representantes de las corporaciones, designados por el Ministro de Economía, Comercio y Empresa, a propuesta de aquellas."
+      },
+      {
+        "finding": "La entrada en vigor es inmediata tras la publicación oficial.",
+        "quote": "La presente orden producirá efectos desde el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
