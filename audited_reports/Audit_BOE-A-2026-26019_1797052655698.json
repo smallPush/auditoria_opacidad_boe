@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-26019",
+  "title": "Conflicto entre órganos constitucionales n.º 7378-2026, contra el Acuerdo del Consejo de Ministros de 6 de octubre de 2026, por el que se rechaza el requerimiento formulado por el Senado, en relación con la falta de celebración de las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores, Unión Europea y Cooperación, ante las respectivas Comisiones del Senado.",
+  "timestamp": "2026-12-12T05:17:35.698Z",
+  "publicationDate": "2026-12-11",
+  "department": "Tribunal Constitucional",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de un conflicto institucional de alto nivel entre el poder legislativo (Senado) y el ejecutivo (Gobierno). El núcleo del conflicto es la negativa de los ministros de Interior, Defensa y Asuntos Exteriores a rendir cuentas ante el Senado. La providencia del Tribunal Constitucional es puramente procedimental (admisión a trámite), pero subraya una tensión en la transparencia democrática: la resistencia del Gobierno al control parlamentario. Al tratarse de una nota de admisión, el texto es breve y claro en su propósito legal, aunque no detalla los motivos del Gobierno para rechazar las comparecencias, lo cual es el punto ciego de la transparencia en este incidente.",
+    "resumen_ciudadano": "El Tribunal Constitucional ha aceptado tramitar una demanda del Senado contra el Gobierno de España. El Senado se queja de que los ministros de Interior, Defensa y Asuntos Exteriores se negaron a comparecer en sus comisiones de control, a pesar de haber sido requeridos formalmente. Este procedimiento busca que el Tribunal decida si el Gobierno está obligado a permitir que sus ministros acudan al Senado cuando se les solicita para dar explicaciones sobre su gestión.",
+    "resumen_tweet": "El Tribunal Constitucional admite a trámite el conflicto entre el Senado y el Gobierno por la negativa de los ministros de Interior, Defensa y Exteriores a comparecer ante la Cámara Alta. ¿Falta de control parlamentario? #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Negativa explícita de varios ministerios clave a someterse al control del Senado.",
+      "El conflicto se origina por un acuerdo específico del Consejo de Ministros."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Senado (logra que su queja sea escuchada y admitida por el Tribunal Constitucional)"
+      ],
+      "perdedores": [
+        "Gobierno de España (su decisión de bloquear comparecencias queda bajo escrutinio judicial)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Constitucional",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto identifica sin ambigüedad a las partes, el número de expediente y el objeto de la disputa constitucional.",
+        "quote": "admitir a trámite el conflicto entre órganos constitucionales núm. 7378-2026, promovido por el Senado"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define el acto jurídico (admisión a trámite) y los órganos responsables del procedimiento.",
+        "quote": "El Pleno del Tribunal Constitucional, por providencia de 1 de diciembre de 2026, ha acordado admitir a trámite"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifican claramente los destinatarios y los departamentos ministeriales implicados en la falta de comparecencia.",
+        "quote": "ministros de Interior, Defensa y Asuntos Exteriores, Unión Europea y Cooperación, ante las respectivas Comisiones del Senado."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La publicación en el BOE garantiza la publicidad del proceso judicial contra la decisión del Gobierno, permitiendo el seguimiento público.",
+        "quote": "ha acordado admitir a trámite el conflicto entre órganos constitucionales núm. 7378-2026, promovido por el Senado"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Negativa explícita de varios ministerios clave a someterse al control del Senado.",
+        "quote": "se rechaza el requerimiento formulado por el Senado, en relación con la falta de celebración de las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores"
+      },
+      {
+        "finding": "El conflicto se origina por un acuerdo específico del Consejo de Ministros.",
+        "quote": "en relación con el acuerdo del Consejo de Ministros de 6 de octubre de 2026 por el que se rechaza el requerimiento formulado por el Senado"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
