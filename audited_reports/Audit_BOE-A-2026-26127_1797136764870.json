@@ -1,0 +1,78 @@
+{
+  "boe_id": "BOE-A-2026-26127",
+  "title": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición de los procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado, convocados por Resolución de 22 de diciembre de 2025.",
+  "timestamp": "2026-12-13T04:39:24.870Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio de Economía, Comercio y Empresa",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución es un acto administrativo de trámite cualificado dentro de un proceso selectivo para un cuerpo de élite de la Administración (Técnicos Comerciales y Economistas del Estado). Destaca la automatización de la verificación de requisitos mediante el Sistema de Verificación de Datos de Identidad y Registros Nacionales, lo que reduce la carga burocrática para el ciudadano. Sin embargo, el texto es dependiente de resoluciones futuras para concretar los plazos de incorporación efectiva (nombramiento como funcionarios en prácticas), lo que genera una ventana de incertidumbre temporal para los seleccionados. La transparencia en las puntuaciones es adecuada, desglosando fase de oposición y concurso en la promoción interna.",
+    "resumen_ciudadano": "El Ministerio de Economía ha publicado la lista definitiva de personas que han aprobado los exámenes para entrar en el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado, tanto por turno libre como por promoción interna. Los seleccionados han superado la fase de exámenes y ahora deberán ser nombrados 'funcionarios en prácticas' para realizar un curso selectivo obligatorio. Si ya son funcionarios, podrán elegir qué sueldo cobrar durante las prácticas. Una vez superado el curso, elegirán sus destinos finales. Quienes no estén de acuerdo con los resultados pueden presentar recursos legales en un plazo de uno a dos meses.",
+    "resumen_tweet": "Publicada la lista de aprobados para el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado. Próximo paso: nombramiento como funcionarios en prácticas y curso selectivo. #BOE #Oposiciones #Transparencia",
+    "banderas_rojas": [
+      "Verificación automática de requisitos: La Administración ha comprobado de oficio la identidad y títulos de los aprobados sin pedirles documentación adicional física.",
+      "Opción de remuneración: Los aspirantes que ya trabajan para el Estado pueden elegir el sueldo que más les convenga durante el periodo de formación.",
+      "Pérdida de derechos: Aprobar el examen no garantiza la plaza fija; el aspirante puede ser excluido si no supera el curso selectivo posterior."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Las 14 personas aprobadas por turno libre",
+        "Las 3 personas aprobadas por promoción interna",
+        "Aspirantes que ya son funcionarios (pueden elegir sueldo durante prácticas)"
+      ],
+      "perdedores": [
+        "Aspirantes no incluidos en el Anexo I",
+        "Aspirantes que, habiendo aprobado, no superen el curso selectivo o periodo de prácticas"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos y Función Pública",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo de la resolución y las obligaciones de los aspirantes están definidos de forma nítida.",
+        "quote": "Hacer pública la relación de aspirantes aprobados en la fase de oposición por el sistema general de acceso libre y promoción interna"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Los procedimientos están claros, aunque la fecha exacta de inicio de las prácticas queda postergada a una resolución futura.",
+        "quote": "en la que se determinará la fecha en que empezará a surtir efecto dicho nombramiento, así como la fecha de inicio del curso selectivo"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica plenamente a los destinatarios con nombre, DNI parcial y puntuación obtenida.",
+        "quote": "relación de aspirantes aprobados en la fase de oposición por el sistema general de acceso libre y promoción interna, por orden de puntuación obtenida"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma exhaustiva los plazos y órganos ante los que interponer recursos.",
+        "quote": "podrá interponerse recurso contencioso-administrativo en el plazo de dos meses a partir de su notificación, ante la Sala de lo Contencioso-Administrativo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Verificación automática de requisitos: La Administración ha comprobado de oficio la identidad y títulos de los aprobados sin pedirles documentación adicional física.",
+        "quote": "de acuerdo con la información que consta en el Sistema de Verificación de Datos de Identidad y Registros Nacionales de titulaciones académicas"
+      },
+      {
+        "finding": "Opción de remuneración: Los aspirantes que ya trabajan para el Estado pueden elegir el sueldo que más les convenga durante el periodo de formación.",
+        "quote": "deberán formular opción al comienzo del período de prácticas o del curso selectivo para la percepción de la remuneración que deseen percibir"
+      },
+      {
+        "finding": "Pérdida de derechos: Aprobar el examen no garantiza la plaza fija; el aspirante puede ser excluido si no supera el curso selectivo posterior.",
+        "quote": "Los aspirantes que no superen el curso selectivo o periodo de prácticas, perderán el derecho a ser nombrados funcionarios de carrera"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
