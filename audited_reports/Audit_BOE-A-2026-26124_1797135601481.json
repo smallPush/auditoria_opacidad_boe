@@ -1,0 +1,79 @@
+{
+  "boe_id": "BOE-A-2026-26124",
+  "title": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "timestamp": "2026-12-13T04:20:01.481Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio del Interior",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución es un documento técnico estándar para la provisión de puestos de trabajo en la Administración General del Estado (AGE). Presenta un alto nivel de detalle en cuanto a los baremos de puntuación, lo que reduce la arbitrariedad en la selección. Sin embargo, existe una barrera de transparencia al remitir la lista de cursos de formación valorables a una dirección web externa en lugar de incluirlos o definirlos por categorías generales en el propio texto, lo que obliga al aspirante a navegar fuera del documento oficial para conocer sus posibilidades reales. Se destaca el esfuerzo por integrar la conciliación familiar y la igualdad de género mediante puntuaciones específicas, aunque el sistema de 'puntos por mes' y las exclusiones de ciertos cuerpos hacen que el proceso sea de difícil comprensión para quien no esté familiarizado con la burocracia estatal.",
+    "resumen_ciudadano": "El Ministerio del Interior convoca un concurso para que funcionarios de carrera y personal militar puedan cambiar de puesto de trabajo dentro del ministerio. Las plazas se asignan mediante un sistema de puntos basado en cuatro factores principales: la antigüedad, la experiencia previa en puestos similares, los cursos de formación realizados y la situación familiar (como tener hijos a cargo o necesidad de vivir en la misma ciudad que el cónyuge). El proceso es principalmente telemático y requiere una puntuación mínima de 10 puntos para poder optar a una vacante. Afecta directamente a los empleados públicos que buscan movilidad o promoción horizontal.",
+    "resumen_tweet": "Publicada convocatoria para cubrir puestos en el Ministerio del Interior. Basado en puntos por antigüedad, experiencia y conciliación familiar. Proceso telemático obligatorio. #BOE #Transparencia #Opacidad",
+    "banderas_rojas": [
+      "Uso obligatorio de la vía telemática a través del Portal Funciona, limitando el papel a casos de excepción técnica justificada.",
+      "Se establece una barrera mínima de puntuación para poder obtener cualquier puesto convocado.",
+      "Remisión a una fuente externa para conocer los cursos que realmente puntúan en el proceso."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios con alta antigüedad y grado consolidado",
+        "Aspirantes con hijos menores de 12 años o familiares a cargo (por puntos de conciliación)",
+        "Personal militar de carrera (en puestos con clave A5)"
+      ],
+      "perdedores": [
+        "Funcionarios con menos de dos años en su destino definitivo actual",
+        "Aspirantes sin acceso a certificado electrónico o firma digital",
+        "Personal en suspensión de funciones"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la convocatoria y las obligaciones de los participantes están claramente definidos, citando las leyes de reforma de la Función Pública y el Estatuto Básico del Empleado Público.",
+        "quote": "dispongo convocar concurso específico para cubrir las vacantes, dotadas presupuestariamente, que se relacionan en el anexo I de esta resolución"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican con precisión los plazos (15 días hábiles), el responsable (Subdirección General de Recursos Humanos) y el procedimiento de solicitud (Portal Funciona).",
+        "quote": "se presentarán en el plazo de quince días hábiles, a contar desde el siguiente al de la publicación de la presente convocatoria"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Aunque se menciona que las plazas están dotadas presupuestariamente y se detalla el sistema de puntos, el texto no especifica el importe de los complementos de destino por puesto, remitiendo a anexos no incluidos en este extracto.",
+        "quote": "convocar concurso específico para cubrir las vacantes, dotadas presupuestariamente, que se relacionan en el anexo I"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Los criterios de valoración son objetivos y numéricos. No obstante, la transparencia se ve ligeramente afectada al externalizar la lista de cursos puntuables a una URL externa.",
+        "quote": "Los cursos de formación y perfeccionamiento se valorarán hasta un máximo de 10 puntos, independientemente del grupo o subgrupo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Uso obligatorio de la vía telemática a través del Portal Funciona, limitando el papel a casos de excepción técnica justificada.",
+        "quote": "Las instancias se presentarán través del Portal Funciona, siendo imprescindible la acreditación por medio de certificado electrónico"
+      },
+      {
+        "finding": "Se establece una barrera mínima de puntuación para poder obtener cualquier puesto convocado.",
+        "quote": "La adjudicación de destino exigirá que, como mínimo, el aspirante alcance una puntuación total de todos los méritos reflejados en el presente baremo de 10 puntos."
+      },
+      {
+        "finding": "Remisión a una fuente externa para conocer los cursos que realmente puntúan en el proceso.",
+        "quote": "Únicamente serán objeto de valoración los cursos cuyas materias se encuentren incluidas en la relación publicada en la web del Departamento"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
