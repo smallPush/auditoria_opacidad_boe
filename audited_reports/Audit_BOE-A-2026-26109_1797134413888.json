@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-26109",
+  "title": "Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
+  "timestamp": "2026-12-13T04:00:13.888Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El Real Decreto 1092/2026 formaliza una situación de hecho que ya se venía produciendo en la práctica registral: el cobro de importes específicos por servicios telemáticos. Aunque el texto alega que no supone un incremento de costes para el ciudadano, reconoce implícitamente que hasta ahora estas tarifas (9,02€ y 12,03€) se aplicaban basándose en 'doctrina administrativa' y no en una norma con rango de Real Decreto que modificara el Arancel de 1989. Esta 'legalización' a posteriori de una práctica de facturación consolidada es un punto crítico desde la perspectiva de la seguridad jurídica previa. Por otro lado, la norma es extremadamente clara en cuanto a los importes finales, prohibiendo el desglose de costes adicionales ('suplidos o gastos de tramitación'), lo que favorece la transparencia en la factura final del usuario. No obstante, la justificación económica de por qué esos importes exactos y no otros cubren los costes del servicio se fía a conceptos genéricos de 'inversiones tecnológicas' sin un desglose auditable por la ciudadanía.",
+    "resumen_ciudadano": "Este Real Decreto actualiza las tarifas (aranceles) que cobran los Registradores de la Propiedad por dos servicios digitales habituales: la solicitud de una nota simple por internet y el seguimiento continuo de una finca (información continuada). Se establece un precio fijo de 9,02 euros para la nota simple y de 12,03 euros para la información continuada, independientemente de cuánta información contenga la finca. La norma obliga a que se informe al ciudadano del precio total (impuestos incluidos) antes de que confirme la compra en la web. Según el Gobierno, estos precios ya se estaban cobrando, pero ahora se incluyen formalmente en la ley para dar mayor seguridad y transparencia.",
+    "resumen_tweet": "Actualización de aranceles para los Registradores: se fijan por ley 9,02€ por nota simple telemática y 12,03€ por información continuada. Se formalizan cobros que ya se aplicaban mediante 'doctrina'. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se admite que las tarifas ya se estaban aplicando antes de esta regulación legal mediante doctrina administrativa.",
+      "Se prohíbe añadir gastos extra de gestión o comunicación a los precios fijados, protegiendo al consumidor de cobros imprevistos.",
+      "La norma obliga a la transparencia informativa previa a la contratación del servicio digital."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Registradores de la Propiedad (obtienen seguridad jurídica para cobrar tarifas que ya aplicaban sin base reglamentaria directa)",
+        "Usuarios (obtienen un precio cerrado y la prohibición de cobros de 'suplidos' o gastos de gestión adicionales)"
+      ],
+      "perdedores": [
+        "Críticos de la gestión arancelaria (ven cómo se consolida un precio que quizás podría ser menor gracias a la automatización total del Registro Electrónico)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Regulación de Aranceles",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "La disposición es muy clara al establecer los importes exactos y el hecho imponible (nota simple e información continuada).",
+        "quote": "Por la nota simple informativa telemática, por cada finca, cualquiera que sea el número de asientos que contenga el folio electrónico registral, y por todos los conceptos: 9,02 euros."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "La entrada en vigor es inmediata al día siguiente de la publicación, lo que permite su aplicación directa sin necesidad de reglamentación posterior.",
+        "quote": "El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica claramente las cuantías económicas, aunque no detalla la trazabilidad del cálculo de costes que justifica esos importes específicos.",
+        "quote": "responde igualmente al principio de cobertura de los costes derivados de la prestación de la actividad registral, de acuerdo con el apartado 2 de la disposición adicional tercera de la Ley 8/1989"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Menciona el control de la Dirección General y del Colegio de Registradores, pero no establece mecanismos de rendición de cuentas públicos sobre la recaudación o eficiencia de estas tarifas.",
+        "quote": "incorporar al texto reglamentario la doctrina administrativa consolidada por la Dirección General de Seguridad Jurídica y Fe Pública"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se admite que las tarifas ya se estaban aplicando antes de esta regulación legal mediante doctrina administrativa.",
+        "quote": "Los importes correspondientes a la nota simple informativa telemática y a la publicidad telemática de información continuada vienen siendo aplicados conforme a la doctrina administrativa consolidada"
+      },
+      {
+        "finding": "Se prohíbe añadir gastos extra de gestión o comunicación a los precios fijados, protegiendo al consumidor de cobros imprevistos.",
+        "quote": "no podrán incrementarse mediante la aplicación separada de derechos, suplidos o gastos de tramitación, comunicación, remisión o utilización de medios electrónicos inherentes a la prestación"
+      },
+      {
+        "finding": "La norma obliga a la transparencia informativa previa a la contratación del servicio digital.",
+        "quote": "En las solicitudes efectuadas por medios electrónicos se informará al solicitante, antes de su confirmación, del número de fincas o derechos afectados y del importe total que deberá satisfacer"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
