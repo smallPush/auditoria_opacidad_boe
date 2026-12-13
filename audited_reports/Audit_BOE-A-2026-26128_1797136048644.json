@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-26128",
+  "title": "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+  "timestamp": "2026-12-13T04:27:28.644Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución convoca una plaza de alto nivel (Nivel 27) en la Unidad Provincial de Informática de Bizkaia mediante el sistema de 'libre designación'. Aunque el procedimiento cumple con los requisitos legales y es transparente en cuanto a plazos y formas de presentación, el sistema de libre designación es intrínsecamente menos meritocrático que un concurso abierto, ya que permite la elección discrecional del candidato por parte de la autoridad competente. No se especifican funciones concretas ni méritos específicos valorables en el anexo, dejando un margen de discrecionalidad absoluta bajo el paraguas de la confianza profesional.",
+    "resumen_ciudadano": "El Ministerio de Inclusión, Seguridad Social y Migraciones busca cubrir un puesto de Jefe o Jefa de la Unidad Provincial de Informática en Bilbao (Bizkaia). Se trata de un puesto de confianza técnica destinado a funcionarios de carrera del grupo A1. Los interesados deben presentar su currículum y solicitud en un plazo de 15 días hábiles a través del portal electrónico 'Funciona' o registros oficiales. El sueldo base se complementa con un complemento específico anual de 18.180,12 euros.",
+    "resumen_tweet": "Convocada plaza de Jefe/a de Informática en Bizkaia para la Seguridad Social. Sistema de libre designación (discrecional) para funcionarios A1. 15 días de plazo para solicitudes. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se utiliza el sistema de libre designación, lo que implica una elección discrecional del candidato.",
+      "La convocatoria está limitada exclusivamente a funcionarios de la Administración del Estado.",
+      "El uso del portal digital 'Funciona' es obligatorio salvo imposibilidad técnica justificada."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios de carrera del grupo A1 con experiencia en administración estatal",
+        "Candidatos con perfil técnico-informático que ya gocen de la confianza de la Subsecretaría"
+      ],
+      "perdedores": [
+        "Personal laboral o ciudadanos sin condición de funcionario de carrera",
+        "Funcionarios de otras administraciones (CCAA o Locales) no contemplados en la adscripción AE"
+      ]
+    },
+    "comunidad_autonoma": "País Vasco",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las bases que rigen la convocatoria son perfectamente comprensibles y están bien estructuradas.",
+        "quote": "El puesto de trabajo que se convoca por la presente resolución podrá ser solicitado por los funcionarios que reúnan los requisitos establecidos"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los plazos (15 días hábiles) y el procedimiento electrónico para la presentación de candidaturas.",
+        "quote": "Las solicitudes deberán presentarse dentro del plazo de quince días hábiles, contados desde el día siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el puesto, la ubicación exacta, el nivel de complemento de destino y la cuantía del complemento específico."
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "Al ser libre designación, no existen baremos de puntuación ni criterios de selección objetivos públicos, más allá de la valoración discrecional del currículum.",
+        "quote": "los aspirantes acompañarán junto con la solicitud su curriculum vitae, en el que consten títulos académicos, años de servicio, puestos de trabajo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se utiliza el sistema de libre designación, lo que implica una elección discrecional del candidato.",
+        "quote": "Esta Subsecretaria acuerda anunciar la provisión, por el procedimiento de libre designación del puesto de trabajo que se relaciona en el anexo I"
+      },
+      {
+        "finding": "El uso del portal digital 'Funciona' es obligatorio salvo imposibilidad técnica justificada.",
+        "quote": "Las solicitudes se presentarán a través del portal Funciona, mis servicios de RR.HH. (SIGP) – convocatoria libre designación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
