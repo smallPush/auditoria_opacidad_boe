@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26111",
+  "title": "Resolución de 11 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área del Monopolio.",
+  "timestamp": "2026-12-13T04:15:14.018Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar que actualiza los precios de venta al público (PVP) de diversas labores de tabaco. Se basa en las propuestas enviadas por fabricantes e importadores al Comisionado para el Mercado de Tabacos, un organismo dependiente del Ministerio de Hacienda. El texto destaca por su extrema precisión técnica en cuanto a los importes, pero mantiene una opacidad estructural sobre los criterios de validación de dichos precios: la administración se limita a publicar lo propuesto por el sector privado sin desglosar el margen de beneficio, los impuestos específicos aplicados en cada caso o la justificación comercial detrás de cada variación de precio. Es una disposición puramente técnica y de cumplimiento obligatorio para los puntos de venta.",
+    "resumen_ciudadano": "Esta resolución publica los nuevos precios oficiales de venta al público para diversas marcas de puros, puritos y picaduras de pipa en los estancos. Los precios varían según la ubicación geográfica, distinguiendo entre la Península e Islas Baleares frente a Ceuta y Melilla (donde los impuestos son menores). La norma obliga a todos los estanqueros a aplicar estos precios exactos desde el mismo día de su publicación en el BOE, afectando directamente al coste que los consumidores finales deben pagar por productos de marcas como Asylum, Don Julian, Reig o Adalya.",
+    "resumen_tweet": "Actualización de precios del tabaco: El BOE publica los nuevos PVP para cigarros, puritos y picaduras de pipa en estancos de toda España. Entra en vigor hoy mismo. Consulta aquí las tarifas oficiales. #BOE #Transparencia #Tabaco",
+    "banderas_rojas": [
+      "Diferenciación geográfica de precios entre la Península/Baleares y las ciudades autónomas de Ceuta y Melilla.",
+      "Los precios finales son propuestos directamente por las empresas privadas del sector y validados por el Estado.",
+      "La entrada en vigor es inmediata, sin periodo de carencia para la adaptación del mercado."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Fabricantes e importadores (pueden ajustar sus precios de mercado)",
+        "Estanqueros (tienen seguridad jurídica sobre el PVP oficial a aplicar)"
+      ],
+      "perdedores": [
+        "Consumidores (asumen posibles subidas de precio sin preaviso)",
+        "Estancos (deben actualizar sus sistemas de gestión de forma inmediata)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Precios Públicos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito es inequívoco: fijar los precios de venta. El lenguaje es directo y las listas de productos no dejan lugar a la interpretación.",
+        "quote": "se publican los precios de venta al público (PVP) de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Los plazos y la autoridad responsable (Presidencia del Comisionado) están perfectamente definidos.",
+        "quote": "La presente resolución entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se detallan con absoluta precisión los importes por unidad o envase y el ámbito territorial de aplicación de cada tarifa.",
+        "quote": "Los precios de venta al público (PVP) de las labores de tabaco que se indican a continuación, incluidos los diferentes tributos"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El control se ejerce mediante la publicación oficial y el marco legal que obliga a los fabricantes a proponer sus precios al organismo público regulador.",
+        "quote": "En virtud de lo establecido en el artículo 4 de la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Los precios finales son propuestos directamente por las empresas privadas del sector y validados por el Estado.",
+        "quote": "han sido propuestos por los correspondientes fabricantes e importadores."
+      },
+      {
+        "finding": "La entrada en vigor es inmediata, sin periodo de carencia para la adaptación del mercado.",
+        "quote": "La presente resolución entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado»."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
