@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2026-26125",
+  "title": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se publica la relación definitiva de personas admitidas y excluidas del proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, como personal laboral fijo en los grupos profesionales M3, M2, M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 3 de julio de 2026.",
+  "timestamp": "2026-12-13T04:21:33.161Z",
+  "publicationDate": "2026-12-12",
+  "department": "Ministerio del Interior",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto de subsanación técnica que, si bien garantiza la seguridad jurídica de los aspirantes, revela una gestión administrativa descuidada. El propio texto reconoce que esta es la tercera corrección de errores (tras las publicadas el 21 y 27 de noviembre) sobre una lista definitiva de octubre. Esta reiteración de fallos en el tratamiento de datos personales y estados de admisión puede generar desconfianza en los candidatos sobre la diligencia del Ministerio del Interior en procesos de empleo público.",
+    "resumen_ciudadano": "El Ministerio del Interior ha publicado una nueva corrección de errores en la lista de aspirantes para plazas de personal laboral (especialidades de Trabajo Social y Enfermería). En esta ocasión, dos personas que habían sido excluidas incorrectamente pasan a estar admitidas en el proceso selectivo. Además, se corrige el cupo de un tercer aspirante, que pasa de 'General' a 'Reserva por discapacidad'. Los afectados pueden presentar una demanda judicial si no están de acuerdo con los cambios.",
+    "resumen_tweet": "Nueva corrección de errores en las listas de admitidos del Ministerio del Interior para personal laboral. Aspirantes de Trabajo Social y Enfermería ven corregido su estado. Es la tercera rectificación del proceso. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Reincidencia en errores administrativos: el texto admite que ya se han tenido que publicar varias resoluciones previas para corregir la misma lista de admitidos.",
+      "Rectificación de la exclusión de ciudadanos: se identifica que personas que no debían estar fuera del proceso ahora son admitidas.",
+      "Error en la clasificación de discapacidad: se corrigió el cupo de participación de un aspirante que erróneamente constaba en el turno general."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Andrea Hidalgo Cano (pasa de excluida a admitida)",
+        "Sonia Cristina Lanuza Cabañero (pasa de excluida a admitida)",
+        "Juan García García Carpintero (se reconoce su participación por el cupo de discapacidad)"
+      ],
+      "perdedores": [
+        "Ministerio del Interior (por la falta de rigor técnico al requerir tres correcciones sucesivas para un mismo listado)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito y el alcance de las correcciones queda perfectamente definido mediante la técnica de 'donde dice / debe decir'.",
+        "quote": "se han detectado nuevos errores que procede corregir de acuerdo con lo previsto en el artículo 109.2 de la Ley 39/2015, de 1 de octubre"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica claramente la autoridad responsable, la resolución original que se modifica y el procedimiento legal seguido.",
+        "quote": "Corregir errores en la relación definitiva de personas admitidas y excluidas aprobada por Resolución de 19 de octubre de 2026 de la Subsecretaría"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios de la medida son identificables de forma unívoca mediante nombre, apellidos y DNI parcial, cumpliendo con la transparencia necesaria."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La resolución especifica el recurso disponible, el plazo implícito por la ley reguladora y el órgano jurisdiccional competente.",
+        "quote": "Contra la presente resolución podrá interponerse demanda ante los Juzgados de lo Social de Madrid, de conformidad con lo dispuesto en el artículo 6.2 de la Ley 36/2011"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Reincidencia en errores administrativos: el texto admite que ya se han tenido que publicar varias resoluciones previas para corregir la misma lista de admitidos.",
+        "quote": "se han publicado Resoluciones de la Subsecretaría del Ministerio del Interior por las que se corrigieron errores en la relación definitiva de personas admitidas y excluidas"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
