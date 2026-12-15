@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-26254",
+  "title": "Resolución de 14 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área de Ceuta y Melilla.",
+  "timestamp": "2026-12-15T09:58:40.442Z",
+  "publicationDate": "2026-12-15",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La resolución presenta un error material grave que afecta a la seguridad jurídica: existe una contradicción directa entre el título del documento, que indica que los precios son para el área de Ceuta y Melilla, y el apartado 'Primero' del texto, que afirma que los precios se aplicarán en la Península e Illes Balears. Este tipo de fallos de edición ('copiar y pegar') son habituales en las actualizaciones de precios de tabaco, pero restan fiabilidad al boletín oficial como fuente de datos estructurada. Por lo demás, la trazabilidad de los precios por unidad y envase es excelente, aunque la rendición de cuentas es limitada, ya que la Administración se limita a validar las propuestas de los fabricantes e importadores sin ofrecer una justificación económica o sanitaria para dichos precios.",
+    "resumen_ciudadano": "El Comisionado para el Mercado de Tabacos (Ministerio de Hacienda) ha publicado la actualización de los precios de venta de varias marcas de puros y puritos (como Don Julian, Reig, Al Capone y Moods). Estos precios deben ser aplicados obligatoriamente en las expendedurías (estancos). El documento es confuso respecto a dónde se aplican: el título dice Ceuta y Melilla, pero el interior dice Península y Baleares. Los precios entran en vigor el mismo día de la publicación en el BOE.",
+    "resumen_tweet": "Actualizados los precios de marcas de tabaco como Don Julian o Al Capone en el #BOE. Ojo: existe una contradicción geográfica entre el título y el texto (Ceuta/Melilla vs Península). ¿Error de edición? #Transparencia #Opacidad",
+    "banderas_rojas": [
+      "Contradicción geográfica: El título indica Ceuta y Melilla, pero el cuerpo del texto menciona la Península e Illes Balears.",
+      "Los precios no son fijados por el Estado de forma autónoma, sino a propuesta de las empresas tabacaleras."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Fabricantes de marcas como Al Capone, Don Julian y Reig (ven actualizados sus precios de mercado)",
+        "Estanqueros (disponen de una tarifa oficial para evitar sanciones)"
+      ],
+      "perdedores": [
+        "Consumidores (se enfrentan a los precios fijados)",
+        "Usuarios de la administración (por la confusión geográfica del texto)"
+      ]
+    },
+    "comunidad_autonoma": "Ceuta y Melilla",
+    "tipologia": "Precios de mercado / Regulación sectorial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 10,
+        "reason": "Aunque el objetivo de publicar precios es claro, la contradicción sobre el ámbito geográfico (Ceuta/Melilla vs Península) genera una inseguridad jurídica inaceptable."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "La entrada en vigor es inmediata y está perfectamente definida, vinculada a la fecha de publicación.",
+        "quote": "La presente resolución entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se detallan exhaustivamente los precios por unidad y por envase para cada marca y variante específica."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se identifica al responsable y la base legal, aunque no hay un mecanismo de revisión pública de los criterios para aceptar los precios propuestos.",
+        "quote": "En virtud de lo establecido en el artículo 4 de la Ley 13/1998, de 4 de mayo, de Ordenación del Mercado de Tabacos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Contradicción geográfica: El título indica Ceuta y Melilla, pero el cuerpo del texto menciona la Península e Illes Balears.",
+        "quote": "en Expendedurías de Tabaco y Timbre de la Península e Illes Balears, serán los siguientes:"
+      },
+      {
+        "finding": "Los precios no son fijados por el Estado de forma autónoma, sino a propuesta de las empresas tabacaleras.",
+        "quote": "han sido propuestos por los correspondientes fabricantes e importadores."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
