@@ -1,0 +1,79 @@
+{
+  "boe_id": "BOE-A-2026-26271",
+  "title": "Orden de 3 de diciembre de 2026, del Departamento de de Justicia y Derechos Humanos, por la que se convoca concurso de traslado para la provisión de puestos de trabajo genéricos en el Instituto Vasco de Medicina Legal, para el Cuerpo de Médicos Forenses.",
+  "timestamp": "2026-12-15T10:12:17.978Z",
+  "publicationDate": "2026-12-15",
+  "department": "Comunidad Autónoma del País Vasco",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La Orden de 3 de diciembre de 2026 regula un proceso de provisión de puestos para el Cuerpo de Médicos Forenses en el País Vasco. El documento destaca por una estructuración administrativa clásica que cumple con los estándares de transparencia en cuanto a la baremación (60 puntos para antigüedad y 12 para euskera). Sin embargo, introduce un elemento de complejidad para el ciudadano/candidato al remitir la consulta de las 'plazas a resultas' (puestos que quedan vacantes durante el propio proceso) a una página web externa, lo que fragmenta la información esencial del BOE. El sistema de puntuación es puramente objetivo, basándose en el tiempo de servicio y la acreditación lingüística, lo que reduce la arbitrariedad en la adjudicación.",
+    "resumen_ciudadano": "Este documento es una convocatoria oficial para que los Médicos Forenses que ya son funcionarios puedan solicitar un traslado a nuevas plazas en el Instituto Vasco de Medicina Legal (Álava, Bizkaia y Gipuzkoa). El proceso se basa en un concurso de méritos donde los candidatos consiguen puntos principalmente por los años que llevan trabajando y por su nivel de euskera. La orden detalla los plazos de solicitud (10 días hábiles), los requisitos para participar (como llevar al menos dos años en el destino actual) y el listado de plazas vacantes iniciales. Es un procedimiento estándar para la movilidad del personal sanitario-judicial.",
+    "resumen_tweet": "Convocado concurso de traslados para Médicos Forenses en el País Vasco. Se ofertan plazas en el Instituto Vasco de Medicina Legal. Baremación: antigüedad y euskera. Plazo: 10 días hábiles. #BOE #Justicia #PaísVasco #Transparencia",
+    "banderas_rojas": [
+      "Uso de 'resultas': se pueden solicitar plazas que se vacíen durante el concurso pero que no figuran en el listado anexo del BOE.",
+      "Obligatoriedad de tramitación electrónica exclusiva, salvo imposibilidad técnica acreditada.",
+      "Sistema de puntuación basado en el año natural para el cómputo de antigüedad, lo cual simplifica pero requiere atención del solicitante."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Médicos Forenses con alta antigüedad en el cuerpo",
+        "Funcionarios con niveles altos de euskera (C1/C2)",
+        "Personal sin destino definitivo (están obligados a participar pero no tienen la restricción de los 2 años)"
+      ],
+      "perdedores": [
+        "Médicos Forenses con menos de dos años en su destino actual (salvo excepciones)",
+        "Candidatos que no dominen el euskera (pierden hasta 12 puntos de baremación)",
+        "Funcionarios sancionados con traslado forzoso reciente"
+      ]
+    },
+    "comunidad_autonoma": "País Vasco",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito, los requisitos de participación y las exclusiones están definidos de forma nítida en las bases primera y segunda.",
+        "quote": "La presente convocatoria tiene por objeto la provisión, por concurso de traslado, de los puestos de trabajo genéricos vacantes incluidos en las Relaciones de Puestos de Trabajo"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican claramente los plazos de presentación (10 días), el canal (Registro Electrónico) y el plazo máximo de resolución (6 meses).",
+        "quote": "Las solicitudes deberán presentarse en el plazo de diez días hábiles siguientes al de la publicación de la presente convocatoria"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El Anexo I identifica los puestos por número de orden, localidad y dotación. El baremo de puntos por antigüedad y euskera es exacto.",
+        "quote": "Antigüedad, con un máximo de 60 puntos, a razón de 2 puntos por año completo de servicios en el Cuerpo de Médicos Forenses."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establecen criterios de desempate, la coordinación con el Ministerio y los recursos administrativos y judiciales correspondientes.",
+        "quote": "Contra la presente orden que pone fin a la vía administrativa cabe interponer recurso contencioso-administrativo ante el Juzgado de lo Contencioso-Administrativo de Vitoria-Gasteiz"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Uso de 'resultas': se pueden solicitar plazas que se vacíen durante el concurso pero que no figuran en el listado anexo del BOE.",
+        "quote": "También se podrán solicitar los puestos genéricos que queden vacantes como consecuencia de la resolución del presente concurso, que se incorporarán en concepto de resultas"
+      },
+      {
+        "finding": "Obligatoriedad de tramitación electrónica exclusiva, salvo imposibilidad técnica acreditada.",
+        "quote": "Las solicitudes se presentarán únicamente a través del Registro Electrónico General del Gobierno Vasco"
+      },
+      {
+        "finding": "Sistema de puntuación basado en el año natural para el cómputo de antigüedad, lo cual simplifica pero requiere atención del solicitante.",
+        "quote": "Para el cómputo de los años se considerará como primer año el año natural en que se dictaron las resoluciones de que se trate"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
