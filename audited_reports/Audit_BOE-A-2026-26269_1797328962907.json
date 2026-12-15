@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-26269",
+  "title": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+  "timestamp": "2026-12-15T10:02:42.907Z",
+  "publicationDate": "2026-12-15",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución convoca la provisión de tres puestos de alta responsabilidad mediante el sistema de libre designación. Aunque el texto detalla los requisitos técnicos y los méritos deseados para cada puesto, este sistema permite una elevada discrecionalidad por parte de la autoridad convocante. No se establecen baremos de puntuación específicos para los méritos citados, lo que dificulta la fiscalización externa de por qué un candidato es elegido sobre otro. Es positivo que se detallen las retribuciones complementarias y la ubicación exacta de los puestos, pero la naturaleza del procedimiento ('a dedo' regulado) sigue siendo un punto débil para la transparencia administrativa.",
+    "resumen_ciudadano": "El Ministerio de Hacienda ha abierto una convocatoria para cubrir tres puestos directivos en Madrid, Sevilla y Valladolid. Los puestos son: Jefe del Área Jurídica en el Comisionado para el Mercado de Tabacos, Interventor en la Agencia Espacial Española e Interventor Territorial Adjunto. Solo pueden optar funcionarios de carrera del subgrupo A1 que cumplan los requisitos de experiencia y formación detallados. Las solicitudes deben enviarse en un plazo de 15 días hábiles. Se trata de puestos de confianza técnica donde el responsable decide quién es el candidato idóneo tras revisar los currículos.",
+    "resumen_tweet": "Hacienda convoca 3 puestos directivos por libre designación en Madrid, Sevilla y Valladolid. Para funcionarios A1 con sueldos de hasta 45.000€ (CE). Plazo de 15 días. La discrecionalidad del sistema reduce la transparencia. #BOE #Transparencia #Hacienda",
+    "banderas_rojas": [
+      "Se convocan tres puestos específicos con sus respectivos códigos y ubicaciones geográficas.",
+      "El sistema de selección es la libre designación, lo que implica una elección discrecional.",
+      "Se especifican las retribuciones por complemento específico para cada plaza, superando los 45.000 euros en uno de los casos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios del subgrupo A1 con experiencia en intervención y derecho",
+        "Cuerpo Superior de Interventores y Auditores del Estado"
+      ],
+      "perdedores": [
+        "Funcionarios de otros subgrupos (A2, B, C1, C2)",
+        "Candidatos externos al sector público (no funcionarios)"
+      ]
+    },
+    "comunidad_autonoma": "Nacional",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la convocatoria, los requisitos para los aspirantes y el procedimiento de solicitud están definidos de forma clara y sin ambigüedades en las bases.",
+        "quote": "Los puestos de trabajo que se convocan podrán ser solicitados por los funcionarios que reúnan los requisitos establecidos"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos de presentación, órganos responsables del proceso y el método de resolución de forma completa.",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles contados a partir del siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El Anexo I detalla la cuantía económica del complemento específico, la localidad y el grupo funcionarial requerido para cada puesto."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se garantiza la publicación del nombramiento y se ofrecen vías de recurso, el sistema de libre designación carece de criterios de valoración objetivos y públicos.",
+        "quote": "El nombramiento derivado de la presente convocatoria, cuya resolución se publicará en el «Boletín Oficial del Estado»"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se convocan tres puestos específicos con sus respectivos códigos y ubicaciones geográficas.",
+        "quote": "puestos de trabajo que se relacionan en el anexo I de la presente resolución, con arreglo a las siguientes bases"
+      },
+      {
+        "finding": "El sistema de selección es la libre designación, lo que implica una elección discrecional.",
+        "quote": "acuerdo anunciar la provisión, por el procedimiento de libre designación (29/26), de puestos de trabajo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
