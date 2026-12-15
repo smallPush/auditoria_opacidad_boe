@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26272",
+  "title": "Resolución de 3 de diciembre de 2026, del Departamento de Justicia y Calidad Democrática, por la que se convoca concurso de traslado para la provisión de puestos de trabajo genéricos en el Instituto de Medicina Legal y Ciencias Forenses de Cataluña, para el Cuerpo de Médicos Forenses.",
+  "timestamp": "2026-12-15T10:05:31.804Z",
+  "publicationDate": "2026-12-15",
+  "department": "Comunidad Autónoma de Cataluña",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución analizada constituye un acto administrativo estándar para la movilidad del personal funcionario de carrera. Desde el punto de vista de la transparencia, el documento es exhaustivo en la definición del baremo de méritos (antigüedad y lengua) y en el procedimiento de solicitud electrónica. No obstante, existe un margen de opacidad técnica respecto a las 'resultas' (plazas que quedan vacantes durante el propio proceso), cuya relación no se publica íntegramente en el BOE sino que se remite a una dirección web externa del Departamento de Justicia, lo que fragmenta la información oficial. Además, la obligatoriedad del registro electrónico, condicionando el soporte papel a una 'imposibilidad técnica' documentada, puede suponer una barrera administrativa si los sistemas no funcionan correctamente, aunque cumple con la normativa de administración electrónica vigente.",
+    "resumen_ciudadano": "El Departamento de Justicia y Calidad Democrática de la Generalitat de Cataluña ha convocado un concurso de traslados para médicos forenses que ya son funcionarios de carrera. Este proceso permite a estos profesionales solicitar un cambio de su lugar de trabajo actual a una de las plazas vacantes o que queden libres en el Instituto de Medicina Legal y Ciencias Forenses de Cataluña (IMLCFC). Las plazas están distribuidas en diversas localidades como Barcelona, Badalona, Granollers, Terrassa, entre otras. El sistema de selección es automático, basado en la antigüedad en el cuerpo (hasta 60 puntos) y el conocimiento acreditado del catalán (hasta 12 puntos). Los interesados tienen un plazo de 10 días hábiles para presentar su solicitud de forma telemática.",
+    "resumen_tweet": "Publicada convocatoria de concurso de traslados para Médicos Forenses en Cataluña. Plazo de 10 días para solicitudes. Se valora antigüedad y conocimiento de catalán. Consulta plazas en el anexo del BOE. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "El concurso permite la obtención de plazas que se liberen durante el proceso (resultas), pero su listado se publica fuera del BOE.",
+      "Se establece una obligatoriedad estricta de tramitación electrónica para los funcionarios.",
+      "El sistema de baremación es puramente objetivo, sin fases de entrevista o valoración discrecional."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Médicos forenses de carrera con antigüedad que deseen acercarse a su lugar de residencia o mejorar su destino.",
+        "Funcionarios con altos niveles de conocimiento de lengua catalana (C2 o J), que obtienen la máxima puntuación adicional."
+      ],
+      "perdedores": [
+        "Personal interino, que no puede participar en estos concursos de traslados reservados a funcionarios de carrera.",
+        "Médicos forenses con sanciones de traslado forzoso vigentes o en excedencia voluntaria sin cumplir el periodo mínimo.",
+        "Personal con dificultades de acceso a medios electrónicos que no puedan probar la 'imposibilidad técnica'."
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto, el cuerpo afectado y las condiciones de participación están claramente definidos sin ambigüedad terminológica.",
+        "quote": "La presente convocatoria tiene por objeto la provisión, por concurso de traslados, de los puestos de trabajo genéricos vacantes incluidos en las relaciones de puestos de trabajo"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican claramente los plazos de presentación, el órgano responsable y el plazo máximo para resolver el concurso.",
+        "quote": "en el plazo de diez días hábiles contados desde el día siguiente al de la fecha de publicación de la presente convocatoria en el DOGC, o contados a partir del día siguiente al de la publicación en el BOE"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El Anexo 1 identifica con precisión los códigos de los centros, las localidades y el número de vacantes disponibles para los destinatarios."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan los criterios exactos de puntuación para dirimir la adjudicación y las vías de recurso judicial o administrativo.",
+        "quote": "Antigüedad, con un máximo de 60 puntos, a razón de 2 puntos por año completo de servicios en el Cuerpo de Médicos Forenses."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El concurso permite la obtención de plazas que se liberen durante el proceso (resultas), pero su listado se publica fuera del BOE.",
+        "quote": "se expone en el sitio web del Departamento de Justicia y Calidad Democrática (https://justicia.gencat.cat/ca/serveis/treballar/concursos/) la relación de centros"
+      },
+      {
+        "finding": "El sistema de baremación es puramente objetivo, sin fases de entrevista o valoración discrecional.",
+        "quote": "El presente concurso consta de una única fase en la que se valoran los méritos enumerados en los apartados a y b del baremo."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
