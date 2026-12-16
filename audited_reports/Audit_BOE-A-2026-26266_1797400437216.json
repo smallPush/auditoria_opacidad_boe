@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26266",
+  "title": "Orden PJC/1360/2026, de 3 de diciembre, por la que se convoca concurso de traslado para la provisión de puestos de trabajo en los Institutos de Medicina Legal y Ciencias Forenses y en el Instituto Nacional de Toxicología y Ciencias Forenses.",
+  "timestamp": "2026-12-16T05:53:57.216Z",
+  "publicationDate": "2026-12-15",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La orden analizada regula un proceso de movilidad interna (concurso de traslados) para el personal funcionario del Cuerpo de Médicos Forenses. El texto cumple con los estándares de transparencia administrativa al detallar el baremo de méritos, las plazas disponibles inicialmente y el procedimiento de solicitud. No obstante, el sistema de 'resultas' (plazas que quedan vacantes cuando alguien obtiene un nuevo destino) puede resultar complejo para el ciudadano ajeno a la administración, aunque se garantiza la publicidad de estas a través de la web del Ministerio. La obligatoriedad de la tramitación electrónica es la norma, permitiendo el papel solo bajo justificación técnica acreditada, lo que moderniza el proceso pero impone una barrera tecnológica estricta.",
+    "resumen_ciudadano": "El Ministerio de Justicia ha convocado un concurso para que los médicos forenses que ya son funcionarios puedan cambiar de ciudad o de puesto de trabajo. Las plazas se encuentran en Institutos de Medicina Legal de diversas provincias (como Albacete, Burgos, Badajoz o Murcia) y en el Instituto Nacional de Toxicología. Para decidir quién consigue cada plaza, se valorará principalmente la antigüedad en el cuerpo (hasta 60 puntos) y el conocimiento del catalán para las plazas en Baleares (hasta 12 puntos). El plazo para pedir estos traslados es de 10 días hábiles y el proceso debe resolverse en un máximo de seis meses.",
+    "resumen_tweet": "Convocado concurso de traslados para Médicos Forenses en Institutos de Medicina Legal y Toxicología. Baremo basado en antigüedad y lengua propia en Baleares. Plazo: 10 días hábiles. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Obligatoriedad de tramitación electrónica bajo pena de exclusión si no se justifica la imposibilidad técnica.",
+      "Inclusión de un sistema de 'resultas' para maximizar la ocupación de vacantes generadas durante el propio proceso.",
+      "Valoración específica de idiomas cooficiales únicamente para destinos en comunidades autónomas que así lo requieren (Illes Balears)."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Médicos forenses con alta antigüedad que deseen un cambio de residencia o centro.",
+        "Funcionarios con conocimientos certificados de catalán que opten a plazas en Illes Balears."
+      ],
+      "perdedores": [
+        "Personal sancionado con traslados forzosos o suspensos en firme que aún no hayan cumplido su sanción.",
+        "Médicos forenses de nuevo ingreso que no lleven al menos dos años en su destino actual."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Recursos Humanos - Concurso de traslados",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto, los requisitos de participación y las exclusiones están claramente definidos en las bases primera y segunda.",
+        "quote": "La presente convocatoria tiene por objeto la provisión, por concurso de traslado, de los puestos de trabajo genéricos vacantes incluidos en las Relaciones de Puestos de Trabajo"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el canal de presentación (Registro Electrónico), el plazo de 10 días y el órgano responsable de la gestión.",
+        "quote": "Las solicitudes deberán presentarse en el plazo de diez días hábiles siguientes al de la publicación de la presente convocatoria en el «Boletín Oficial del Estado»"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El Anexo I identifica las plazas, localidades y provincias, y la base sexta detalla la puntuación exacta por año de servicio.",
+        "quote": "Antigüedad, con un máximo de 60 puntos, a razón de 2 puntos por año completo de servicios en el Cuerpo de Médicos Forenses. Los periodos inferiores al año se computarán proporcionalmente"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establece un plazo máximo para resolver y se especifican los recursos administrativos y judiciales disponibles contra la orden.",
+        "quote": "El plazo para la resolución será de seis meses, contados desde el día siguiente a la finalización del plazo de presentación de solicitudes."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Inclusión de un sistema de 'resultas' para maximizar la ocupación de vacantes generadas durante el propio proceso.",
+        "quote": "También se podrán solicitar los puestos genéricos que queden vacantes como consecuencia de la resolución del presente concurso, que se incorporarán en concepto de resultas a las vacantes ofertadas"
+      },
+      {
+        "finding": "Valoración específica de idiomas cooficiales únicamente para destinos en comunidades autónomas que así lo requieren (Illes Balears).",
+        "quote": "Conocimiento oral y escrito del catalán sólo para quienes soliciten alguno de los puestos ubicados dentro del Instituto de Medicina Legal y Ciencias Forenses de Illes Balears"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
