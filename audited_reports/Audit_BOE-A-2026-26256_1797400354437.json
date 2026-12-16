@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26256",
+  "title": "Circular 2/2026, de 3 de diciembre, del Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+  "timestamp": "2026-12-16T05:52:34.437Z",
+  "publicationDate": "2026-12-15",
+  "department": "Banco de España",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Circular 2/2026 del Banco de España destaca por una notable transparencia técnica y un esfuerzo explícito de simplificación administrativa. El texto justifica detalladamente cada cambio normativo, especialmente en el control de los IBAN virtuales, una laguna que permitía ocultar transferencias internacionales como si fueran domésticas. El lenguaje es altamente técnico, propio del sector financiero, lo que dificulta la comprensión para el ciudadano no especializado, aunque el propósito de evitar duplicidades entre la CNMV y el Banco de España es un ejercicio de eficiencia administrativa. Se observa un avance en la digitalización al eliminar la firma de altos cargos para cada envío de datos, reconociendo que los certificados de persona jurídica ya cumplen esa función. Sin embargo, al ser una norma de 'modificación', el texto está fragmentado y obliga a consultar hasta 14 circulares previas para comprender el alcance total de las obligaciones.",
+    "resumen_ciudadano": "El Banco de España ha actualizado las normas sobre cómo los bancos y entidades financieras deben enviarle información. Los puntos clave son tres: primero, mayor vigilancia sobre los 'IBAN virtuales' (cuentas que parecen españolas con código ES pero operan desde el extranjero) para detectar movimientos de dinero transfronterizos reales. Segundo, se coordinará con la CNMV para que las gestoras de fondos de inversión no tengan que enviar los mismos datos a dos sitios diferentes, reduciendo el papeleo. Tercero, se moderniza el proceso digital eliminando la obligación de que un directivo firme electrónicamente cada informe, ya que los sistemas de identificación actuales de las empresas son suficientes. Esta norma afecta principalmente a bancos, gestoras de fondos y proveedores de servicios de pago, y entrará en vigor en enero de 2027.",
+    "resumen_tweet": "El @BancoDeEspaña actualiza el reporte financiero: mayor control sobre IBANs virtuales para detectar fugas de capital y menos burocracia eliminando firmas manuales en trámites digitales. Más eficiencia entre CNMV y BdE. #BOE #Transparencia #Banca",
+    "banderas_rojas": [
+      "Detección de opacidad en el uso de IBANs virtuales que disfrazan operaciones internacionales como nacionales.",
+      "Eliminación de duplicidades informativas entre organismos (BdE y CNMV) para reducir la carga burocrática.",
+      "Simplificación de la administración electrónica eliminando firmas innecesarias de altos directivos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Sociedades gestoras de fondos (reducen trámites al informar solo a la CNMV)",
+        "Banco de España (obtiene datos de mayor calidad sobre operaciones transfronterizas)",
+        "Equipos de cumplimiento normativo (procedimientos de firma electrónica simplificados)"
+      ],
+      "perdedores": [
+        "Proveedores de servicios de pago no residentes (deben aumentar el control sobre sus sucursales en España y sus IBAN virtuales)",
+        "Entidades con infraestructuras de reporte obsoletas (deberán adaptar sus sistemas a los nuevos requerimientos europeos antes de 2027)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Financiera/Administrativa",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto explica de forma pormenorizada el propósito de cada cambio, los problemas detectados (como el de los IBAN) y el nuevo alcance de las obligaciones.",
+        "quote": "La presente circular tiene como objetivo introducir ajustes en varias circulares que regulan la información que, con carácter periódico, las entidades obligadas deben remitir al Banco de España."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los responsables, los plazos de entrada en vigor y los procedimientos de remisión de información telemática."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica los flujos de información y los sujetos obligados, aunque no detalla los costes económicos de adaptación para las entidades, solo menciona la reducción de carga informativa.",
+        "quote": "Esta información será transmitida por la CNMV al Banco de España para que éste pueda cumplir con las obligaciones estadísticas derivadas del Reglamento (UE) 2024/1988"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se incorporan referencias explícitas a los regímenes de sanciones e infracciones por incumplimiento de la normativa estadística europea.",
+        "quote": "se incorpora en esta modificación una referencia expresa al régimen de incumplimientos establecido en el Reglamento (CE) 2533/98 del Consejo, de 23 de noviembre de 1998"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Detección de opacidad en el uso de IBANs virtuales que disfrazan operaciones internacionales como nacionales.",
+        "quote": "Esta operativa plantea diversos retos en materia de identificación, supervisión y declaración de las operaciones transfronterizas"
+      },
+      {
+        "finding": "Eliminación de duplicidades informativas entre organismos (BdE y CNMV) para reducir la carga burocrática.",
+        "quote": "Con ello, se evitan duplicidades, se reduce la carga informativa para las entidades declarantes, se refuerza la coherencia normativa y se mejora la eficiencia del sistema estadístico"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
