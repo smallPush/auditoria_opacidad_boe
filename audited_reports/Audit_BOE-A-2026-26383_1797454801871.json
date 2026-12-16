@@ -1,0 +1,74 @@
+{
+  "boe_id": "BOE-A-2026-26383",
+  "title": "Resolución de 23 de noviembre de 2026, de la Universidad Autónoma de Barcelona, por la que se nombra Catedrática de Universidad a doña María del Mar Baeza Labat.",
+  "timestamp": "2026-12-16T21:00:01.871Z",
+  "publicationDate": "2026-12-16",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal docente funcionario en la escala de Catedráticos de Universidad. No presenta riesgos de opacidad significativos, ya que identifica claramente a la persona beneficiaria, la plaza, el departamento y el área de conocimiento. El acto se fundamenta en un concurso previo y cita correctamente las bases legales y los mecanismos de recurso. Se observa una trazabilidad completa al remitir a la convocatoria original publicada en el BOE meses antes.",
+    "resumen_ciudadano": "La Universidad Autónoma de Barcelona ha nombrado oficialmente a María del Mar Baeza Labat como Catedrática de Universidad. Este nombramiento se produce tras un proceso selectivo (concurso) iniciado en septiembre de 2026. La nueva catedrática desempeñará sus funciones en el Departamento de Química, específicamente en el área de Química Analítica. El documento también detalla los plazos y lugares donde se puede reclamar si alguien considera que el proceso no fue correcto.",
+    "resumen_tweet": "María del Mar Baeza Labat es nombrada Catedrática de Química Analítica en la Universidad Autónoma de Barcelona tras superar el concurso correspondiente. #BOE #Transparencia #UAB",
+    "banderas_rojas": [
+      "Identificación plena del puesto y la adjudicataria.",
+      "Remisión a la convocatoria previa para garantizar la trazabilidad del proceso.",
+      "Definición de las vías de recurso y plazos para la impugnación."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María del Mar Baeza Labat"
+      ],
+      "perdedores": [
+        "No aplica (proceso selectivo individual finalizado)"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Nombramiento de personal funcionario",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo de la resolución es explícito y el lenguaje es directo, identificando sin ambigüedad el nombramiento y la autoridad que lo dicta."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican con detalle los plazos de interposición de recursos y los órganos competentes para resolverlos.",
+        "quote": "recurso de reposición previo al contencioso-administrativo ante el Rector de la Universitat Autònoma de Barcelona, en el plazo de un mes"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el área de conocimiento, el departamento y se hace referencia a la convocatoria original, permitiendo seguir el rastro de la plaza.",
+        "quote": "María del Mar Baeza Labat, Catedrática de Universidad del departamento de Química, en el área de conocimiento Química Analítica."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La decisión se basa en la propuesta de una comisión técnica juzgadora, sometiéndose a la fiscalización administrativa y judicial.",
+        "quote": "De conformidad con la propuesta elevada por la comisión nombrada para juzgar el concurso para la provisión de plazas"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación plena del puesto y la adjudicataria.",
+        "quote": "María del Mar Baeza Labat, Catedrática de Universidad del departamento de Química, en el área de conocimiento Química Analítica."
+      },
+      {
+        "finding": "Remisión a la convocatoria previa para garantizar la trazabilidad del proceso.",
+        "quote": "convocado por resolución de esta Universidad de 17 de septiembre de 2026 (BOE núm. 236, de 24 de septiembre de 2026)"
+      },
+      {
+        "finding": "Definición de las vías de recurso y plazos para la impugnación.",
+        "quote": "recurso contencioso-administrativo ante los Juzgados de lo Contencioso-Administrativo de Barcelona, en el plazo de dos meses"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
