@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-26375",
+  "title": "Orden PJC/1362/2026, de 4 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, relación complementaria, turno libre, por el ámbito de Andalucía, a personas que superaron el proceso selectivo convocado por Orden JUS/1288/2022, de 22 de diciembre.",
+  "timestamp": "2026-12-16T20:58:38.905Z",
+  "publicationDate": "2026-12-16",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal funcionario. Destaca positivamente la aplicación de efectos retroactivos en la antigüedad (escalafón), lo que garantiza la igualdad de trato con respecto a otros opositores del mismo proceso que fueron nombrados meses antes en diferentes regiones. La transparencia es alta al incluir nombres, DNI parcial y puntuaciones finales. No obstante, el texto no detalla las causas específicas que motivaron la demora de este grupo 'complementario' de Andalucía frente al resto de España, aunque esto es habitual en la burocracia de los procesos selectivos de Justicia.",
+    "resumen_ciudadano": "El Ministerio de la Presidencia, Justicia y Relaciones con las Cortes ha formalizado el nombramiento de cinco nuevas personas como funcionarias de carrera para el Cuerpo de Tramitación Procesal y Administrativa en Andalucía. Estas personas formaban parte de una lista complementaria tras haber superado las oposiciones convocadas en 2022. Para evitar que se vean perjudicadas por haber sido nombradas más tarde que sus compañeros de otras regiones, se les reconoce legalmente la antigüedad desde el 9 de febrero de 2026. Los interesados aparecen listados con su nombre y nota final en el anexo del documento.",
+    "resumen_tweet": "Nombramiento de 5 funcionarios de carrera en el Cuerpo de Tramitación Procesal en Andalucía. El @justiciagob reconoce antigüedad retroactiva desde febrero de 2026 para asegurar la equidad en el escalafón. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Se otorga retroactividad a los nombramientos para equiparar la antigüedad de estos funcionarios con los de otros territorios.",
+      "El listado de personas beneficiarias es totalmente público y detallado con sus calificaciones.",
+      "Se especifica el origen normativo y la orden de convocatoria inicial de 2022 que rige el proceso."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Las 5 personas nombradas (acceden a la condición de funcionario de carrera con estabilidad laboral)",
+        "Opositores de la lista complementaria (recuperan antigüedad mediante la retroactividad establecida)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos en este acto administrativo reglado de nombramiento."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos de personal funcionario",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del nombramiento y el cuerpo al que acceden está perfectamente definido desde el título y el primer párrafo.",
+        "quote": "Nombrar personas funcionarias de carrera del Cuerpo de Tramitación Procesal y Administrativa del ámbito territorial de Andalucía"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión la fecha de efectos administrativos y los plazos de los recursos posibles.",
+        "quote": "Este nombramiento tendrá efectos retroactivos en relación con su integración en el escalafón general a fecha de 9 de febrero de 2026"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios están plenamente identificados en el anexo con nombres, apellidos, DNI parcial y nota obtenida."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican claramente las vías de impugnación, los órganos competentes y los plazos legales."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se otorga retroactividad a los nombramientos para equiparar la antigüedad de estos funcionarios con los de otros territorios.",
+        "quote": "Este nombramiento tendrá efectos retroactivos en relación con su integración en el escalafón general a fecha de 9 de febrero de 2026"
+      },
+      {
+        "finding": "El listado de personas beneficiarias es totalmente público y detallado con sus calificaciones.",
+        "quote": "Nombrar personas funcionarias de carrera del Cuerpo de Tramitación Procesal y Administrativa del ámbito territorial de Andalucía, a las personas opositoras que se relacionan en el anexo I"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
