@@ -1,0 +1,78 @@
+{
+  "boe_id": "BOE-A-2026-26255",
+  "title": "Orden TED/1358/2026, de 26 de noviembre, por la que se establecen, en el marco del Sistema Nacional de Obligaciones de Eficiencia Energética y para el año 2027, el objetivo de ahorro energético, la tasa de ahorro energético, el valor de la equivalencia financiera y la aportación mínima al Fondo Nacional de Eficiencia Energética.",
+  "timestamp": "2026-12-16T05:50:53.593Z",
+  "publicationDate": "2026-12-15",
+  "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden TED/1358/2026 destaca por su elevado nivel de precisión técnica y procedimental. Cumple rigurosamente con la transposición de la Directiva (UE) 2023/1791, estableciendo un marco matemático claro para que las empresas energéticas calculen sus cuotas de ahorro. No obstante, la disposición revela fallos de gestión en años previos al incluir correcciones de errores de las órdenes de 2024, 2025 y 2026, lo que indica una falta de depuración inicial en el censo de sujetos obligados. Aunque la trazabilidad financiera es excelente, las proyecciones para 2028-2029 se califican explícitamente como 'no vinculantes', lo que reduce la seguridad jurídica a largo plazo para las inversiones en eficiencia energética.",
+    "resumen_ciudadano": "Esta norma establece cuánto deben ahorrar en energía las empresas que venden gas, electricidad o carburantes durante el año 2027. Para cumplir con los objetivos europeos de lucha contra el cambio climático, estas empresas tienen dos opciones: pagar una cantidad de dinero al Fondo Nacional de Eficiencia Energética (que financia proyectos de ahorro) o presentar 'Certificados de Ahorro Energético' (CAE) que demuestren que han realizado inversiones reales para reducir el consumo. La orden detalla exactamente cuánto dinero vale cada unidad de energía ahorrada (unos 200.343 euros por cada Gigavatio hora) y fija plazos trimestrales para los pagos.",
+    "resumen_tweet": "Nueva regulación de ahorro energético para 2027: el @mitecogob fija el objetivo en 850 ktep. Las energéticas pagarán 200.343€ por GWh no ahorrado o usarán certificados de eficiencia. Se corrigen errores de censos anteriores. #BOE #Transparencia #Energía",
+    "banderas_rojas": [
+      "Se detectan errores persistentes en la identificación de empresas obligadas en años anteriores (2024 a 2026), lo que requiere rectificaciones de oficio.",
+      "Establecimiento de un porcentaje mínimo (5%) de contribución económica obligatoria que no puede sustituirse por certificados de ahorro.",
+      "Inclusión de previsiones para 2028 y 2029 que carecen de valor jurídico vinculante, limitando la planificación empresarial."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Empresas de servicios energéticos que gestionen Certificados de Ahorro Energético (CAE)",
+        "Solarpack Energy, SL (por corrección de ingresos indebidos)",
+        "El medio ambiente (por el incremento del objetivo de ahorro acumulado en un 44%)"
+      ],
+      "perdedores": [
+        "Comercializadoras de gas y electricidad con grandes volúmenes de ventas (asumen mayor coste financiero)",
+        "Operadores de productos petrolíferos al por mayor",
+        "Supra Energía, SL (se le rectifica una cuota de ahorro que era erróneamente de cero)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Regulación Sectorial Energética",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con total claridad el propósito (cumplimiento de la Directiva UE), el alcance (sujetos del sector energético) y las fórmulas de cálculo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican calendarios de pago trimestrales exactos y el procedimiento de cálculo mediante fórmulas matemáticas explícitas.",
+        "quote": "debiendo efectuarse los pagos correspondientes a los tres primeros trimestres del año en curso no más tarde del 30 de abril, del 31 de julio y del 31 de octubre"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se asigna un valor económico concreto a la obligación financiera (equivalencia financiera) y se detalla el destino de los fondos.",
+        "quote": "equivalencia financiera de 2,33 millones de euros por ktep ahorrado (2,33 M€/ktep), lo que equivale a 200.343,94 euros por GWh ahorrado"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se identifica al organismo supervisor y el régimen sancionador, pero la admisión de errores en censos previos y la naturaleza no vinculante de las previsiones futuras restan robustez al control.",
+        "quote": "estarán sujetos a las actuaciones de supervisión y comprobación por parte de la Dirección General de Planificación y Coordinación Energética"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detectan errores persistentes en la identificación de empresas obligadas en años anteriores (2024 a 2026), lo que requiere rectificaciones de oficio.",
+        "quote": "mediante esta orden se procede a corregir la consideración de determinadas empresas como sujetos obligados en los ejercicios 2024, 2025 y 2026"
+      },
+      {
+        "finding": "Establecimiento de un porcentaje mínimo (5%) de contribución económica obligatoria que no puede sustituirse por certificados de ahorro.",
+        "quote": "habiendo satisfecho, en todo caso, mediante aportaciones económicas al FNEE al menos un 5 % de dicha obligación"
+      },
+      {
+        "finding": "Inclusión de previsiones para 2028 y 2029 que carecen de valor jurídico vinculante, limitando la planificación empresarial.",
+        "quote": "siendo por tanto informativos y no vinculantes los datos recogidos en el párrafo anterior"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
