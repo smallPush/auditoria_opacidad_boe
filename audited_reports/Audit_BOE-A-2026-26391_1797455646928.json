@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-26391",
+  "title": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de La Vila Joiosa/Villajoyosa (Alicante), Organismo Autónomo Local Parra Conca, referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-16T21:14:06.928Z",
+  "publicationDate": "2026-12-16",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución del Ayuntamiento de La Vila Joiosa cumple con los estándares administrativos para el anuncio de ofertas de empleo público. Se trata de una convocatoria para personal laboral fijo (cuidadores) bajo la modalidad de concurso-oposición. El texto es breve y actúa principalmente como un aviso legal que activa el plazo de solicitudes, remitiendo a los interesados al Boletín Oficial de la Provincia (BOP) para consultar el contenido detallado de las bases. Aunque es un procedimiento transparente, la fragmentación de la información (bases en el BOP y anuncio en el BOE) obliga al ciudadano a realizar una búsqueda adicional para conocer los requisitos específicos de méritos y el temario del examen.",
+    "resumen_ciudadano": "El Ayuntamiento de La Vila Joiosa (Alicante) ha convocado un proceso de selección para contratar de forma fija a dos cuidadores o cuidadoras. El sistema de selección será de concurso-oposición, lo que significa que se valorarán tanto los méritos (experiencia, formación) como el resultado de un examen. Las personas interesadas disponen de 20 días hábiles, a contar desde el día siguiente a la publicación en el BOE, para presentar sus instancias. Las reglas detalladas del proceso (bases) se encuentran publicadas en el Boletín Oficial de la Provincia de Alicante del 4 de diciembre de 2026.",
+    "resumen_tweet": "La Vila Joiosa convoca 2 plazas de Cuidador/a (personal laboral fijo) mediante concurso-oposición. 20 días hábiles para solicitudes tras la publicación hoy en el BOE. Bases en el BOP de Alicante. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se especifica con precisión el número de plazas y la categoría profesional del puesto convocado.",
+      "Se remite correctamente a la publicación previa de las bases detalladas para garantizar el acceso a toda la normativa del proceso."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personas con experiencia en cuidados que busquen empleo público fijo en la provincia de Alicante."
+      ],
+      "perdedores": [
+        "Candidatos que no realicen el seguimiento del Boletín de la Provincia, ya que el BOE no detalla los requisitos técnicos ni el temario."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es inequívoco: anunciar la convocatoria de empleo para una categoría específica."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con exactitud el plazo temporal (20 días hábiles) y el evento que inicia el cómputo del tiempo.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica la cantidad de plazas y el sistema de acceso, vinculando la información técnica a un documento externo accesible.",
+        "quote": "Dos plazas de Cuidador/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establece cómo y dónde se publicarán las futuras resoluciones y actos derivados de la convocatoria.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se especifica con precisión el número de plazas y la categoría profesional del puesto convocado.",
+        "quote": "Dos plazas de Cuidador/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre."
+      },
+      {
+        "finding": "Se remite correctamente a la publicación previa de las bases detalladas para garantizar el acceso a toda la normativa del proceso.",
+        "quote": "En el «Boletín Oficial de la Provincia de Alicante» número 232, de 4 de diciembre de 2026, se han publicado las bases"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
