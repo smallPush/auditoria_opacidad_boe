@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26373",
+  "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+  "timestamp": "2026-12-16T20:52:14.503Z",
+  "publicationDate": "2026-12-16",
+  "department": "Jefatura del Estado",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "El Real Decreto-ley 46/2026 actúa como un mecanismo de salvaguarda ante la parálisis presupuestaria para el ejercicio 2027. Al no haberse aprobado los Presupuestos Generales del Estado, el Gobierno utiliza esta vía excepcional para cumplir con el mandato legal de revalorizar las pensiones según el IPC y garantizar la sostenibilidad del sistema. La norma destaca por su precisión técnica al definir el incremento (3,5%) y la necesidad de un suplemento de crédito de más de mil millones de euros para compensar las reducciones de cotización (Pacto de Toledo), cuyo coste ha superado las previsiones iniciales por el aumento de la afiliación. Sin embargo, el uso recurrente del decreto-ley en situaciones de prórroga presupuestaria, aunque avalado por el Consejo de Estado, hurta el debate parlamentario ordinario sobre la política de gasto social.",
+    "resumen_ciudadano": "Este decreto asegura que las pensiones públicas suban un 3,5% a partir del 1 de enero de 2027, compensando la subida de precios (IPC). También actualiza las bases de cotización para trabajadores y autónomos, y concede un crédito extraordinario de 1.015 millones de euros para cubrir bonificaciones en las cuotas de la Seguridad Social que el presupuesto prorrogado de 2023 ya no alcanzaba a financiar. Afecta principalmente a más de 10 millones de pensionistas y a la población activa que cotiza al sistema.",
+    "resumen_tweet": "El Gobierno aprueba el RDL 46/2026 para subir las pensiones un 3,5% en 2027 ante la falta de presupuestos. Se garantiza el poder adquisitivo de 10M de pensionistas y se inyectan 1.015M€ para financiar reducciones de cotización. #BOE #Pensiones #Transparencia",
+    "banderas_rojas": [
+      "Se establece una subida fija del 3,5% para las pensiones basada en la inflación media interanual.",
+      "Existe un desfase financiero de más de 1.000 millones de euros en la financiación de las reducciones de cotización debido a la prórroga de presupuestos antiguos.",
+      "La norma afecta a una masa social crítica de más de diez millones de ciudadanos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Pensionistas (más de 10 millones de personas)",
+        "Beneficiarios de pensiones no contributivas y de orfandad",
+        "Trabajadores autónomos (por la clarificación de tramos de cotización para 2027)"
+      ],
+      "perdedores": [
+        "Estado (por el incremento de gasto de 1.015,17 M€ adicionales)",
+        "Contribuyentes de rentas altas (por la actualización al alza de la base máxima de cotización)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Real Decreto-ley (Social / Seguridad Social)",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto es explícito en cuanto a porcentajes de subida, sujetos afectados y el marco legal que obliga a la revalorización anual."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los plazos de vigencia y la responsabilidad del Ministerio para desarrollar las normas de ejecución.",
+        "quote": "entrada en vigor el día de su publicación en el «Boletín Oficial del Estado», con efectos económicos desde el día 1 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se cuantifica con precisión el importe del suplemento de crédito necesario para equilibrar las cuentas de la Seguridad Social.",
+        "quote": "la aportación del Pacto de Toledo en concepto de reducciones debe completarse con un crédito de 1.015,17 millones de euros adicionales."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Aunque se basa en indicadores objetivos como el IPC y las recomendaciones del Pacto de Toledo, no detalla mecanismos de control específicos adicionales a los presupuestarios ordinarios.",
+        "quote": "En cumplimiento de esta recomendación, la disposición adicional trigésima segunda del texto refundido de la Ley General de la Seguridad Social dispone que la Ley de Presupuestos Generales del Estado contemplará anualmente una transferencia"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Existe un desfase financiero de más de 1.000 millones de euros en la financiación de las reducciones de cotización debido a la prórroga de presupuestos antiguos.",
+        "quote": "la aportación del Pacto de Toledo en concepto de reducciones debe completarse con un crédito de 1.015,17 millones de euros adicionales."
+      },
+      {
+        "finding": "La norma afecta a una masa social crítica de más de diez millones de ciudadanos.",
+        "quote": "No hay duda del interés general que el mantenimiento del poder adquisitivo de las pensiones comporta, ya que afecta a más de diez millones de personas pensionistas"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
