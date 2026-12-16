@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26392",
+  "title": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Peníscola/Peñíscola (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-16T21:05:14.879Z",
+  "publicationDate": "2026-12-16",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un anuncio administrativo estándar para la provisión de plazas de seguridad ciudadana en el ámbito local. Se observa una limitación temporal significativa: el plazo de presentación de instancias es de tan solo diez días hábiles, un periodo considerablemente más breve que los veinte días habituales en la Administración General del Estado, lo que podría dificultar la concurrencia de aspirantes externos. El texto es transparente en cuanto a la remisión a boletines previos para obtener las bases completas (BOP de Castellón y DOGV), aunque obliga al ciudadano a realizar una búsqueda adicional para conocer los requisitos de titulación y las fases del proceso.",
+    "resumen_ciudadano": "El Ayuntamiento de Peñíscola (Castellón) ha convocado un total de 9 plazas para su cuerpo de Policía Local. El reparto incluye 4 plazas de Agente por turno libre (oposición), 3 plazas de Agente para movilidad de otros municipios (concurso) y 2 plazas de Oficial para promoción interna (concurso-oposición). El plazo para presentar la documentación es de 10 días hábiles contados a partir del 17 de diciembre de 2026. Los detalles técnicos y requisitos específicos se encuentran publicados en el Boletín Oficial de la Provincia de Castellón del 22 de octubre de 2026.",
+    "resumen_tweet": "Peñíscola abre convocatoria para 9 plazas de Policía Local: 4 libres, 3 de movilidad y 2 de promoción interna. ¡Atención! Solo hay 10 días hábiles para solicitar tras la publicación en el BOE. #BOE #Transparencia #Oposiciones #Peñíscola",
+    "banderas_rojas": [
+      "Plazo de solicitud inusualmente corto (10 días hábiles) en comparación con otros procesos selectivos públicos.",
+      "Distribución mixta de plazas que combina acceso libre con mecanismos de movilidad y promoción interna.",
+      "Remisión a fuentes provinciales y autonómicas para el acceso a las bases detalladas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aspirantes a policía local en Castellón",
+        "Agentes en activo que buscan movilidad",
+        "Agentes actuales del Ayuntamiento de Peñíscola con opción a promocionar a Oficial"
+      ],
+      "perdedores": [
+        "Opositores externos que no dispongan de la información de las bases previas de forma rápida debido al corto plazo de 10 días."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es claro, especificando el número de plazas, la escala, la subescala y el sistema de selección para cada categoría."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de inicio y la duración del periodo de inscripción, así como la autoridad responsable.",
+        "quote": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se cuantifica el número exacto de plazas por categoría y se indica dónde encontrar los requisitos específicos."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establece el canal de comunicación para anuncios futuros y se remite a las bases para los criterios de decisión.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Plazo de solicitud inusualmente corto (10 días hábiles) en comparación con otros procesos selectivos públicos.",
+        "quote": "El plazo de presentación de solicitudes será de diez días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "finding": "Remisión a fuentes provinciales y autonómicas para el acceso a las bases detalladas.",
+        "quote": "En el «Boletín Oficial de la Provincia de Castellón» número 128, de 22 de octubre de 2026, se han publicado las bases"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
