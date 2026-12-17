@@ -1,0 +1,61 @@
+{
+  "boe_id": "BOE-A-2026-26419",
+  "title": "Resolución de 11 de diciembre de 2026, de la Dirección General de Aviación Civil, por la que se publican las decisiones n.º 26/188 y n.º 26/189 de la Comisión Ampliada de la Organización Europea para la Seguridad de la Navegación Aérea («Eurocontrol»), por las que, respectivamente, se determinan las tarifas unitarias por el uso de la red de ayudas a la navegación aérea, y por la que se modifica el tipo de interés por mora en el pago de dichas tarifas, ambas para el periodo de aplicación que comienza el 1 de enero de 2027.",
+  "timestamp": "2026-12-17T17:44:05.294Z",
+  "publicationDate": "2026-12-17",
+  "department": "Ministerio de Transportes y Movilidad Sostenible",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución se limita a cumplir un trámite de publicidad de decisiones tomadas en un organismo internacional (Eurocontrol), lo cual es positivo para la transparencia de resultados pero insuficiente para la transparencia de procesos. Aunque el texto es claro en cuanto a las cifras finales (tarifas y tipo de interés), la metodología técnica subyacente para el cálculo de estas cantidades no se detalla en el documento, remitiendo a normativas europeas y acuerdos multilaterales previos. Se observa una clara distinción entre zonas geográficas (España continental vs. Canarias), pero no se justifica la disparidad de precios entre ellas en este texto concreto. La fijación de un interés de demora del 12,41% es una medida de control financiero estricta para garantizar la liquidez del sistema.",
+    "resumen_ciudadano": "Esta resolución publica las tarifas oficiales que las compañías aéreas y usuarios del espacio aéreo deberán pagar a partir del 1 de enero de 2027 por utilizar las ayudas a la navegación aérea (tasas de ruta) gestionadas por Eurocontrol. Además de establecer cuánto cuesta volar sobre cada país (por ejemplo, 68,46 euros en la España continental), el documento fija un interés del 12,41% anual para aquellos que paguen estas tasas fuera de plazo. Es un documento de carácter técnico y económico que afecta principalmente al sector aeronáutico.",
+    "resumen_tweet": "Nuevas tasas aéreas para 2027: El #BOE publica las tarifas de Eurocontrol. El uso de ruta en España continental costará 68,46€ y en Canarias 51,29€. El interés por demora en el pago se fija en un 12,41%. #Transparencia #Opacidad",
+    "banderas_rojas": [
+      "Diferenciación tarifaria en España: El coste por unidad de servicio es significativamente menor en Canarias (51,29€) que en la península (68,46€).",
+      "Elevado interés por mora: Se establece un recargo por impago o pago tardío que supera el 12% anual.",
+      "Base legal internacional: La normativa española se supedita a acuerdos tomados en Bruselas por la Comisión Ampliada de Eurocontrol."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Eurocontrol (asegura el flujo de ingresos para la gestión del tráfico aéreo)",
+        "Gestores de navegación aérea de los Estados miembros (recuperación de costes)"
+      ],
+      "perdedores": [
+        "Compañías aéreas (que deben asumir los costes de las tarifas de ruta)",
+        "Pasajeros (potencial repercusión de los costes en el precio del billete)",
+        "Empresas deudoras (penalizadas con un interés de demora del 12,41%)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Transportes",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la norma es explícito: publicar las tarifas y los intereses por demora para el ejercicio 2027, utilizando tablas claras y lenguaje directo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica con precisión la fecha de entrada en vigor y los responsables de la decisión.",
+        "quote": "Se aprueban las tarifas unitarias adjuntas a la presente Decisión, que entrarán en vigor el 1 de enero de 2027."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Las tarifas por unidad están claramente identificadas en la tabla anexa para cada país, permitiendo conocer el coste directo por uso, aunque no el volumen total de recaudación esperado."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se identifica el órgano que propone y el que adopta la decisión (Eurocontrol), pero no se detallan mecanismos de impugnación o revisión ciudadana sobre el cálculo de las tarifas."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
