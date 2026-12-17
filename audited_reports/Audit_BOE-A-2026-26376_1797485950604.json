@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-26376",
+  "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se nombra Notario Archivero de Protocolos del Distrito Notarial de Marbella, al notario con residencia en dicha localidad don Jesús María Sanza Amurrio.",
+  "timestamp": "2026-12-17T05:39:10.604Z",
+  "publicationDate": "2026-12-16",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución es un acto administrativo de nombramiento técnico-profesional de carácter ordinario. Cumple con la legalidad vigente al citar el Reglamento Notarial y las competencias de la Dirección General. La transparencia es adecuada en cuanto al resultado (quién ocupa el cargo), pero como es habitual en estos nombramientos, no se detalla si hubo otros candidatos o los méritos específicos evaluados, limitándose a aplicar la normativa de vacantes por residencia.",
+    "resumen_ciudadano": "Se ha nombrado a don Jesús María Sanza Amurrio como nuevo Notario Archivero de Protocolos para el Distrito de Marbella (Málaga). Este cargo es responsable de la custodia y gestión de las escrituras y documentos notariales antiguos de la zona. El nombramiento se produce tras quedar la plaza vacante y siguiendo el Reglamento Notarial, que suele asignar esta función a un notario de la misma localidad.",
+    "resumen_tweet": "Nombramiento en el @boegob: Jesús María Sanza Amurrio es el nuevo Notario Archivero de Protocolos de Marbella. Se encargará de la custodia de los documentos notariales del distrito. #BOE #Transparencia #Marbella",
+    "banderas_rojas": [
+      "Identificación clara del cargo y del destinatario del nombramiento.",
+      "Fundamentación legal basada en el Reglamento Notarial vigente."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Jesús María Sanza Amurrio (obtiene el cargo de Notario Archivero)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, al tratarse de una provisión de cargo por residencia técnica."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es inequívoco: cubrir una vacante específica en una ubicación determinada con una persona identificada.",
+        "quote": "nombrar para desempeñar el mencionado cargo de Notario Archivero de Protocolos del Distrito Notarial de Marbella"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "La autoridad que resuelve y la persona que debe asumir la función están plenamente identificadas, así como el marco temporal de la resolución.",
+        "quote": "Esta Dirección General ha acordado, en uso de las facultades atribuidas por el artículo 7.1.h) del Real Decreto 204/2024"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica al destinatario único y los requisitos de residencia necesarios para el cargo.",
+        "quote": "don Jesús María Sanza Amurrio, notario con residencia en dicha localidad"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se cita la base legal del nombramiento, aunque no se detalla el proceso de selección o si existieron otros aspirantes, algo común en la gestión de archivos notariales.",
+        "quote": "en vista de lo dispuesto en el artículo 294 del vigente Reglamento Notarial"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Fundamentación legal basada en el Reglamento Notarial vigente.",
+        "quote": "en vista de lo dispuesto en el artículo 294 del vigente Reglamento Notarial"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
