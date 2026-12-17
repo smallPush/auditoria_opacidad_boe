@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26435",
+  "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Albacete, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-17T17:55:00.926Z",
+  "publicationDate": "2026-12-17",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento es una resolución estándar de convocatoria de empleo público por el sistema de concurso. La disposición cumple su función administrativa de anunciar la apertura del plazo de solicitudes, pero es externa en cuanto a su contenido normativo, remitiendo íntegramente las reglas del proceso (baremo, requisitos específicos, tribunal) al Boletín Oficial de la Provincia (BOP) de Albacete. Esto obliga al ciudadano a realizar una búsqueda adicional fuera del BOE para conocer las condiciones reales del puesto y del proceso selectivo. La clasificación de las plazas bajo la etiqueta dual 'Administración General/Especial' puede resultar confusa sin consultar las bases completas.",
+    "resumen_ciudadano": "El Ayuntamiento de Albacete convoca dos plazas de Asesor/a Jurídico/a para el Centro de la Mujer. El proceso de selección se realizará mediante el sistema de concurso (valoración de méritos). Los interesados disponen de 15 días hábiles para presentar sus solicitudes, empezando el día siguiente a la publicación de este anuncio en el BOE. Los detalles específicos sobre los requisitos y la forma de puntuación se encuentran en el Boletín Oficial de la Provincia de Albacete número 144, de fecha 11 de diciembre de 2026.",
+    "resumen_tweet": "El Ayuntamiento de Albacete abre convocatoria para 2 plazas de Asesor/a Jurídico/a del Centro de la Mujer. Sistema de concurso. Plazo de 15 días hábiles para solicitudes tras publicación en el BOE. #BOE #Albacete #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Remisión externa de las bases: El texto no incluye los requisitos de los aspirantes ni los méritos a valorar, delegando esta información al Boletín Provincial.",
+      "Indeterminación de la escala: Se menciona que los puestos pertenecen a la escala de Administración General/Especial simultáneamente, lo cual es una ambigüedad técnica."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Profesionales del Derecho (técnicos superiores) interesados en trabajar en el ámbito de igualdad en Albacete.",
+        "El Centro de la Mujer de Albacete, que verá reforzada su asesoría jurídica."
+      ],
+      "perdedores": [
+        "Opositores de otras escalas que no cumplan los requisitos específicos detallados en las bases del BOP.",
+        "Ciudadanos que busquen información completa exclusivamente en el BOE sin acceder al BOP."
+      ]
+    },
+    "comunidad_autonoma": "Castilla-La Mancha",
+    "tipologia": "Selección de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución (convocar plazas) y la identificación de las mismas es explícito y comprensible."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente el plazo de presentación de solicitudes y el momento de inicio del cómputo.",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el número y nombre de los puestos, pero no se especifican los requisitos ni la dotación económica en este extracto, remitiendo a las bases.",
+        "quote": "Dos puestos de Asesor/a Jurídico/a del Centro de la Mujer, pertenecientes a la escala de Administración General/Especial"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece un mecanismo de publicidad para futuros anuncios, aunque depende de lo que digan las bases externas.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Remisión externa de las bases: El texto no incluye los requisitos de los aspirantes ni los méritos a valorar, delegando esta información al Boletín Provincial.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer por concurso"
+      },
+      {
+        "finding": "Indeterminación de la escala: Se menciona que los puestos pertenecen a la escala de Administración General/Especial simultáneamente, lo cual es una ambigüedad técnica.",
+        "quote": "pertenecientes a la escala de Administración General/Especial, subescala Técnica y clase Superior."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
