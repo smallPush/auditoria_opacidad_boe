@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-26425",
+  "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación del notario de La Ramallosa-Nigran don Manuel Landeiro Aller.",
+  "timestamp": "2026-12-18T05:03:51.560Z",
+  "publicationDate": "2026-12-17",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de un acto administrativo reglado y transparente que resuelve la jubilación forzosa de un fedatario público por haber alcanzado la edad máxima legal establecida, incluyendo la prórroga previamente concedida. El documento cita con precisión la normativa habilitante y los datos personales del afectado, así como la fecha exacta del cese de funciones.",
+    "resumen_ciudadano": "La Dirección General de Seguridad Jurídica y Fe Pública ha formalizado la jubilación del notario Manuel Landeiro Aller, con plaza en La Ramallosa-Nigrán. La jubilación es obligatoria al cumplir el profesional 72 años de edad, tras haber agotado la prórroga de permanencia en el servicio activo permitida por la ley. Su cese efectivo será el 16 de enero de 2027.",
+    "resumen_tweet": "Publicada la jubilación del notario Manuel Landeiro Aller (La Ramallosa-Nigrán) al cumplir la edad legal de 72 años. Cese efectivo el 16 de enero de 2027. #BOE #Transparencia #Notaría",
+    "banderas_rojas": [
+      "Identificación clara del sujeto y la plaza afectada por la resolución administrativa.",
+      "Determinación exacta de la fecha de efectos del cese laboral del notario."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Potenciales aspirantes a la plaza de notaría que quedará vacante en La Ramallosa-Nigrán."
+      ],
+      "perdedores": [
+        "El notario jubilado, que cesa en sus funciones de forma obligatoria por imperativo legal."
+      ]
+    },
+    "comunidad_autonoma": "Galicia",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define sin ambigüedad el objeto de la resolución y las razones legales de la misma."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica con total precisión el momento en que la medida surte efectos jurídicos.",
+        "quote": "debiendo producirse el cese efectivo en el cargo el día 16 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica al destinatario único de la medida y la base legal que justifica la acción administrativa.",
+        "quote": "notario de La Ramallosa-Nigran don Manuel Landeiro Aller, del cual resulta que el día 16 de enero de 2027 cumple los 72 años de edad"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La decisión se basa en criterios objetivos (edad) y normativos explícitos, permitiendo su fiscalización.",
+        "quote": "En cumplimiento de lo dispuesto en el apartado 1 del artículo primero de la Ley 29/1983, de 12 de diciembre"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara del sujeto y la plaza afectada por la resolución administrativa.",
+        "quote": "visto el expediente personal del notario de La Ramallosa-Nigran don Manuel Landeiro Aller"
+      },
+      {
+        "finding": "Determinación exacta de la fecha de efectos del cese laboral del notario.",
+        "quote": "debiendo producirse el cese efectivo en el cargo el día 16 de enero de 2027"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
