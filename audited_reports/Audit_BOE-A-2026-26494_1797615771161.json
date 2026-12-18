@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-26494",
+  "title": "Resolución de 4 de diciembre de 2026, de la Universitat Politècnica de València, por la que se nombran Catedráticas y Catedráticos de Universidad.",
+  "timestamp": "2026-12-18T17:42:51.161Z",
+  "publicationDate": "2026-12-18",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto administrativo estándar de nombramiento de personal docente tras un proceso selectivo. La transparencia es alta en cuanto a la identificación de los beneficiarios y la base legal (LOSU). No obstante, como es habitual en estas publicaciones, no se incluye información sobre la baremación obtenida por los candidatos ni sobre el coste salarial asociado a las plazas, aunque estos últimos están regulados por las tablas salariales públicas del personal docente e investigador.",
+    "resumen_ciudadano": "La Universitat Politècnica de València (UPV) ha nombrado oficialmente a dos nuevos catedráticos de universidad: Juan Francisco Blanes Noguera (Informática) y José Luis Díez Ruano (Ingeniería de Sistemas). Estos nombramientos son el resultado de concursos de acceso convocados en julio de 2026. La resolución detalla los departamentos a los que se adscriben y explica los recursos legales que pueden interponer otras personas si consideran que el proceso no fue correcto.",
+    "resumen_tweet": "La Universitat Politècnica de València nombra a dos nuevos catedráticos en las áreas de informática y sistemas tras los concursos de acceso de 2026. Se especifican plazas y vías de recurso. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Nombramiento específico de dos plazas de catedrático con sus respectivos códigos de plaza y áreas de conocimiento.",
+      "Referencia a la convocatoria previa que dio origen a estos nombramientos.",
+      "Identificación de la autoridad responsable y la base legal aplicada."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Juan Francisco Blanes Noguera",
+        "José Luis Díez Ruano",
+        "Universitat Politècnica de València (por la consolidación de su cuerpo docente)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, aunque otros candidatos no seleccionados en el concurso 013/26 y 031/26 podrían considerarse como tales."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto es claro sobre quién es nombrado, para qué puesto y en qué departamento, sin ambigüedades."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica al Rector como responsable y se hace referencia al procedimiento previo y a los plazos de interposición de recursos.",
+        "quote": "podrá interponerse recurso contencioso-administrativo ante la Sección de lo Contencioso-Administrativo del Tribunal de Instancia de Valencia, en el plazo de dos meses"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifican los destinatarios con nombre y DNI parcial, además de los códigos específicos de las plazas (8139 y 8144).",
+        "quote": "Concurso núm. 013/26 (Plaza Cód.: 8139); se nombra a don/doña Juan Francisco Blanes Noguera"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El documento especifica los fundamentos de derecho y las vías de revisión judicial o administrativa disponibles.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse recurso contencioso-administrativo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Referencia a la convocatoria previa que dio origen a estos nombramientos.",
+        "quote": "concursos de acceso a plazas de cuerpos docentes universitarios, convocados por Resolución de esta Universitat, de fecha 13 de julio de 2026"
+      },
+      {
+        "finding": "Identificación de la autoridad responsable y la base legal aplicada.",
+        "quote": "Este Rectorado, en uso de las atribuciones conferidas por el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
