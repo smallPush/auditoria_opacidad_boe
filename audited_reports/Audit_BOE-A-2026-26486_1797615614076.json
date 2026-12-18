@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2026-26486",
+  "title": "Resolución de 11 de diciembre de 2026, conjunta de las Subsecretarías de Trabajo y Economía Social y de Inclusión, Seguridad Social y Migraciones, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 24 de junio de 2026, en la Consejería de Trabajo, Migraciones y Seguridad Social en Argentina.",
+  "timestamp": "2026-12-18T17:40:14.076Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de Trabajo y Economía Social",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución oficializa el nombramiento de un alto cargo en el exterior mediante el sistema de 'libre designación', un mecanismo legal pero discrecional que a menudo carece de una exposición pública detallada sobre por qué el candidato seleccionado es superior a otros aspirantes. Aunque se menciona la intervención de una 'Comisión Paritaria' y la valoración de idoneidad, no se publican los criterios específicos de puntuación ni el currículum comparativo. La transparencia es alta en cuanto a la remuneración técnica (complemento de destino y específico) y la identidad del adjudicatario, pero opaca en la motivación cualitativa de la elección.",
+    "resumen_ciudadano": "El Ministerio de Trabajo y el de Seguridad Social han nombrado a Ricardo Morón Prieto como nuevo Consejero de Trabajo en la Embajada de España en Argentina (Buenos Aires). Este puesto ha sido asignado por el sistema de libre designación (elección directa entre candidatos que cumplen los requisitos). El texto detalla que el nuevo consejero proviene de la Universidad Autónoma de Madrid y percibirá un complemento específico anual de más de 24.500 euros, además de los beneficios correspondientes a un nivel 28 de la administración pública.",
+    "resumen_tweet": "Nombramiento en el #BOE: Ricardo Morón Prieto, nuevo Consejero de Trabajo en Argentina. Puesto de libre designación con nivel 28 y 24.549€ de complemento específico. Discrecionalidad técnica bajo control administrativo. #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se identifica con precisión el coste directo del puesto en cuanto a complementos específicos.",
+      "El nombramiento es discrecional, basado en la 'idoneidad' apreciada por los órganos convocantes.",
+      "El adjudicatario procede del ámbito académico (Cuerpo de Profesores Titulares de Universidad)."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Ricardo Morón Prieto (adjudicatario del puesto nivel 28 en el extranjero)",
+        "Ministerio de Trabajo y Economía Social (cubre la plaza vacante)"
+      ],
+      "perdedores": [
+        "Otros candidatos no seleccionados (cuyos méritos no se hacen públicos comparativamente)",
+        "Ciudadanía (por la falta de desglose de la 'idoneidad' en sistemas de libre designación)"
+      ]
+    },
+    "comunidad_autonoma": "Nacional / Exterior",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es claro: resolver una convocatoria de trabajo específica y publicar el nombre del adjudicatario.",
+        "quote": "se anunció convocatoria pública para la provisión de puesto de trabajo, por el sistema de libre designación, en la Consejería de Trabajo, Migraciones y Seguridad Social en Argentina."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican las autoridades que firman, el marco legal que permite el nombramiento y el procedimiento para la toma de posesión.",
+        "quote": "La toma de posesión del nuevo destino se realizará conforme a lo establecido en el artículo 48 del Reglamento aprobado por el Real Decreto 364/1995 antes citado."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica plenamente al beneficiario, su número de registro de personal (parcial), su procedencia y los importes económicos del puesto."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establecen los recursos posibles y plazos para impugnar la decisión, aunque no se detallan las actas de la Comisión Paritaria que motivaron la elección sobre otros candidatos.",
+        "quote": "Contra esta resolución, que pone fin a la vía administrativa, podrá interponerse recurso contencioso-administrativo en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El nombramiento es discrecional, basado en la 'idoneidad' apreciada por los órganos convocantes.",
+        "quote": "siendo idónea para el desempeño del puesto que se le asigna y ostentando la capacidad y competencia personal y profesional"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
