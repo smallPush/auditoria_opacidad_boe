@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26428",
+  "title": "Resolución 430/38486/2026, de 4 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo en los grupos profesionales M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado.",
+  "timestamp": "2026-12-18T05:08:43.340Z",
+  "publicationDate": "2026-12-17",
+  "department": "Ministerio de Defensa",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución convoca un proceso selectivo de 330 plazas para la Base Logística del Ejército de Tierra en Córdoba. Destaca el elevado número de plazas reservadas para militares de tropa y marinería (más de un 60% del total), lo que reduce significativamente las posibilidades reales del personal civil ajeno a las fuerzas armadas. Aunque el texto cumple formalmente con la legalidad, existe una fragmentación de la información: los requisitos específicos y criterios de baremación no están presentes en el texto del BOE, remitiendo al candidato a enlaces externos de ministerios, lo que dificulta la fiscalización inmediata de la igualdad de oportunidades en el acceso a la función pública.",
+    "resumen_ciudadano": "El Ministerio de Defensa convoca 330 plazas de personal laboral fijo para su nueva Base Logística en Córdoba. Las categorías incluyen técnicos superiores (M1), técnicos (E2) y auxiliares (E1) en especialidades como automoción, mantenimiento, electrónica y servicios comerciales. El proceso se realiza mediante acceso libre, aunque la mayoría de las plazas están reservadas para militares de tropa y marinería. Los interesados deben presentar su solicitud exclusivamente por internet a través del modelo 790 en un plazo de 20 días hábiles tras la publicación.",
+    "resumen_tweet": "Defensa convoca 330 plazas de personal laboral fijo para la Base Logística de Córdoba (M1, E2, E1). Solicitudes solo vía electrónica en 20 días hábiles. Alta reserva de plazas para militares. #BOE #Transparencia #Córdoba #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se convocan un total de 330 plazas distribuidas en diversas especialidades técnicas.",
+      "La inscripción electrónica es obligatoria, lo que puede suponer una barrera para ciudadanos con brecha digital.",
+      "Gran parte de las plazas no son para el 'acceso general' puro, sino que están reservadas a militares de tropa y marinería."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Militares de tropa y marinería (tienen reservadas 223 plazas de las 330 totales)",
+        "Técnicos de automoción y electromecánica en Córdoba"
+      ],
+      "perdedores": [
+        "Personal civil sin vinculación militar previa (compiten por una minoría de plazas)",
+        "Personas sin competencias digitales o acceso a firma electrónica"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Oposiciones y Concursos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la convocatoria, los grupos profesionales afectados y el destino geográfico están claramente definidos.",
+        "quote": "Convocar el proceso selectivo para ingreso, por acceso libre, como personal laboral fijo, en los grupos profesionales M1, E2 y E1, sujetos al IV Convenio colectivo único"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el procedimiento de inscripción, el modelo de formulario, los registros electrónicos válidos y el plazo de presentación.",
+        "quote": "en el plazo de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El anexo detalla con precisión el número de plazas por especialidad, grupo profesional y cupos de reserva.",
+        "quote": "Las plazas convocadas figuran relacionadas en el anexo a la presente resolución."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se indica dónde encontrar las bases, el texto no incluye los criterios de selección ni la composición del tribunal, limitando la transparencia directa en el propio BOE.",
+        "quote": "Las bases de la convocatoria se harán públicas, al menos, en la página web del Ministerio de Defensa"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "La inscripción electrónica es obligatoria, lo que puede suponer una barrera para ciudadanos con brecha digital.",
+        "quote": "La presentación de solicitudes se realizará obligatoriamente por vía electrónica, de acuerdo a lo establecido en la disposición adicional primera del Real Decreto 203/2021"
+      },
+      {
+        "finding": "Gran parte de las plazas no son para el 'acceso general' puro, sino que están reservadas a militares de tropa y marinería.",
+        "quote": "Reserva de tropa y marinería/militares de complemento/reservista especial disponibilidad"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
