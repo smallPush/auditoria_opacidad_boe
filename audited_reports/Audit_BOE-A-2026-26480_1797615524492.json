@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-26480",
+  "title": "Resolución de 9 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 22 de octubre de 2026.",
+  "timestamp": "2026-12-18T17:38:44.492Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución formaliza un nombramiento mediante el sistema de libre designación, un procedimiento legalmente permitido pero intrínsecamente discrecional que permite a la administración elegir personal de confianza para puestos técnicos de alto nivel. Aunque el texto cumple rigurosamente con la normativa de publicación (identificando a la persona, el puesto y los plazos de toma de posesión), existe una opacidad estructural respecto a los motivos de la elección. No se detallan los méritos específicos de la candidata frente a otros posibles aspirantes, limitándose a mencionar una valoración efectuada por la unidad de adscripción. Esto dificulta la auditoría ciudadana sobre la idoneidad técnica frente a la afinidad política o personal.",
+    "resumen_ciudadano": "Se nombra a Esperanza Adrados Villar como Vocal Asesora (un puesto de alto nivel, el 30) en el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes. El puesto se ha cubierto por el método de libre designación, lo que significa que la dirección la ha elegido directamente entre los candidatos que cumplían los requisitos mínimos. El documento detalla quién es la persona elegida, de dónde viene (el mismo ministerio) y los pasos legales que puede seguir cualquier persona que quiera impugnar esta decisión.",
+    "resumen_tweet": "Esperanza Adrados Villar es nombrada Vocal Asesora (Nivel 30) por libre designación en el Ministerio de la Presidencia. El proceso es legal pero discrecional: no se detallan los méritos frente a otros candidatos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "El nombramiento se basa en una valoración interna no pública de la unidad de adscripción.",
+      "Se permite la impugnación del nombramiento mediante recursos administrativos y judiciales."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Esperanza Adrados Villar"
+      ],
+      "perdedores": [
+        "Otros candidatos al puesto (no especificados)",
+        "Ciudadanía (por falta de transparencia en criterios de idoneidad)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y el puesto adjudicado están claramente identificados en el texto y su anexo.",
+        "quote": "Resolver la convocatoria de referencia según se detalla en el anexo de la presente resolución."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican los artículos del reglamento que rigen la toma de posesión y los plazos legales.",
+        "quote": "El régimen de toma de posesión del destino adjudicado será el establecido en el artículo 48"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifica plenamente a la beneficiaria y su nivel administrativo, aunque como es habitual en estos actos, no se detalla la partida presupuestaria o sueldo exacto."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se indica cómo recurrir la decisión, no se publican los criterios de selección ni la comparativa de méritos que justifican la libre designación.",
+        "quote": "una vez acreditada la observancia del procedimiento establecido en el título III, capítulo III del Real Decreto 364/1995"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El nombramiento se basa en una valoración interna no pública de la unidad de adscripción.",
+        "quote": "a propuesta del Director General de Relaciones con las Cortes como Unidad de adscripción del puesto y de acuerdo con la valoración efectuada"
+      },
+      {
+        "finding": "Se permite la impugnación del nombramiento mediante recursos administrativos y judiciales.",
+        "quote": "podrá interponer recurso contencioso-administrativo ante el Tribunal Superior de Justicia de Madrid"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
