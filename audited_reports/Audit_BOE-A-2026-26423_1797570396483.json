@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-26423",
+  "title": "Resolución de 3 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación voluntaria del notario de Cullera don Severino José Cebolla Camarena.",
+  "timestamp": "2026-12-18T05:06:36.483Z",
+  "publicationDate": "2026-12-17",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para la jubilación de un funcionario público de fe pública. La transparencia es alta en cuanto al acto administrativo y su fundamentación legal, aunque no especifica la fecha exacta de efectos de la jubilación ni el proceso inmediato para cubrir la vacante en la localidad de Cullera.",
+    "resumen_ciudadano": "Se publica oficialmente la jubilación voluntaria del notario Severino José Cebolla Camarena, quien ejercía en Cullera (Valencia), tras haberlo solicitado él mismo y cumplir con la edad legal establecida.",
+    "resumen_tweet": "Publicada la jubilación voluntaria de D. Severino José Cebolla Camarena, notario de Cullera, tras cumplir la edad legalmente establecida. Trámite administrativo ordinario de gestión de personal de fe pública. #BOE #Transparencia #Cullera",
+    "banderas_rojas": [
+      "El notario solicita la jubilación basándose en el Reglamento Notarial y la Ley 29/1983.",
+      "La jubilación se concede explícitamente por haber alcanzado la edad legal."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Severino José Cebolla Camarena (accede a su jubilación solicitada)"
+      ],
+      "perdedores": [
+        "Ciudadanos de Cullera (pérdida temporal de un notario en activo hasta que se cubra la plaza)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Recursos humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es claro y unívoco: declarar la jubilación de una persona específica en un cargo concreto.",
+        "quote": "ha acordado la jubilación voluntaria del mencionado notario, por haber cumplido la edad legalmente establecida."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica al órgano responsable (Dirección General de Seguridad Jurídica y Fe Pública) y el marco legal para la resolución.",
+        "quote": "Esta Dirección General, en uso de las facultades atribuidas por el artículo 7.1.h) del Real Decreto 204/2024, de 27 de febrero"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está plenamente identificado por nombre y plaza. No aplica presupuesto al ser un cese de actividad por jubilación."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La resolución se basa en la normativa notarial vigente y se hace pública en el BOE para conocimiento general.",
+        "quote": "al amparo del artículo 57 del Reglamento Notarial, y de conformidad con lo dispuesto en el artículo segundo de la Ley 29/1983"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El notario solicita la jubilación basándose en el Reglamento Notarial y la Ley 29/1983.",
+        "quote": "al amparo del artículo 57 del Reglamento Notarial, y de conformidad con lo dispuesto en el artículo segundo de la Ley 29/1983, de 12 de diciembre, solicita se le conceda la jubilación voluntaria."
+      },
+      {
+        "finding": "La jubilación se concede explícitamente por haber alcanzado la edad legal.",
+        "quote": "ha acordado la jubilación voluntaria del mencionado notario, por haber cumplido la edad legalmente establecida."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
