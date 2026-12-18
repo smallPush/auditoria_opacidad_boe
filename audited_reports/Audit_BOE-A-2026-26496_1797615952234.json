@@ -1,0 +1,85 @@
+{
+  "boe_id": "BOE-A-2026-26496",
+  "title": "Resolución de 4 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+  "timestamp": "2026-12-18T17:45:52.234Z",
+  "publicationDate": "2026-12-18",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento es un acto administrativo estándar de nombramiento de personal funcionario de carrera en el ámbito universitario. La transparencia es adecuada en cuanto a la identificación de los sujetos beneficiarios y la base legal (LOSU). No obstante, como es habitual en este tipo de resoluciones, no se detalla la puntuación obtenida por los candidatos ni se ofrece un enlace directo a las actas de las comisiones evaluadoras, remitiendo únicamente a las fechas de las convocatorias previas. La trazabilidad es buena para los interesados, pero limitada para un ciudadano que desee auditar el proceso de selección sin acudir a los diarios oficiales anteriores.",
+    "resumen_ciudadano": "La Universidad de Granada ha nombrado oficialmente a once nuevos Profesores Titulares tras superar estos un proceso de concurso público. La resolución identifica por nombre y apellidos a cada profesor, así como su área de especialización (como Prehistoria, Enfermería o Informática) y el departamento al que se incorporan. Estos nuevos funcionarios tienen un plazo de veinte días hábiles para tomar posesión de su plaza y comenzar a ejercer sus funciones de manera oficial.",
+    "resumen_tweet": "La Universidad de Granada nombra a 11 nuevos Profesores Titulares en diversas áreas como Prehistoria, Enfermería e Informática. Los nombrados tienen 20 días para tomar posesión. #BOE #Transparencia #Universidad #Granada",
+    "banderas_rojas": [
+      "Identificación clara de los 11 profesionales que acceden a la condición de funcionarios.",
+      "Establecimiento de un plazo concreto para la formalización del nombramiento.",
+      "Referencia a procesos selectivos previos realizados en mayo y julio de 2026."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Eva Alarcón García",
+        "Germán Arroyo Moreno",
+        "Jose Jonatan Cortés Martín",
+        "Juan Carlos De La Cruz Campos",
+        "María Paz Fernández Oliveras",
+        "Santiago Lara Morcillo",
+        "Miguel Lastra Leidinger",
+        "David López Rubiño",
+        "David Martín López",
+        "Ana María Ramos García",
+        "Pedro Ureña Gómez-Moreno"
+      ],
+      "perdedores": [
+        "Otros aspirantes no seleccionados en los concursos de acceso de mayo y julio de 2026 (no mencionados)"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto es directo y utiliza un lenguaje administrativo estándar pero comprensible. El objeto del acto (nombramientos) y los sujetos afectados están perfectamente delimitados.",
+        "quote": "nombrar Profesoras y Profesores Titulares de Universidad al profesorado relacionado en el anexo adjunto."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica claramente al responsable (el Rector) y se establece el procedimiento y plazo inmediato para que el nombramiento sea efectivo.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se detalla el destino de los recursos humanos (áreas y departamentos), aunque no se mencionan las partidas presupuestarias asociadas a las plazas, que se presuponen en la RPT de la Universidad.",
+        "quote": "ha resuelto aprobar los expedientes de los referidos concursos y, en su virtud, nombrar Profesoras y Profesores Titulares de Universidad"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque cita las bases y la ley, no incluye información sobre los recursos administrativos o judiciales que caben contra esta resolución ni menciona las puntuaciones de los baremos.",
+        "quote": "Vistas las propuestas formuladas por las comisiones nombradas para juzgar los concursos de acceso"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara de los 11 profesionales que acceden a la condición de funcionarios.",
+        "quote": "nombrar Profesoras y Profesores Titulares de Universidad al profesorado relacionado en el anexo adjunto."
+      },
+      {
+        "finding": "Establecimiento de un plazo concreto para la formalización del nombramiento.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación"
+      },
+      {
+        "finding": "Referencia a procesos selectivos previos realizados en mayo y julio de 2026.",
+        "quote": "concursos de acceso, convocados por resoluciones de esta Universidad de fecha 8 de mayo de 2026 (BOE de 14 de mayo de 2026) y 23 de julio de 2026"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
