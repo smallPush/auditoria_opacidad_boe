@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-26432",
+  "title": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Bárcena de Cicero (Cantabria), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-18T05:10:31.009Z",
+  "publicationDate": "2026-12-17",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "El documento es una resolución administrativa estándar para la convocatoria de empleo público bajo el sistema de concurso. Se limita a cumplir con el requisito legal de publicar un anuncio en el BOE para abrir el plazo de solicitudes, pero obliga al ciudadano a consultar el Boletín Oficial de Cantabria para conocer los detalles técnicos, requisitos y baremos. La transparencia es formal pero no material en este extracto, ya que la información sustantiva (las bases) está externalizada a otro boletín publicado con casi un mes de antelación respecto al BOE.",
+    "resumen_ciudadano": "El Ayuntamiento de Bárcena de Cicero (Cantabria) ha convocado una plaza de Administrativo/a mediante el sistema de concurso. Este proceso está dirigido a personal que ya forma parte de la escala de Administración General. El punto clave para los interesados es que disponen de 15 días hábiles para presentar sus solicitudes a partir del día siguiente a la publicación en el BOE. Las reglas detalladas del proceso (requisitos, méritos evaluables, etc.) no figuran en este anuncio, sino que se encuentran en el Boletín Oficial de Cantabria del 24 de noviembre de 2026.",
+    "resumen_tweet": "Bárcena de Cicero convoca una plaza de Administrativo/a por concurso. El plazo de solicitudes es de 15 días hábiles tras la publicación en el #BOE. Bases completas en el BOC de Cantabria. #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Dependencia absoluta de una fuente externa para conocer los detalles del proceso.",
+      "Plazo de presentación de solicitudes claramente definido a partir de la publicación oficial."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal administrativo cualificado que busque movilidad o consolidación en la administración local de Cantabria."
+      ],
+      "perdedores": [
+        "Candidatos potenciales que no consulten diariamente el BOE o el BOC, dado el breve plazo de 15 días hábiles."
+      ]
+    },
+    "comunidad_autonoma": "Cantabria",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito es claro y la plaza está perfectamente identificada en su categoría administrativa.",
+        "quote": "Un puesto de Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El plazo y el método de inicio del procedimiento están definidos de forma inequívoca.",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el puesto, pero no hay mención a recursos económicos ni a la ubicación exacta para presentar las solicitudes, remitiendo a las bases.",
+        "quote": "Un puesto de Administrativo/a, perteneciente a la escala de Administración General, subescala Administrativa."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se menciona la publicidad de anuncios sucesivos, pero no se especifican los mecanismos de impugnación o control en este texto.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Plazo de presentación de solicitudes claramente definido a partir de la publicación oficial.",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
