@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-26420",
+  "title": "Orden TED/1364/2026, de 27 de noviembre, por la que se desarrolla el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas en el marco de la planificación hidrológica.",
+  "timestamp": "2026-12-18T05:00:32.180Z",
+  "publicationDate": "2026-12-17",
+  "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "report": {
+    "nivel_transparencia": 83,
+    "analisis_critico": "La orden técnica analizada establece la arquitectura digital necesaria para centralizar la información sobre zonas de agua protegidas en España. El texto destaca por su sólida base jurídica y técnica, integrando directivas europeas (Marco del Agua, INSPIRE) con la legislación nacional. El objetivo es crear un 'nodo común' que permita la interoperabilidad entre cuencas hidrográficas y comunidades autónomas. No obstante, desde una perspectiva de auditoría ciudadana, existe una brecha significativa: aunque se menciona repetidamente el acceso ciudadano, el texto se centra casi exclusivamente en la arquitectura 'back-end' (intercambio entre administraciones) sin detallar cómo será la interfaz de usuario final o los mecanismos de reclamación si los datos no están actualizados. Además, se afirma que no hay nuevas cargas administrativas, lo cual resulta cuestionable dada la exigencia de adaptar estructuras informáticas preexistentes en los organismos de cuenca.",
+    "resumen_ciudadano": "Se establece la creación de un sistema de información centralizado que reunirá todos los datos sobre zonas de agua bajo protección especial en España, como áreas de baño, zonas de agua potable, humedales de importancia internacional y espacios de la Red Natura 2000. Este sistema servirá para que el Gobierno central coordine la información que envían las comunidades autónomas y los organismos de cuenca, facilitando así el cumplimiento de las obligaciones de información ante la Unión Europea y permitiendo que los ciudadanos puedan consultar estos datos geográficos de forma unificada.",
+    "resumen_tweet": "El #BOE publica el nuevo sistema de información para registros de zonas protegidas de agua. Busca centralizar datos sobre zonas de baño y humedales bajo estándares europeos de interoperabilidad. #Transparencia #MedioAmbiente #PlanificaciónHidrológica",
+    "banderas_rojas": [
+      "Se crea un 'nodo común' gestionado por el Estado para integrar la información de todas las demarcaciones hidrográficas.",
+      "Se incluyen categorías específicas de protección como aguas minerales, termales y zonas vulnerables a nitratos.",
+      "La norma obliga a las administraciones autonómicas a adaptar sus sistemas informáticos para que sean compatibles."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Dirección General del Agua (centraliza el control de los datos)",
+        "Ciudadanía (potencial mejor acceso a información ambiental)",
+        "Comisión Europea (recibirá datos más coherentes y estructurados)"
+      ],
+      "perdedores": [
+        "Organismos de cuenca con infraestructuras obsoletas (deberán adaptar sus sistemas)",
+        "Administraciones autonómicas (obligadas a reportar bajo formatos específicos del Estado)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Transparencia y Gestión del Agua",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito y el alcance de la norma están definidos con precisión en el artículo 1, vinculando claramente el objeto con el reglamento previo.",
+        "quote": "El objeto de la presente orden es desarrollar el sistema de información de los registros de zonas protegidas de las demarcaciones hidrográficas"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Identifica claramente a los responsables (Dirección General del Agua y organismos de cuenca), aunque el texto parcial no especifica plazos concretos para la adaptación.",
+        "quote": "El sistema de información será gestionado por la Dirección General del Agua como nodo común de acceso a la información"
+      },
+      {
+        "id": "resources",
+        "points": 18,
+        "reason": "Se enumeran detalladamente los tipos de zonas y fuentes de datos, pero no se detallan recursos económicos ni presupuestos para la implementación técnica.",
+        "quote": "aquellas establecidas por directivas sectoriales de protección de usos del agua que han sido incorporadas como zonas protegidas"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece la obligatoriedad de permitir la consulta pública y el reporte a la Comisión Europea, aunque faltan sanciones por incumplimiento de reporte."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se crea un 'nodo común' gestionado por el Estado para integrar la información de todas las demarcaciones hidrográficas.",
+        "quote": "El sistema de información será gestionado por la Dirección General del Agua como nodo común de acceso a la información"
+      },
+      {
+        "finding": "Se incluyen categorías específicas de protección como aguas minerales, termales y zonas vulnerables a nitratos.",
+        "quote": "incorpora los perímetros de protección de aguas minerales y termales. Por su parte, el Reglamento de la Planificación Hidrológica contempla otras zonas"
+      },
+      {
+        "finding": "La norma obliga a las administraciones autonómicas a adaptar sus sistemas informáticos para que sean compatibles.",
+        "quote": "estos registros deberán a su vez adaptar su estructura a la definida por esta orden."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
