@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26493",
+  "title": "Resolución de 9 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 30 de octubre de 2026.",
+  "timestamp": "2026-12-19T05:00:56.480Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución adjudica dos puestos de nivel 28 en el Servicio Jurídico de la Seguridad Social mediante el sistema de libre designación. Si bien el proceso cumple con los requisitos formales de publicidad y plazos de toma de posesión, carece de cualquier motivación cualitativa sobre la elección de los candidatos. La 'libre designación' permite la discrecionalidad, pero desde la perspectiva de la transparencia ciudadana, no se explican los méritos específicos que han llevado a preferir a estas personas sobre otros posibles candidatos, limitando la rendición de cuentas a la mera legalidad procedimental y al derecho de recurso.",
+    "resumen_ciudadano": "El Ministerio de Inclusión, Seguridad Social y Migraciones ha nombrado oficialmente a dos nuevos letrados para su Servicio Jurídico en Madrid. Se trata de M. Concepción Valdés Tejera y Álvaro Córdoba Bujalance, ambos pertenecientes al Cuerpo Superior de Letrados de la Administración de la Seguridad Social. El documento detalla sus nuevos puestos (asesoría jurídica y auditoría técnica), sus niveles administrativos (28) y los pasos legales que pueden seguir quienes deseen impugnar estos nombramientos.",
+    "resumen_tweet": "Publicados los nuevos nombramientos de libre designación en el Servicio Jurídico de la Seguridad Social. Dos letrados de nivel 28 ocuparán puestos de asesoría y auditoría en Madrid. #BOE #Transparencia #AdministraciónPública",
+    "banderas_rojas": [
+      "Se utiliza el procedimiento de libre designación, lo que implica una elección discrecional por parte de la administración sin justificación pública de méritos comparados.",
+      "Los puestos adjudicados son de alta responsabilidad técnica y jurídica (Nivel 28) dentro de la estructura de la Seguridad Social.",
+      "La resolución especifica claramente las vías de recurso tanto administrativas como judiciales para cualquier interesado."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "M. Concepción Valdés Tejera",
+        "Álvaro Córdoba Bujalance"
+      ],
+      "perdedores": [
+        "Otros candidatos no seleccionados para los puestos de libre designación (no identificados en el texto)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto es inequívoco sobre su propósito (resolver una convocatoria) y el resultado (quién ocupa qué puesto), cumpliendo con los estándares de claridad administrativa.",
+        "quote": "Resolver la referida convocatoria adjudicando los puestos de trabajo en los términos que se señalan en el anexo adjunto."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen los plazos y la normativa aplicable para que los adjudicatarios tomen posesión de sus cargos, remitiendo a la legislación de función pública vigente.",
+        "quote": "La toma de posesión de los nuevos destinos se realizará conforme a lo establecido en el artículo 48 del reglamento anteriormente citado."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica plenamente a los destinatarios mediante nombre, apellidos, número parcial de registro de personal, nivel y cuerpo de origen."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se detallan los recursos legales posibles, el texto no ofrece ninguna justificación o criterio de decisión sobre por qué se eligieron estos perfiles frente a otros.",
+        "quote": "Contra esta resolución, que pone fin a la vía administrativa, podrá interponerse recurso contencioso-administrativo en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se utiliza el procedimiento de libre designación, lo que implica una elección discrecional por parte de la administración sin justificación pública de méritos comparados.",
+        "quote": "se convocó la provisión, por el procedimiento de libre designación, de dos puestos de trabajo en el Ministerio de Inclusión, Seguridad Social y Migraciones."
+      },
+      {
+        "finding": "La resolución especifica claramente las vías de recurso tanto administrativas como judiciales para cualquier interesado.",
+        "quote": "podrá interponerse recurso contencioso-administrativo en el plazo de dos meses, contados desde el día siguiente al de su publicación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
