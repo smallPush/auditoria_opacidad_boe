@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-26485",
+  "title": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 8 de noviembre de 2026.",
+  "timestamp": "2026-12-19T04:58:38.425Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución oficializa el nombramiento de tres altos cargos en la Dirección General de Costes de Personal del Ministerio de Hacienda mediante el sistema de 'libre designación'. Este método, aunque legalmente previsto para puestos de especial responsabilidad (niveles 29 y 30), permite un alto grado de discrecionalidad por parte de la autoridad convocante, ya que no requiere una comparativa pública de méritos objetivables como en un concurso. La transparencia se limita a la publicación de quién ocupa el puesto, pero no explica los motivos de la elección sobre otros posibles candidatos. Se observa que los tres adjudicatarios ya procedían de los mismos centros directivos donde han sido confirmados o reubicados, lo que sugiere una consolidación interna de la estructura directiva.",
+    "resumen_ciudadano": "El Ministerio de Hacienda ha nombrado a tres personas para ocupar puestos de alta dirección en el área de presupuestos y gestión de personal. Estos puestos son de nivel directivo (Coordinador de Área, Subdirector Adjunto y Vocal Asesor) y han sido asignados mediante 'libre designación', un sistema que permite a los responsables del Ministerio elegir libremente entre los funcionarios que cumplan los requisitos. Los elegidos ya trabajaban en áreas similares del propio Ministerio. Los ciudadanos pueden conocer quiénes ocupan estos cargos y sus niveles salariales base (niveles 29 y 30), aunque no el detalle de su sueldo total ni los méritos específicos que les hicieron ganar frente a otros aspirantes.",
+    "resumen_tweet": "Hacienda adjudica tres puestos de alta dirección (niveles 29-30) en la D.G. de Costes de Personal por libre designación. Transparencia en el quién, pero discrecionalidad en el porqué. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se adjudican puestos de máximo nivel administrativo (30 y 29) a funcionarios de cuerpos técnicos y de ingeniería.",
+      "Los nombramientos se realizan por libre designación, un procedimiento discrecional.",
+      "Los adjudicatarios ya estaban destinados en el Ministerio de Hacienda en puestos del mismo nivel."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Encarnación Pacios Martínez",
+        "Marta Bartolomé Herrero",
+        "Alejandro Toribio Campo-Cossio"
+      ],
+      "perdedores": [
+        "Otros aspirantes no seleccionados (no identificados en el texto)",
+        "Ciudadanía (por la opacidad inherente al sistema de libre designación frente al concurso de méritos)"
+      ]
+    },
+    "comunidad_autonoma": "Madrid",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto identifica claramente el propósito de la resolución, los puestos convocados y la normativa que la ampara.",
+        "quote": "Este Ministerio ha dispuesto hacer pública la adjudicación de los puestos de trabajo especificados en el anexo a la presente resolución"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican los plazos para la toma de posesión y los recursos administrativos y judiciales disponibles.",
+        "quote": "La toma de posesión del nuevo destino se realizará conforme a lo establecido en el artículo 48 del Real Decreto 364/1995"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se detallan los nombres, niveles, números de registro de personal y cuerpos de procedencia de los adjudicatarios."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se menciona que cumplen los requisitos, la naturaleza de la 'libre designación' impide conocer los criterios de selección específicos o la ponderación de méritos.",
+        "quote": "previo cumplimiento de los trámites establecidos en el artículo 54 de dicho reglamento en los que se acredita el cumplimiento por los candidatos de los requisitos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Los nombramientos se realizan por libre designación, un procedimiento discrecional.",
+        "quote": "para ser provisto por el procedimiento de libre designación (26/26)."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
