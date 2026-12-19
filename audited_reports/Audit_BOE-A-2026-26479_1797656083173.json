@@ -1,0 +1,79 @@
+{
+  "boe_id": "BOE-A-2026-26479",
+  "title": "Resolución de 14 de diciembre de 2026, de la Presidencia del Consejo Superior de Deportes, por la que se aprueba la lista de sustancias y métodos prohibidos en el deporte.",
+  "timestamp": "2026-12-19T04:54:43.173Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de Educación, Formación Profesional y Deportes",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "La resolución actualiza la normativa técnica sobre dopaje para 2027, siguiendo estándares internacionales (AMA y UNESCO). El texto destaca por su alta precisión química, pero presenta una barrera de comprensión para el ciudadano común o el deportista sin asesoramiento médico especializado. La dependencia de versiones internacionales (inglés/francés) genera un riesgo de discrepancia interpretativa. Aunque el alcance es claro (ámbito estatal), la trazabilidad de los recursos económicos destinados a estos controles es nula en este documento, centrándose exclusivamente en la clasificación técnica de sustancias.",
+    "resumen_ciudadano": "Esta norma aprueba la lista oficial de sustancias y métodos prohibidos para los deportistas en España durante el año 2027. Afecta a cualquier deportista con licencia estatal y a quienes participen en competiciones oficiales de ámbito nacional. La lista incluye desde agentes anabolizantes y hormonas hasta métodos específicos de manipulación de sangre. El objetivo es garantizar la limpieza en el deporte y cumplir con los tratados internacionales de lucha contra el dopaje. Se especifican sustancias prohibidas siempre (dentro y fuera de competición) y otras solo durante el periodo de competición.",
+    "resumen_tweet": "Nueva lista de sustancias prohibidas en el deporte para 2027. El CSD actualiza los controles de dopaje bajo estándares internacionales para competiciones estatales. #BOE #Dopaje #Transparencia #Deporte",
+    "banderas_rojas": [
+      "La lista española se subordina a la versión en inglés de la Agencia Mundial Antidopaje en caso de conflicto.",
+      "Se incluyen advertencias sobre medicamentos comunes que pueden contener sustancias prohibidas, como tratamientos para el asma o el resfriado.",
+      "La norma deroga la lista anterior de 2025 pero mantiene vigentes normativas específicas para animales (galgos e hípica)."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Agencia Mundial Antidopaje (AMA)",
+        "Consejo Superior de Deportes",
+        "Deportistas que compiten de forma limpia",
+        "Laboratorios de control de dopaje"
+      ],
+      "perdedores": [
+        "Deportistas que utilizan sustancias prohibidas para mejorar el rendimiento",
+        "Atletas con falta de asesoramiento médico especializado en sustancias complejas"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Normativa Técnica / Deporte",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito y el alcance están definidos con total claridad, especificando a qué deportistas y competiciones se aplica.",
+        "quote": "Esta resolución será de aplicación a los procedimientos de control de dopaje en el deporte que se realicen en las competiciones oficiales de ámbito estatal"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "La fecha de entrada en vigor y el organismo responsable son identificables, aunque el procedimiento técnico de toma de muestras se delega en leyes superiores.",
+        "quote": "Esta lista entrará en vigor el 1 de enero de 2027."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Los destinatarios están bien identificados (deportistas con licencia), pero no hay información sobre los recursos financieros para ejecutar los controles.",
+        "quote": "a los deportistas con licencia para participar en dichas competiciones."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se mencionan los procesos de consulta internacional de la AMA, pero no se detallan mecanismos de revisión o auditoría interna del CSD sobre la aplicación de la lista.",
+        "quote": "La Lista se actualiza con carácter anual tras un proceso de consultas exhaustivo bajo los auspicios de la Agencia Mundial Antidopaje (AMA)."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "La lista española se subordina a la versión en inglés de la Agencia Mundial Antidopaje en caso de conflicto.",
+        "quote": "En caso de conflicto entre las versiones inglesa y francesa, prevalecerá la versión inglesa."
+      },
+      {
+        "finding": "Se incluyen advertencias sobre medicamentos comunes que pueden contener sustancias prohibidas, como tratamientos para el asma o el resfriado.",
+        "quote": "Algunas de estas sustancias pueden hallarse, entre otros, en medicamentos utilizados en el tratamiento, por ejemplo, del asma"
+      },
+      {
+        "finding": "La norma deroga la lista anterior de 2025 pero mantiene vigentes normativas específicas para animales (galgos e hípica).",
+        "quote": "manteniéndose la vigencia del anexo II, Sustancias y métodos prohibidos en galgos, y del anexo III, Sustancias y procedimientos prohibidos en competiciones hípicas"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
