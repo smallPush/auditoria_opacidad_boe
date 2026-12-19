@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-26483",
+  "title": "Resolución de 9 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Luis Antonio Brun Aznar, Fiscal con destino en la Fiscalía Provincial de Barcelona.",
+  "timestamp": "2026-12-19T04:57:20.830Z",
+  "publicationDate": "2026-12-18",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento es un acto administrativo estándar de gestión de recursos humanos en el ámbito judicial. Se caracteriza por su brevedad y cumplimiento normativo estricto. La transparencia es alta respecto al sujeto y la base legal, aunque es nula en cuanto al impacto económico (cuantía de la pensión), algo habitual en resoluciones individuales por motivos de privacidad. No se especifican las vías de recurso administrativo o judicial para el interesado o terceros, lo que supone un pequeño vacío de información en el propio texto.",
+    "resumen_ciudadano": "Esta resolución formaliza la jubilación voluntaria de Luis Antonio Brun Aznar, quien desempeña su labor como Fiscal en la Fiscalía Provincial de Barcelona. La jubilación se hará efectiva el 2 de enero de 2027, reconociéndole el derecho a percibir la pensión de jubilación que legalmente le corresponda bajo el régimen de Clases Pasivas del Estado o la Seguridad Social.",
+    "resumen_tweet": "El BOE publica la jubilación voluntaria del fiscal Luis Antonio Brun Aznar (Barcelona), efectiva el 2 de enero de 2027. Se reconoce su derecho a pensión según la normativa vigente. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Se identifica claramente al destinatario y su puesto de trabajo antes del cese.",
+      "El texto establece una fecha de efectos futura para la jubilación.",
+      "Se cita una amalgama de normativas aplicables en caso de lagunas legales."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Luis Antonio Brun Aznar (obtiene su jubilación voluntaria y reconocimiento de derechos pasivos)"
+      ],
+      "perdedores": [
+        "Fiscalía Provincial de Barcelona (pierde un efectivo en su plantilla de fiscales)"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es inequívoco: declarar la jubilación voluntaria de un funcionario específico.",
+        "quote": "Vengo en declarar la jubilación voluntaria de don Luis Antonio Brun Aznar"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica la autoridad competente y la fecha exacta en la que la decisión surte efectos legales.",
+        "quote": "producirá efectos a partir del día 2 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica al beneficiario, pero no se detallan los recursos económicos o la cuantía de los derechos pasivos mencionados.",
+        "quote": "con los derechos pasivos que le correspondan por esta causa"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se mencionan las leyes que rigen el proceso, aunque no se incluyen los mecanismos de reclamación o recursos disponibles contra la resolución.",
+        "quote": "el procedimiento de jubilación se regirá por lo dispuesto en la Ley Orgánica 6/1985, de 1 de julio, en la Ley 50/1981"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica claramente al destinatario y su puesto de trabajo antes del cese.",
+        "quote": "declarar la jubilación voluntaria de don Luis Antonio Brun Aznar, Fiscal con destino en la Fiscalía Provincial de Barcelona"
+      },
+      {
+        "finding": "El texto establece una fecha de efectos futura para la jubilación.",
+        "quote": "cuya jubilación producirá efectos a partir del día 2 de enero de 2027"
+      },
+      {
+        "finding": "Se cita una amalgama de normativas aplicables en caso de lagunas legales.",
+        "quote": "regirá lo establecido en el texto refundido de la Ley de Clases Pasivas del Estado aprobado por Real Decreto Legislativo 670/1987"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
