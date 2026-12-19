@@ -1,0 +1,64 @@
+{
+  "boe_id": "BOE-A-2026-26580",
+  "title": "Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.",
+  "timestamp": "2026-12-19T16:54:18.263Z",
+  "publicationDate": "2026-12-19",
+  "department": "Comunidad de Madrid",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La Ley 6/2026 representa una actualizacion técnica necesaria de una normativa que habia quedado obsoleta tras mas de 25 años. El texto es transparente en cuanto a sus motivos: ajustar multas a la realidad del mercado inmobiliario actual y corregir nomenclaturas (IVIMA por Agencia de Vivienda Social). La claridad es alta al detallar los nuevos rangos sancionadores en euros. Sin embargo, desde la perspectiva de auditoria ciudadana, el hecho de que las resoluciones agoten la via administrativa simplifica la gestion publica pero obliga al ciudadano a recurrir rapidamente a la reposicion o a la via judicial, lo cual puede ser una barrera para los menos familiarizados con el derecho administrativo. No se mencionan los costes de implementacion, aunque se afirma que no genera nuevas cargas.",
+    "resumen_ciudadano": "Esta ley modifica las reglas sobre las fianzas de alquiler en la Comunidad de Madrid. Su objetivo principal es actualizar las multas para los propietarios que no depositen la fianza de sus inquilinos en el organismo oficial, subiendo los importes para que sean mas disuasorios segun los precios actuales del mercado. Tambien aclara que las sanciones deben recurrirse directamente ante el Director de la Agencia de Vivienda Social y actualiza todos los terminos legales que habian quedado antiguos, como el uso de pesetas o nombres de instituciones desaparecidas.",
+    "resumen_tweet": "Madrid actualiza la ley de fianzas de alquiler: las multas por no depositarlas suben para adaptarse al mercado actual (hasta 90.151€). Se agiliza la via administrativa y se eliminan terminos obsoletos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Sustitucion de la moneda oficial de pesetas a euros en el regimen sancionador.",
+      "Actualizacion del nombre del organismo gestor de las fianzas e inspecciones.",
+      "Elevacion de los limites economicos de las multas para evitar que el incumplimiento sea rentable."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Administracion Regional (por la actualizacion de ingresos por multas y simplificacion administrativa)",
+        "Inquilinos (por el refuerzo indirecto de la obligacion de deposito de su fianza)"
+      ],
+      "perdedores": [
+        "Arrendadores incumplidores (que enfrentan multas significativamente mas altas y actualizadas al mercado)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Modificacion Legislativa Sancionadora",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto explica nitidamente la necesidad de actualizar la ley por el desfase temporal y la necesidad de seguridad juridica en los recursos."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica claramente al Director Gerente de la Agencia de Vivienda Social como el responsable de la potestad sancionadora."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se establecen porcentajes y cuantias exactas para las multas, permitiendo trazar el coste economico para el infractor."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Determina el fin de la via administrativa y los recursos especificos que el ciudadano puede interponer ante sanciones."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Actualizacion del nombre del organismo gestor de las fianzas e inspecciones.",
+        "quote": "eliminando las referencias al extinto Instituto de la Vivienda de la Comunidad de Madrid (IVIMA), actualmente Agencia de Vivienda Social"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
