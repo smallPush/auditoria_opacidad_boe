@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26595",
+  "title": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Sopela (Bizkaia), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-19T17:09:08.214Z",
+  "publicationDate": "2026-12-19",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "El documento cumple con la formalidad legal de anunciar una convocatoria de empleo público en el BOE, pero adolece del problema habitual de la fragmentación informativa. Al remitir las bases íntegras al Boletín Oficial de Bizkaia (BOB), el ciudadano se ve obligado a realizar una búsqueda adicional para conocer los requisitos de titulación, el temario o los méritos puntuables. No se mencionan los recursos económicos asignados a la plaza ni la composición del tribunal, delegando toda la transparencia efectiva a un diario oficial de ámbito provincial publicado un mes antes.",
+    "resumen_ciudadano": "El Ayuntamiento de Sopela (Bizkaia) ha abierto el proceso para contratar a un Técnico o Técnica de Administración para su departamento de Personal. El puesto pertenece a la escala más alta de la administración local (Superior). Las personas interesadas tienen un plazo de 20 días hábiles, a contar desde el día siguiente de la publicación en el BOE, para presentar sus solicitudes. Los detalles sobre cómo se evaluará a los candidatos y qué requisitos específicos deben cumplir se encuentran en el Boletín Oficial de Bizkaia número 217, del 11 de noviembre de 2026.",
+    "resumen_tweet": "El Ayuntamiento de Sopela convoca una plaza de Técnico/a de Administración para el Área de Personal. 20 días hábiles para presentar solicitudes desde mañana. Bases completas en el Boletín de Bizkaia. #BOE #Opacidad #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Remisión externa de las bases: la información crucial para el aspirante no está en el BOE, sino en el boletín provincial.",
+      "Definición del puesto: se especifica claramente la categoría y el área de destino del trabajador."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Profesionales de la administración con titulación superior que sigan el Boletín Oficial de Bizkaia",
+        "El propio Ayuntamiento de Sopela al cubrir una vacante técnica en Personal"
+      ],
+      "perdedores": [
+        "Ciudadanos que solo consulten el BOE, quienes encontrarán información incompleta para preparar su solicitud",
+        "Candidatos que no vivan en Bizkaia y tengan menos acceso a la prensa oficial local"
+      ]
+    },
+    "comunidad_autonoma": "País Vasco",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es totalmente claro: anunciar la apertura del plazo de solicitudes para una plaza específica."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El plazo de aplicación y el punto de partida para el cómputo del tiempo están definidos con precisión técnica.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el tipo de perfil profesional, pero se omiten los requisitos de titulación y la dotación presupuestaria del puesto.",
+        "quote": "perteneciente a la escala de Administración General, subescala Técnica y clase Superior"
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "No se mencionan los criterios de selección ni el órgano de control; se remite a las bases publicadas en otro diario.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Remisión externa de las bases: la información crucial para el aspirante no está en el BOE, sino en el boletín provincial.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer por concurso"
+      },
+      {
+        "finding": "Definición del puesto: se especifica claramente la categoría y el área de destino del trabajador.",
+        "quote": "Un puesto de Técnica/o de Administración en el Área de Personal, perteneciente a la escala de Administración General"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
