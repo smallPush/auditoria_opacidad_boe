@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26586",
+  "title": "Resolución de 9 de diciembre de 2026, de la Universidad de Valladolid, por la que se nombra Profesora Titular de Universidad a doña Teresa Pilar Fernández Crespo.",
+  "timestamp": "2026-12-20T17:12:50.751Z",
+  "publicationDate": "2026-12-19",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de un acto administrativo estándar de nombramiento de personal docente funcionario tras la resolución de un concurso público. El texto destaca por su precisión técnica al identificar no solo a la persona nombrada y el área de conocimiento, sino también el código específico de la plaza (K056K04/RP01018), lo que garantiza la trazabilidad del puesto dentro de la Relación de Puestos de Trabajo (RPT) de la universidad. La base legal citada incluye tanto la Ley Orgánica del Sistema Universitario (LOSU) de 2023 como los estatutos vigentes de la Universidad de Valladolid. El procedimiento administrativo posterior (toma de posesión) y las vías de impugnación están claramente definidos, cumpliendo con los estándares de seguridad jurídica.",
+    "resumen_ciudadano": "La Universidad de Valladolid ha nombrado oficialmente a Teresa Pilar Fernández Crespo como Profesora Titular de Universidad en la especialidad de Prehistoria. Este nombramiento es el resultado de un concurso convocado en septiembre de 2026. La profesora se incorporará al Departamento de Prehistoria, Arqueología, Antropología Social y Ciencias y Técnicas Historiográficas en la Facultad de Filosofía y Letras. Dispone de un plazo de 20 días hábiles para tomar posesión de su cargo. Cualquier persona que considere que el proceso ha vulnerado sus derechos tiene un plazo de dos meses para recurrir la decisión ante la justicia.",
+    "resumen_tweet": "Nombramiento en la Universidad de Valladolid: Teresa Pilar Fernández Crespo es la nueva Profesora Titular de Prehistoria. Plazo de 20 días para toma de posesión. Proceso transparente con código de plaza asignado. #BOE #Transparencia #Universidad #UVa",
+    "banderas_rojas": [
+      "Identificación unívoca de la plaza mediante código administrativo, lo que previene la opacidad en la gestión de recursos humanos.",
+      "Determinación clara de los plazos para la efectividad del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Teresa Pilar Fernández Crespo (obtiene plaza en propiedad)",
+        "Universidad de Valladolid (cubre una vacante docente permanentemente)"
+      ],
+      "perdedores": [
+        "Candidatos descartados en el concurso previo de septiembre de 2026"
+      ]
+    },
+    "comunidad_autonoma": "Castilla y León",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: nombrar a una persona concreta para una plaza específica tras un proceso de selección previo.",
+        "quote": "ha resuelto nombrar a doña Teresa Pilar Fernández Crespo Profesora Titular de Universidad del área de Prehistoria"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de toma de posesión y la autoridad que firma el nombramiento (Rectorado).",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento en el «Boletín Oficial del Estado», la persona interesada deberá tomar posesión de su destino."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica plenamente a la destinataria y el recurso público afectado (la plaza docente con su código de inventario).",
+        "quote": "adscrita al Departamento de Prehistoria, Arqueología, Antropología Social y Ciencias y Técnicas Historiográficas de la Facultad de Filosofía y Letras de Valladolid con código K056K04/RP01018."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan exhaustivamente los recursos administrativos y judiciales, los plazos para interponerlos y los órganos competentes.",
+        "quote": "Contra la presente resolución que agota la vía administrativa, cabe interponer recurso contencioso-administrativo en el plazo de dos meses contado desde el día siguiente a su publicación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación unívoca de la plaza mediante código administrativo, lo que previene la opacidad en la gestión de recursos humanos.",
+        "quote": "adscrita al Departamento de Prehistoria, Arqueología, Antropología Social y Ciencias y Técnicas Historiográficas de la Facultad de Filosofía y Letras de Valladolid con código K056K04/RP01018."
+      },
+      {
+        "finding": "Determinación clara de los plazos para la efectividad del nombramiento.",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento en el «Boletín Oficial del Estado», la persona interesada deberá tomar posesión de su destino."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
