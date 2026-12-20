@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26596",
+  "title": "Resolución de 12 de diciembre de 2026, de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-20T17:24:56.241Z",
+  "publicationDate": "2026-12-19",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La publicación es un extracto estándar de una convocatoria para un puesto de jefatura por concurso en la Diputación de Badajoz. El texto cumple una función meramente notificadora, remitiendo al Boletín Oficial de la Provincia (BOP) para el contenido sustantivo (requisitos, baremos y tribunal). Esta fragmentación de la información, aunque legalmente válida, obliga al ciudadano a consultar múltiples fuentes para conocer los detalles del proceso. No se especifican las retribuciones ni los méritos específicos que se valorarán, lo que delega la transparencia total a la publicación provincial previa.",
+    "resumen_ciudadano": "La Diputación de Badajoz ha convocado una plaza de Jefatura de Negociado de Gestión Administrativa y Económica para el Centro de Estudios Extremeños. El proceso se realizará mediante el sistema de concurso. Los interesados disponen de 15 días hábiles, a partir del día siguiente a la publicación en el BOE, para presentar sus solicitudes. Las reglas detalladas del proceso y cualquier corrección se encuentran publicadas en el Boletín Oficial de la Provincia de Badajoz.",
+    "resumen_tweet": "La Diputación de Badajoz abre convocatoria para Jefatura de Negociado en el Centro de Estudios Extremeños. 15 días hábiles para solicitudes tras su publicación en el #BOE. Bases completas en el BOP de Badajoz. #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se publica una rectificación de las bases originales antes de la apertura del plazo en el BOE.",
+      "La plaza pertenece a un área específica (Centro de Estudios Extremeños) con funciones administrativas y económicas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios de carrera de la subescala Administrativa/Auxiliar que busquen promoción interna o traslado.",
+        "Diputación de Badajoz al cubrir un puesto de responsabilidad técnica."
+      ],
+      "perdedores": [
+        "Personal externo o ciudadanos sin la condición de funcionario, al ser un puesto de 'concurso' generalmente restringido.",
+        "Candidatos que no realicen el seguimiento activo de los boletines provinciales (BOP), donde reside la información detallada."
+      ]
+    },
+    "comunidad_autonoma": "Extremadura",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito: convocar un concurso para un puesto de trabajo identificado."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente el plazo de presentación y el método de cómputo.",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el puesto pero no se detallan requisitos específicos ni dotación económica, remitiendo a las bases provinciales.",
+        "quote": "Un puesto de Jefatura Negociado Gestión Administrativa y Económica del Centro de Estudios Extremeños"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "El seguimiento del proceso queda supeditado a lo que establezcan las bases en otro boletín oficial, sin detallar aquí órganos de control.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se publica una rectificación de las bases originales antes de la apertura del plazo en el BOE.",
+        "quote": "Dichas bases fueron rectificadas en los términos publicados en el «Boletín Oficial de la Provincia de Badajoz» número 235, de 10 de diciembre de 2026."
+      },
+      {
+        "finding": "La plaza pertenece a un área específica (Centro de Estudios Extremeños) con funciones administrativas y económicas.",
+        "quote": "Un puesto de Jefatura Negociado Gestión Administrativa y Económica del Centro de Estudios Extremeños, perteneciente a la escala de Administración General"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
