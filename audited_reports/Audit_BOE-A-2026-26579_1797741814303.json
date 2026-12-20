@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26579",
+  "title": "Acuerdo de 27 de noviembre de 2026, del Consejo de Gobierno, por el que se fija el calendario de días inhábiles para el año 2027 a efectos del cómputo administrativo.",
+  "timestamp": "2026-12-20T04:43:34.303Z",
+  "publicationDate": "2026-12-19",
+  "department": "Comunidad Autónoma de las Illes Balears",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El acuerdo es una disposición administrativa estándar y transparente que cumple con la obligación legal de publicar el calendario de días inhábiles antes del inicio del año natural. La estructura es clara y divide correctamente los días festivos de carácter autonómico/nacional de los locales. Un punto técnico relevante es la aclaración sobre la Sede Electrónica: se establece que, para gestiones online con la administración autonómica, los festivos locales no cuentan como inhábiles, lo cual favorece la agilidad administrativa pero exige que el ciudadano conozca esta distinción para no cometer errores en el cálculo de plazos. El texto es completo y no presenta ambigüedades significativas, remitiendo correctamente a resoluciones previas para el detalle de los municipios.",
+    "resumen_ciudadano": "Este documento establece oficialmente qué días de 2027 no contarán para los plazos de trámites administrativos en las Illes Balears (como presentar recursos o solicitudes). Se consideran días inhábiles todos los sábados, domingos y una lista de 12 festivos nacionales y autonómicos. Además, en cada pueblo o ciudad serán inhábiles sus fiestas locales respectivas. Un detalle importante: para los trámites realizados a través de la Sede Electrónica del Gobierno autonómico, las fiestas locales de los pueblos NO cuentan como días inhábiles; en ese caso, solo cuentan los sábados, domingos y los 12 festivos generales de la comunidad.",
+    "resumen_tweet": "Publicado el calendario de días inhábiles 2027 en las Illes Balears para trámites administrativos. Incluye festivos nacionales, autonómicos y locales. ¡Atención! En la sede electrónica, los festivos locales son días hábiles. #BOE #Transparencia #Baleares",
+    "banderas_rojas": [
+      "Diferenciación de cómputo en la Sede Electrónica respecto a los festivos locales.",
+      "Remisión externa para el detalle de los festivos de cada municipio específico."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Ciudadanos y gestores administrativos (obtienen seguridad jurídica para calcular plazos de entrega de documentos)",
+        "Administración autonómica (unifica criterios para su sede electrónica)"
+      ],
+      "perdedores": [
+        "Usuarios de la sede electrónica distraídos (podrían confundirse al creer que un festivo local de su municipio les da un día extra para trámites online ante la CAIB)"
+      ]
+    },
+    "comunidad_autonoma": "Illes Balears",
+    "tipologia": "Acuerdo (Calendario administrativo)",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de fijar el calendario y el ámbito de aplicación (Illes Balears, 2027) están definidos de forma explícita y sin tecnicismos innecesarios.",
+        "quote": "Fijar el calendario de días inhábiles a efectos del cómputo de plazos administrativos que debe regir durante todo el año 2027 en la comunidad autónoma de las Illes Balears"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican las fechas concretas, los responsables de la adopción del acuerdo y la fecha de entrada en vigor.",
+        "quote": "surtirá efectos a partir del día siguiente al de su publicación en el BOIB."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no implica gasto presupuestario, el texto identifica claramente los días (recursos temporales) y remite a la fuente oficial para los datos locales que faltan.",
+        "quote": "son días inhábiles en cada municipio de las Illes Balears los días de las fiestas locales respectivas que constan en el anexo de la Resolución"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El acuerdo cita la base legal (Ley 39/2015) y establece mecanismos de publicidad activa más allá del diario oficial.",
+        "quote": "Difundir el contenido de este acuerdo en la web de la Comunidad Autónoma de las Illes Balears de manera destacada"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Diferenciación de cómputo en la Sede Electrónica respecto a los festivos locales.",
+        "quote": "a los efectos de la Sede Electrónica de la Administración de la Comunidad Autónoma de las Illes Balears, son hábiles los días previstos en el apartado b)."
+      },
+      {
+        "finding": "Remisión externa para el detalle de los festivos de cada municipio específico.",
+        "quote": "constan en el anexo de la Resolución de la Consejera de Trabajo, Función Pública y Diálogo Social de 25 de septiembre de 2026"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
