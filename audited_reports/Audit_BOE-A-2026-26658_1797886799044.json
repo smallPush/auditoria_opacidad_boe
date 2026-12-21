@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-26658",
+  "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se modifican parcialmente los anexos I, II y III de la Orden APA/2442/2006, de 27 de julio, por la que se establecen medidas específicas de protección en relación con la influenza aviar.",
+  "timestamp": "2026-12-21T20:59:59.044Z",
+  "publicationDate": "2026-12-21",
+  "department": "Ministerio de Agricultura, Pesca y Alimentación",
+  "report": {
+    "nivel_transparencia": 60,
+    "analisis_critico": "La resolución técnica modifica los listados de humedales y zonas de especial riesgo por influenza aviar a petición de tres comunidades autónomas. El texto destaca por su alta especificidad geográfica, enumerando municipios y humedales concretos en Castilla-La Mancha, Comunitat Valenciana y Castilla y León. Aunque el propósito es claro —actualizar la vigilancia epidemiológica—, el documento es incompleto al terminar de forma abrupta en medio del anexo II, faltando el anexo III mencionado en el preámbulo. Además, su legibilidad para el ciudadano común es baja, ya que depende de conocer la Orden APA/2442/2006 para entender las consecuencias prácticas de estar incluido en dichas listas (como restricciones de movimiento o bioseguridad).",
+    "resumen_ciudadano": "Esta resolución actualiza los listados de zonas protegidas y de riesgo frente a la gripe aviar en España. A petición de las autoridades autonómicas, se añaden nuevos humedales en Castilla-La Mancha (como las Tablas de Daimiel) y se actualiza el listado de municipios considerados de 'especial riesgo' en Albacete, Ciudad Real, Cuenca, Guadalajara, Toledo y Valencia (incluyendo Cullera). Estar en estas zonas implica medidas de vigilancia veterinaria más estrictas y posibles limitaciones para las explotaciones ganaderas de aves para prevenir contagios.",
+    "resumen_tweet": "El Ministerio de Agricultura actualiza las zonas de especial riesgo por gripe aviar en Castilla-La Mancha, Comunitat Valenciana y Castilla y León. Se incluyen nuevos humedales y municipios como Cullera para reforzar la vigilancia. #BOE #Transparencia",
+    "banderas_rojas": [
+      "Inclusión específica de nuevos humedales en Castilla-La Mancha para el control de la influenza aviar.",
+      "Incorporación del municipio de Cullera (Valencia) como zona de especial riesgo.",
+      "El texto está incompleto, ya que se corta antes de mostrar los cambios en Castilla y León y el Anexo III."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Autoridades sanitarias (mayor control epidemiológico)",
+        "Medio ambiente (protección de ecosistemas de humedales)"
+      ],
+      "perdedores": [
+        "Explotaciones avícolas en municipios incluidos (mayores restricciones y costes de bioseguridad)",
+        "Cazadores en zonas de especial riesgo (posibles limitaciones adicionales)"
+      ]
+    },
+    "comunidad_autonoma": "Multiautonómico",
+    "tipologia": "Sanidad Animal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 20,
+        "reason": "El objetivo de modificar los anexos técnicos está claramente expuesto, aunque requiere consultar la normativa original de 2006 para entender las obligaciones derivadas.",
+        "quote": "establecen medidas específicas de protección en relación con la influenza aviar, faculta a la persona titular de esta unidad para modificar mediante resolución"
+      },
+      {
+        "id": "implementation",
+        "points": 15,
+        "reason": "Se identifican los responsables (MAPA y CCAA) y el ámbito geográfico, pero el texto proporcionado está incompleto y falta el procedimiento de aplicación directa.",
+        "quote": "en virtud de la habilitación establecida en la citada disposición adicional única, resuelvo"
+      },
+      {
+        "id": "resources",
+        "points": 10,
+        "reason": "Se identifican los destinatarios geográficos (municipios) de forma precisa mediante códigos, pero no se mencionan recursos económicos ni dotaciones para la vigilancia."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "La decisión se basa en notificaciones técnicas de las CCAA, aportando una trazabilidad administrativa clara sobre el origen de la modificación.",
+        "quote": "La Junta de Castilla-La Mancha ha comunicado la necesidad de modificar los anexos I, II y III."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Inclusión específica de nuevos humedales en Castilla-La Mancha para el control de la influenza aviar.",
+        "quote": "Modificar el anexo I, Listado de humedales, quedando redactado el mismo, en lo referente a las entradas correspondientes a la Comunidad Autónoma de Castilla-La Mancha"
+      },
+      {
+        "finding": "Incorporación del municipio de Cullera (Valencia) como zona de especial riesgo.",
+        "quote": "modificar el anexo II, para incluir en el mismo el municipio de Cullera (provincia de Valencia)."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
