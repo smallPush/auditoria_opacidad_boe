@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2026-26801",
+  "title": "Resolución de 11 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesor Titular de Universidad a don Sergio Martín Béjar.",
+  "timestamp": "2026-12-22T06:41:01.690Z",
+  "publicationDate": "2026-12-22",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de personal docente funcionario. Se basa en un proceso selectivo previo (concurso) y cita la normativa vigente (LOSU y Estatutos de la UMA). La transparencia es alta respecto al resultado final (quién ocupa la plaza y qué plaza es), pero como es habitual en estos extractos del BOE, no se detallan las puntuaciones del proceso ni los nombres de otros aspirantes, remitiendo a una resolución anterior para contextualizar el origen del proceso.",
+    "resumen_ciudadano": "La Universidad de Málaga ha nombrado oficialmente a Sergio Martín Béjar como Profesor Titular de Universidad en el área de Ingeniería de los Procesos de Fabricación. Este nombramiento es el resultado de un concurso público iniciado en septiembre de 2026. El interesado tiene ahora un plazo de 20 días hábiles para incorporarse a su puesto de trabajo. Contra esta decisión, cualquier persona con interés legítimo que considere que el proceso no fue correcto puede presentar un recurso administrativo.",
+    "resumen_tweet": "Nombramiento de Sergio Martín Béjar como Profesor Titular en la @InfoUMA (Ingeniería de los Procesos de Fabricación) tras superar el concurso correspondiente. Tiene 20 días para tomar posesión. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica con precisión la plaza específica mediante un código interno de la universidad.",
+      "El nombramiento es consecuencia directa de un concurso previo cuya referencia temporal y de publicación se facilita."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Sergio Martín Béjar (obtiene la plaza de Profesor Titular)"
+      ],
+      "perdedores": [
+        "Resto de candidatos del concurso convocado el 15 de septiembre de 2026 que no obtuvieron la plaza."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es inequívoco: el nombramiento de un funcionario tras un proceso selectivo. Se identifica claramente al beneficiario y su nueva posición."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de toma de posesión y la autoridad que firma el acto (el Rector).",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento en el «Boletín Oficial del Estado», el/la candidato/a propuesto/a deberá tomar posesión"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica al destinatario y la plaza (recurso humano), pero no se especifica la cuantía económica del sueldo, remitiendo genéricamente a las disposiciones vigentes."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El texto detalla los recursos administrativos y judiciales disponibles, los plazos para interponerlos y ante qué órganos.",
+        "quote": "podrán interponer los interesados, potestativamente, recurso de reposición en el plazo de un mes, ante el Rectorado de esta Universidad"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la plaza específica mediante un código interno de la universidad.",
+        "quote": "Don Sergio Martín Béjar en el Área de Conocimiento de Ingeniería de los Procesos de Fabricación adscrita al Departamento de Ingeniería Civil, de Materiales y Fabricación (plaza 015TUN26)."
+      },
+      {
+        "finding": "El nombramiento es consecuencia directa de un concurso previo cuya referencia temporal y de publicación se facilita.",
+        "quote": "En virtud del concurso convocado por Resolución de la Universidad de Málaga de 15 de septiembre de 2026 (BOE de 29 de septiembre de 2026)"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
