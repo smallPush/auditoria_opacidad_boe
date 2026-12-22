@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26789",
+  "title": "Resolución de 3 de diciembre de 2026, del Consejo de Gobierno del Banco de España, por la que se aprueba la modificación del Reglamento Interno del Banco de España, de 28 de marzo de 2000.",
+  "timestamp": "2026-12-22T06:35:10.192Z",
+  "publicationDate": "2026-12-22",
+  "department": "Banco de España",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución actualiza el Reglamento Interno del Banco de España tras 26 años de vigencia del anterior, buscando adaptarlo a la normativa europea y nacional actual (como las leyes de procedimiento administrativo y transparencia). El texto destaca por su exhaustividad en la definición de la jerarquía normativa interna (Circulares, Ordenanzas, Notas) y los procedimientos de elaboración. Sin embargo, al ser un reglamento de autoorganización, la eficacia real de la rendición de cuentas dependerá de la calidad de los indicadores que el propio Banco defina en sus ejercicios de planificación estratégica, lo cual deja un margen de discrecionalidad institucional.",
+    "resumen_ciudadano": "El Banco de España ha modernizado sus normas internas para ajustarse a los cambios legales de las últimas tres décadas. Los cambios principales incluyen: un nuevo sistema para que empleados o ciudadanos denuncien irregularidades de forma anónima y protegida (SIIBE), la obligación de publicar informes anuales de rendición de cuentas con indicadores de seguimiento, y la actualización de los nombres de sus departamentos. También se clarifica que, aunque es autónomo del Gobierno, sus decisiones pueden ser revisadas por la Audiencia Nacional o el Tribunal de Justicia de la Unión Europea en casos de sanciones.",
+    "resumen_tweet": "El @BancoDeEspaña actualiza su Reglamento Interno tras 26 años para reforzar su transparencia y rendición de cuentas. Incluye protección a informantes (SIIBE) y nuevos mecanismos de control institucional. #BOE #Transparencia #Gobernanza",
+    "banderas_rojas": [
+      "Se crea un sistema formal de protección para informantes de corrupción o infracciones legales dentro del banco.",
+      "El Banco de España se compromete por primera vez a incluir indicadores de seguimiento en su transparencia.",
+      "Se establece un orden jerárquico estricto para las normas que dicta el banco, evitando ambigüedades operativas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Sociedad civil (por el compromiso de mayor transparencia y rendición de cuentas pública)",
+        "Empleados del Banco de España (por la creación de un sistema de protección para denunciantes de irregularidades)",
+        "Banco Central Europeo (por la mejor integración y custodia de sus actos jurídicos en la normativa española)"
+      ],
+      "perdedores": [
+        "Altos cargos (sujetos a reglas más estrictas en operaciones financieras y supervisión interna)",
+        "Departamentos opacos (ahora obligados a someterse a auditoría interna y fiscalización del Departamento Jurídico antes de crear normas)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Administración Financiera y Tributaria",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con precisión la naturaleza jurídica del organismo, su marco legal de referencia y la jerarquía de sus normas internas.",
+        "quote": "El Banco de España es una entidad de Derecho Público con personalidad jurídica propia y plena capacidad pública y privada."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se describen paso a paso los procedimientos de elaboración normativa interna, incluyendo quién redacta, quién informa y quién aprueba."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica claramente las unidades responsables (Secretaría General, Departamento Jurídico, etc.), aunque no detalla partidas presupuestarias específicas al ser una norma organizativa.",
+        "quote": "El Secretario general del Banco de España se encargará de la custodia de los instrumentos jurídicos del Banco Central Europeo"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Establece canales de recurso judicial claros (Audiencia Nacional, TJUE) y obliga a la publicación de una memoria anual de actividades.",
+        "quote": "El Banco de España publicará anualmente un informe en el que rendirá cuentas de las actividades realizadas por la institución en el año anterior"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se crea un sistema formal de protección para informantes de corrupción o infracciones legales dentro del banco.",
+        "quote": "Por norma interna se aprobará el procedimiento para que el personal del Banco de España y los miembros de sus órganos rectores y de dirección puedan comunicar, incluso de manera anónima, conductas irregulares"
+      },
+      {
+        "finding": "El Banco de España se compromete por primera vez a incluir indicadores de seguimiento en su transparencia.",
+        "quote": "el Banco de España incorporará, en sus ejercicios de planificación estratégica, los compromisos y medidas adecuadas en materia de transparencia y rendición de cuentas, además de los correspondientes indicadores"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
