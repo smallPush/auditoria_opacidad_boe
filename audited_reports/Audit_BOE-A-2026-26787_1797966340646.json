@@ -1,0 +1,82 @@
+{
+  "boe_id": "BOE-A-2026-26787",
+  "title": "Real Decreto-ley 49/2026, de 21 de diciembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+  "timestamp": "2026-12-22T19:05:40.646Z",
+  "publicationDate": "2026-12-22",
+  "department": "Jefatura del Estado",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "El Real Decreto-ley 49/2026 representa una extensión técnica y temporal de las medidas de choque ante la crisis energética derivada del conflicto en Oriente Medio. La norma destaca por su carácter de urgencia al ser dictada por un Gobierno en funciones, justificando su acción en el interés general de proteger el poder adquisitivo y la estabilidad económica. Se observa una estrategia de retirada gradual ('phase out') en la gasolina debido a la estabilización de sus precios (reducción de la ayuda de 20 a 15 céntimos), mientras se mantienen los subsidios más intensos en el gasóleo profesional, agrícola y ferroviario. La transparencia es elevada en cuanto a la cuantificación de las ayudas por unidad de consumo, aunque la brevedad de la prórroga (un mes) sugiere una dependencia total de la evolución geopolítica inmediata y de la conformación de un nuevo Ejecutivo para decisiones de mayor calado estructural.",
+    "resumen_ciudadano": "Este decreto prorroga durante el mes de enero de 2027 diversas ayudas económicas para mitigar el alto coste de la energía y los combustibles causado por el conflicto en Oriente Medio. Entre las medidas principales se incluyen: descuentos en el impuesto de hidrocarburos (20 céntimos/litro para gasóleo y 15 céntimos/litro para gasolina), ayudas directas para transportistas, agricultores, ganaderos y pescadores, y el mantenimiento de las protecciones para consumidores vulnerables (bono social eléctrico y garantía de suministro de agua y energía). Además, las empresas que se beneficien de estas ayudas no podrán realizar despidos por causas económicas relacionadas con esta crisis hasta finales de enero.",
+    "resumen_tweet": "El Gobierno prorroga ayudas por la crisis energética hasta finales de enero de 2027: descuentos al combustible, bono social eléctrico y ayudas al transporte y agricultura. Se prohíben despidos en empresas beneficiarias. #BOE #Transparencia #Crisis",
+    "banderas_rojas": [
+      "El Gobierno actúa en funciones, limitándose a prorrogar medidas de urgencia para el mes de enero de 2027 por razones de interés general.",
+      "Se introduce un criterio de retirada gradual de las ayudas basado en la evolución de la inflación (IPC) por producto.",
+      "Las empresas que reciban estas ayudas tienen prohibido despedir trabajadores por causas relacionadas con la crisis hasta el 31 de enero.",
+      "Las ayudas están condicionadas a la aprobación final por parte de la Comisión Europea según el marco temporal de crisis."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Consumidores vulnerables (mantenimiento del bono social y prohibición de cortes de suministro)",
+        "Sector transporte (ayudas directas y bonificación por litro)",
+        "Agricultores y pescadores (extensión de ayudas al gasóleo)",
+        "Trabajadores de empresas beneficiarias (protección temporal frente al despido)"
+      ],
+      "perdedores": [
+        "Hacienda Pública (pérdida de recaudación por la rebaja de tipos en el Impuesto sobre Hidrocarburos)",
+        "Empresas beneficiarias con excedente de plantilla (restricción a la libertad de despido)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Medidas económicas y sociales de urgencia",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con total claridad el propósito de las prórrogas, el contexto geopolítico que las motiva y el ámbito temporal de aplicación."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos específicos (31 de enero de 2027) y procedimientos claros de cuantificación por litro o tipo de vehículo."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifican con precisión los beneficiarios (transportistas con autorización VDE, VT, VTC, etc.) y los importes de las ayudas (5 céntimos/litro, 5000€/locomotora).",
+        "quote": "El importe de la ayuda ascenderá a 5 céntimos de euro por cada litro de gasóleo utilizado como carburante"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Los criterios de decisión se basan en indicadores objetivos (IPC > 15%), aunque el control del cumplimiento de la prohibición de despidos dependerá de auditorías posteriores.",
+        "quote": "aquellos productos energéticos cuyo IPC del mes de noviembre ha superado en más de un 15 por ciento el IPC del mismo mes del año anterior."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El Gobierno actúa en funciones, limitándose a prorrogar medidas de urgencia para el mes de enero de 2027 por razones de interés general.",
+        "quote": "un Gobierno en funciones únicamente puede proceder al despacho de asuntos ordinarios, salvo casos de urgencia debidamente acreditados o por razones de interés general"
+      },
+      {
+        "finding": "Se introduce un criterio de retirada gradual de las ayudas basado en la evolución de la inflación (IPC) por producto.",
+        "quote": "situando la bajada del tipo de gravamen para el mes de enero de 2027 en 15 céntimos de euro por litro."
+      },
+      {
+        "finding": "Las empresas que reciban estas ayudas tienen prohibido despedir trabajadores por causas relacionadas con la crisis hasta el 31 de enero.",
+        "quote": "las empresas beneficiarias de las ayudas previstas en este real decreto-ley no podrán, hasta el 31 de enero de 2027, efectuar despidos ni ceses de actividad"
+      },
+      {
+        "finding": "Las ayudas están condicionadas a la aprobación final por parte de la Comisión Europea según el marco temporal de crisis.",
+        "quote": "la percepción de las ayudas mencionadas queda vinculada a la eventual adopción de una Decisión de la Comisión europea que declare su compatibilidad"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
