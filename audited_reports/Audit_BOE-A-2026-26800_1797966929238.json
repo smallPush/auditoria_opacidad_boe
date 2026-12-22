@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-26800",
+  "title": "Resolución de 10 de diciembre de 2026, de la Universidad de La Laguna, por la que se nombra Profesor Titular de Universidad a don Salvador Pardo Gordó.",
+  "timestamp": "2026-12-22T19:15:29.238Z",
+  "publicationDate": "2026-12-22",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de una resolución administrativa estándar para el nombramiento de un funcionario docente universitario. El texto es breve, directo y cumple con los requisitos legales de publicidad y notificación. La transparencia es alta en cuanto a la identidad del beneficiario y el puesto asignado, aunque como es habitual en estos extractos, no se detallan las puntuaciones obtenidas en el concurso de acceso previo, remitiendo a resoluciones anteriores para contextualizar el proceso selectivo.",
+    "resumen_ciudadano": "La Universidad de La Laguna ha nombrado formalmente a Salvador Pardo Gordó como Profesor Titular de Universidad en el área de Prehistoria. Este nombramiento es el resultado de un concurso público convocado en septiembre de 2026. El interesado dispone de un plazo de 20 días hábiles para tomar posesión de su plaza a partir de la publicación en el BOE.",
+    "resumen_tweet": "Nombramiento en la Universidad de La Laguna: Salvador Pardo Gordó es el nuevo Profesor Titular de Prehistoria. Plazo de 20 días para la toma de posesión tras su publicación oficial. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Identificación clara del adjudicatario y del área de conocimiento específica.",
+      "Establecimiento de un plazo concreto y perentorio para la efectividad del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Salvador Pardo Gordó"
+      ],
+      "perdedores": [
+        "No aplica (proceso individual de nombramiento tras concurso)"
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Nombramientos de personal docente e investigador",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es explícito y el lenguaje administrativo es estándar y comprensible."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los responsables (Rectorado), los plazos (20 días) y la condición para la eficacia (toma de posesión).",
+        "quote": "El presente nombramiento surtirá plenos efectos a partir de la toma de posesión por la persona interesada"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está plenamente identificado por nombre y el recurso (la plaza docente) está definido por área y departamento.",
+        "quote": "Sr. Salvador Pardo Gordó, Profesor Titular de Universidad, en el área de conocimiento de «Prehistoria» adscrita al Departamento de Geografía e Historia."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican las vías de recurso, los plazos y ante qué órgano se deben interponer en caso de disconformidad.",
+        "quote": "se podrá interponer con carácter potestativo recurso de reposición, en el plazo de un mes, ante el Sr. Rector"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara del adjudicatario y del área de conocimiento específica.",
+        "quote": "Sr. Salvador Pardo Gordó, Profesor Titular de Universidad, en el área de conocimiento de «Prehistoria» adscrita al Departamento de Geografía e Historia."
+      },
+      {
+        "finding": "Establecimiento de un plazo concreto y perentorio para la efectividad del nombramiento.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días, a contar desde el día siguiente a la publicación de la presente en el «Boletín Oficial del Estado»."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
