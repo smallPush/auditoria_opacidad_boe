@@ -1,0 +1,84 @@
+{
+  "boe_id": "BOE-A-2026-26791",
+  "title": "Resolución 6302E/2026, de 16 de diciembre, de la Dirección del Servicio de Tráfico, del Departamento de Interior, Función Pública y Justicia, por la que se establecen medidas especiales de regulación de tráfico y restricciones temporales complementarias a la circulación en la Comunidad Foral de Navarra con motivo de las obras del tramo entre túneles en la duplicación de los túneles de Belate y Almandoz.",
+  "timestamp": "2026-12-22T19:09:50.444Z",
+  "publicationDate": "2026-12-22",
+  "department": "Comunidad Foral de Navarra",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución destaca por su sólida motivación técnica, aportando datos de intensidad de tráfico (IMD) y siniestralidad para justificar restricciones severas. Se basa en una situación de emergencia vial provocada por el cierre de los túneles de Belate en la N-121-A y el riesgo de colapso de la vía alternativa (el puerto de Belate, NA-1210). Un aspecto crítico para la transparencia es el uso de una 'fecha indefinida' para el fin de las restricciones, supeditada al avance de las obras de duplicación. Aunque se delegan facultades excepcionales a los agentes de tráfico para permitir el paso según las condiciones, los criterios para estas decisiones discrecionales no están detallados, lo que podría generar incertidumbre en los transportistas en tiempo real.",
+    "resumen_ciudadano": "El Gobierno de Navarra ha establecido restricciones importantes al tráfico en el eje Pamplona-Behobia (N-121-A) y en el Puerto de Belate (NA-1210) debido a las obras en los túneles. Principalmente, se prohíbe el paso de camiones de gran tonelaje (más de 7.500 kg y 4 ejes) que solo estén de paso por la región entre las 06:00 y las 22:00 horas. Estos camiones deberán usar rutas de peaje como la AP-15 o la A-15. Además, se prohíbe el tránsito de mercancías peligrosas y ciclistas por el puerto de Belate las 24 horas del día. Los vecinos, empresas locales de las comarcas de Baztan, Bidasoa y alrededores, así como servicios de emergencia y transporte público, están exentos de estas prohibiciones siempre que puedan acreditar su destino u origen.",
+    "resumen_tweet": "Navarra restringe el tráfico pesado en la N-121-A y el puerto de Belate por obras en los túneles. Camiones en tránsito prohibidos de 06h a 22h. Prohibición 24h para ciclistas y mercancías peligrosas en el puerto. #BOE #Transparencia #Navarra",
+    "banderas_rojas": [
+      "Motivación basada en datos de tráfico detallados (IMD) y siniestralidad del corredor.",
+      "Cierre indefinido del tramo afectado, lo que genera incertidumbre logística.",
+      "Uso de criterios de excepción por casos imprevistos para acelerar la regulación.",
+      "Se prioriza el tráfico local y de servicios esenciales sobre el transporte internacional de largo recorrido."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Residentes de las comarcas del norte de Navarra (Baztan, Malerreka, etc.) que verán reducido el tráfico pesado en el puerto.",
+        "Servicios de emergencia, que aseguran la viabilidad del puerto para su paso.",
+        "Empresas locales con origen/destino en la zona, que mantienen el acceso permitido."
+      ],
+      "perdedores": [
+        "Empresas de transporte internacional de largo recorrido, que deberán pagar peajes en rutas alternativas.",
+        "Ciclistas y usuarios de vehículos especiales, que tienen prohibido el acceso al puerto de Belate.",
+        "Turistas y usuarios en tránsito que sufrirán mayores tiempos de viaje."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Foral de Navarra",
+    "tipologia": "Regulación de Tráfico",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto y los tramos afectados están perfectamente delimitados con puntos kilométricos y horarios específicos.",
+        "quote": "establecer medidas especiales de regulación del tráfico y restricciones temporales complementarias a la circulación en la Comunidad Foral de Navarra"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican claramente los responsables (Dirección del Servicio de Tráfico) y los agentes encargados de ejecutar la norma (Policía Foral y Guardia Civil).",
+        "quote": "Trasladar la presente resolución a Policía Foral de Navarra, a la Agrupación de Tráfico de la Guardia Civil en Navarra"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se especifican los requisitos documentales necesarios para beneficiarse de las exenciones (DeCA, CMR o albarán).",
+        "quote": "debidamente acreditado mediante Documento electrónico de Control Administrativo (DeCA), Contrato de Transporte Internacional de Mercancías por Carretera (CMR) o albarán."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece el régimen sancionador y las vías de recurso, aunque la decisión de permitir el paso excepcional queda a discreción de los agentes sin criterios reglados publicados.",
+        "quote": "dictará las instrucciones oportunas a los agentes de la autoridad encargados de la gestión del tráfico y la difusión adecuada de la medida."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Motivación basada en datos de tráfico detallados (IMD) y siniestralidad del corredor.",
+        "quote": "en el año 2017 la Intensidad Media Diaria (en adelante IMD) de vehículos en los túneles de Belate y Almandoz se situaba en 8.473 vehículos diarios"
+      },
+      {
+        "finding": "Cierre indefinido del tramo afectado, lo que genera incertidumbre logística.",
+        "quote": "se cierra al tráfico dicho tramo durante las 24 horas del día, desde el viernes 11 de diciembre a las 15:00 horas hasta fecha indefinida."
+      },
+      {
+        "finding": "Uso de criterios de excepción por casos imprevistos para acelerar la regulación.",
+        "quote": "al amparo de la excepción por casos imprevistos y circunstancias excepcionales contemplada en el párrafo segundo del artículo 39.4"
+      },
+      {
+        "finding": "Se prioriza el tráfico local y de servicios esenciales sobre el transporte internacional de largo recorrido.",
+        "quote": "cerca del 87% del tráfico pesado en esta vía, es tráfico internacional de largo recorrido en tránsito (sin origen ni destino en Navarra)"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
