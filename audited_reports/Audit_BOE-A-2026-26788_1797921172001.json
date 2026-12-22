@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-26788",
+  "title": "Real Decreto 1098/2026, de 16 de diciembre, por el que se regula el Registro Central de información sobre violencia contra la infancia y la adolescencia.",
+  "timestamp": "2026-12-22T06:32:52.001Z",
+  "publicationDate": "2026-12-22",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El Real Decreto establece una estructura necesaria para centralizar datos sobre violencia infantil, una laguna histórica en la estadística española. La fortaleza reside en la unificación de fuentes heterogéneas (Justicia, Interior, Sanidad, Educación). Sin embargo, el texto presenta una contradicción habitual en la normativa administrativa: afirma que 'no se prevé incremento del gasto público' a pesar de exigir la creación de un sistema informático centralizado y la interoperabilidad entre múltiples ministerios. El mayor riesgo de transparencia no reside en el acceso a los datos (que se prevén anonimizados por seguridad), sino en la opacidad del proceso de 'anonimización previa' realizado por cada entidad, que podría dificultar el cruce de datos si no se aplican protocolos técnicos idénticos. Además, la adscripción a una Dirección General permite el control ejecutivo, pero se echa en falta una auditoría externa o la obligación de publicar informes anuales detallados de libre acceso ciudadano en el articulado principal.",
+    "resumen_ciudadano": "Este Real Decreto crea un nuevo Registro Central para recopilar y analizar de forma unificada todos los casos de violencia contra menores en España. Hasta ahora, la información estaba dispersa entre policías, juzgados, hospitales y colegios. El registro guardará datos sobre el tipo de violencia (física, sexual, digital, acoso escolar, etc.), el perfil de la víctima y del agresor, y las medidas tomadas. Los datos serán anónimos para proteger la identidad de los menores y se usarán para que el Gobierno pueda diseñar mejores leyes y programas de protección.",
+    "resumen_tweet": "Se crea el Registro Central de violencia contra la infancia para unificar datos de justicia, policía y sanidad. El objetivo: mejores políticas con datos reales y anonimizados. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se incluyen categorías modernas de violencia como la digital (ciberacoso) y la violencia vicaria.",
+      "La responsabilidad de anonimizar los datos recae en cada ministerio antes de enviar la información.",
+      "Se permite la incorporación voluntaria de otras entidades públicas no listadas inicialmente."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Administraciones Públicas (por disponer de mejores datos para planificación)",
+        "Menores de edad (por la mejora potencial de políticas de protección)",
+        "Investigadores y académicos (por el acceso a datos estadísticos unificados)"
+      ],
+      "perdedores": [
+        "Departamentos ministeriales (por la carga de trabajo administrativa adicional de reportar anualmente sin presupuesto extra)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Social",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto y las definiciones de los tipos de violencia son extremadamente claros y exhaustivos, evitando ambigüedades sobre qué debe registrarse.",
+        "quote": "Este real decreto crea el Registro Central de información sobre violencia contra la infancia y la adolescencia (Registro Central) y determina su organización y funcionamiento"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos anuales específicos (primer trimestre) y responsables claros (Dirección General) para la carga de datos.",
+        "quote": "En el primer trimestre de cada año natural, las entidades participantes, relacionadas en el artículo 6.1, deberán suministrar la información correspondiente al año anterior."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque identifica qué datos recoger, afirma que no hay coste económico, lo cual es poco realista para una integración tecnológica de tal envergadura.",
+        "quote": "respecto al principio de eficiencia, no se prevé incremento del gasto público, ni se imponen cargas administrativas."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Asigna el control a la Dirección General y menciona la seguridad del ENS, pero no detalla mecanismos de revisión externa de la calidad de los datos.",
+        "quote": "Corresponde a la Dirección General la gestión, organización y control del registro regulado en el presente real decreto."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se incluyen categorías modernas de violencia como la digital (ciberacoso) y la violencia vicaria.",
+        "quote": "Violencia digital: violencia perpetrada a través de redes sociales, internet, teléfono u otros medios digitales, o tecnológicos, incluido el ciberacoso."
+      },
+      {
+        "finding": "La responsabilidad de anonimizar los datos recae en cada ministerio antes de enviar la información.",
+        "quote": "Las entidades participantes actúan como responsables de los tratamientos de datos personales realizados en sus respectivos ámbitos de competencia, incluidas las operaciones de anonimización"
+      },
+      {
+        "finding": "Se permite la incorporación voluntaria de otras entidades públicas no listadas inicialmente.",
+        "quote": "Podrán incorporarse voluntariamente al Registro Central otras entidades del sector público que dispongan de información relevante, previa autorización de la dirección general"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
