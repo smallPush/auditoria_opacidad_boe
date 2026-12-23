@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26914",
+  "title": "Cuestión de inconstitucionalidad n.º 7500-2026, en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor, aprobado por el Gobierno de la Generalitat de Cataluña.",
+  "timestamp": "2026-12-23T18:55:51.895Z",
+  "publicationDate": "2026-12-23",
+  "department": "Tribunal Constitucional",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La providencia del Tribunal Constitucional es un acto administrativo-judicial de trámite que cumple con la función de informar sobre la admisión de una cuestión de inconstitucionalidad. El texto es breve y puramente procesal. Su principal deficiencia desde la perspectiva de la transparencia ciudadana es que no describe el contenido material del artículo 7.3 del Decreto-ley 9/2022 objeto de duda, obligando al ciudadano a consultar legislación externa para entender qué regulación de los VTC está en riesgo de ser anulada. Sin embargo, cumple estrictamente con los plazos y referencias legales requeridas para este tipo de comunicaciones oficiales.",
+    "resumen_ciudadano": "El Tribunal Constitucional ha decidido estudiar si un apartado específico de la normativa de Cataluña sobre vehículos con conductor (VTC) es contrario a la Constitución Española. El apartado cuestionado es el artículo 7.3 del Decreto-ley 9/2022. Esta publicación sirve de aviso oficial para que las personas o entidades que ya estuvieran personadas en el juicio original en Barcelona puedan presentarse ante el Tribunal Constitucional en un plazo de 15 días si desean defender sus intereses.",
+    "resumen_tweet": "El Tribunal Constitucional admite a trámite la cuestión de inconstitucionalidad sobre el decreto de VTC en Cataluña. Las partes afectadas tienen 15 días para personarse tras la publicación en el #BOE. #Transparencia #VTC #Cataluña",
+    "banderas_rojas": [
+      "Se identifica con precisión la norma autonómica y el artículo específico bajo sospecha de inconstitucionalidad.",
+      "Se establece un plazo concreto y limitado para que las partes interesadas actúen."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Empresas o conductores de VTC que pudieran verse favorecidos si el artículo 7.3 es finalmente declarado inconstitucional.",
+        "Partes recurrentes en el procedimiento abreviado 408-2024 de Barcelona."
+      ],
+      "perdedores": [
+        "Generalitat de Cataluña, cuya normativa queda bajo cuestionamiento judicial.",
+        "Sector del taxi, si el artículo cuestionado suponía una restricción a su competencia (VTC) que ahora podría desaparecer."
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Judicial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la providencia (admitir a trámite) y el objeto (artículo 7.3 de la ley de VTC) están claramente definidos.",
+        "quote": "ha acordado admitir a trámite la cuestión de inconstitucionalidad núm. 7500-2026 planteada por la Sección de lo Contencioso-Administrativo"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El procedimiento para que las partes se personen y el plazo de 15 días son explícitos y fáciles de identificar.",
+        "quote": "podrán personarse ante este Tribunal dentro de los quince días siguientes a la publicación del presente edicto en el «Boletín Oficial del Estado»"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque identifica la norma, no ofrece detalles sobre el contenido del precepto afectado ni sobre los recursos económicos o administrativos que se ponen en juego.",
+        "quote": "en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se citan las bases legales de la Ley Orgánica del Tribunal Constitucional (LOTC), permitiendo el control jurídico del acto, aunque no explica los motivos de la admisión."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la norma autonómica y el artículo específico bajo sospecha de inconstitucionalidad.",
+        "quote": "en relación con el artículo 7.3 del Decreto-ley 9/2022, de 5 de julio, de medidas urgentes en materia de alquiler de vehículos con conductor"
+      },
+      {
+        "finding": "Se establece un plazo concreto y limitado para que las partes interesadas actúen.",
+        "quote": "podrán personarse ante este Tribunal dentro de los quince días siguientes a la publicación del presente edicto"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
