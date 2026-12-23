@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-26928",
+  "title": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se nombra personal estatutario fijo, en la categoría de personal no sanitario, y se declara desierta plaza de personal sanitario, en la categoría de Facultativo Especialista de Área.",
+  "timestamp": "2026-12-23T18:58:47.514Z",
+  "publicationDate": "2026-12-23",
+  "department": "Ministerio de Sanidad",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto administrativo estándar para la finalización de un proceso selectivo de personal estatutario en la Organización Nacional de Trasplantes. El texto es breve, directo y cumple con los requisitos legales de publicidad. Proporciona seguridad jurídica al identificar claramente a la persona nombrada y los plazos para la toma de posesión. No obstante, no se ofrecen explicaciones detalladas sobre por qué la plaza de Facultativo Especialista ha quedado desierta, aunque esto suele ser habitual en este tipo de resoluciones finales de nombramiento, remitiendo implícitamente a las actas del proceso selectivo previo.",
+    "resumen_ciudadano": "El Ministerio de Sanidad ha finalizado un proceso de selección para la Organización Nacional de Trasplantes. En consecuencia, se ha nombrado oficialmente a Marina Álvarez Miranda como personal fijo en la categoría de gestión administrativa. Por otro lado, la plaza que se ofrecía para un médico especialista (Facultativo Especialista de Área) ha quedado vacante al no haber sido adjudicada. La persona nombrada dispone de 15 días naturales (o un mes si debe mudarse) para incorporarse a su puesto.",
+    "resumen_tweet": "Sanidad nombra personal fijo de gestión en la Organización Nacional de Trasplantes y declara desierta una plaza de médico especialista. La toma de posesión debe realizarse en un máximo de 15 días. #BOE #Transparencia #Sanidad",
+    "banderas_rojas": [
+      "Se identifica con nombre, apellidos y NIF parcial a la persona que obtiene la plaza fija.",
+      "Una de las plazas ofertadas de nivel facultativo no ha sido cubierta en este proceso.",
+      "Se especifican con precisión los plazos administrativos para la incorporación al puesto de trabajo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Marina Álvarez Miranda (obtiene plaza fija en la Administración Pública)",
+        "Organización Nacional de Trasplantes (cubre una vacante administrativa)"
+      ],
+      "perdedores": [
+        "Potenciales candidatos a la plaza de Facultativo Especialista de Área (la plaza queda desierta)",
+        "Sistema sanitario (pierde la oportunidad inmediata de incorporar un médico especialista fijo en esta convocatoria)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es inequívoco: nombrar a una persona y dejar una plaza vacante tras un proceso de concurso previo.",
+        "quote": "se convocó proceso selectivo para el acceso a la condición de personal estatutario fijo en plazas de las categorías de personal sanitario y personal de gestión y servicios"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos claros para la toma de posesión y el lugar donde debe realizarse el trámite.",
+        "quote": "La toma de posesión se deberá efectuar dentro del plazo de quince días naturales a partir de la publicación de la presente resolución."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica nominalmente al destinatario del nombramiento y la categoría profesional exacta de la plaza."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La resolución indica claramente los recursos administrativos y judiciales disponibles, así como los plazos y órganos ante los que presentarlos.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse, con carácter potestativo, recurso de reposición ante la Subsecretaría de Sanidad"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con nombre, apellidos y NIF parcial a la persona que obtiene la plaza fija.",
+        "quote": "Nombrar personal estatutario fijo en la plaza de personal no sanitario de la categoría de Técnico de Gestión de la Función Administrativa a la persona aspirante aprobada"
+      },
+      {
+        "finding": "Una de las plazas ofertadas de nivel facultativo no ha sido cubierta en este proceso.",
+        "quote": "Declarar desierta la plaza correspondiente a personal sanitario en la categoría de Facultativo Especialista de Área, según se detalla en el anexo de esta resolución."
+      },
+      {
+        "finding": "Se especifican con precisión los plazos administrativos para la incorporación al puesto de trabajo.",
+        "quote": "La toma de posesión se deberá efectuar dentro del plazo de quince días naturales a partir de la publicación de la presente resolución."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
