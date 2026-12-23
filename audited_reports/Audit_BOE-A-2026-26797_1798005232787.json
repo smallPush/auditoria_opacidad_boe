@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-26797",
+  "title": "Resolución de 15 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se nombra personal estatutario fijo de la categoría de Titulado/a Especialista en Ciencias de la Salud: Cirugía General y del Aparato Digestivo.",
+  "timestamp": "2026-12-23T05:53:52.787Z",
+  "publicationDate": "2026-12-22",
+  "department": "Ministerio de Sanidad",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo estándar de nombramiento de personal estatutario fijo tras superar un proceso selectivo de oposición. La resolución es técnica, precisa y cumple con los estándares de transparencia necesarios para que los afectados conozcan sus derechos y obligaciones. Identifica claramente a los adjudicatarios, sus destinos y los plazos legales para la toma de posesión y posibles recursos. No presenta opacidad en su estructura, aunque como es habitual en estos trámites, no detalla la remuneración ni la dotación presupuestaria específica de las plazas, remitiendo implícitamente a las leyes de presupuestos y tablas salariales vigentes.",
+    "resumen_ciudadano": "El Instituto Nacional de Gestión Sanitaria (INGESA) ha nombrado oficialmente a tres nuevos cirujanos especialistas como personal fijo. Dos de ellos han sido destinados al Hospital Universitario de Melilla y uno al Hospital Universitario de Ceuta. Los seleccionados disponen de un plazo de 15 días naturales para incorporarse a su puesto (o un mes si el destino implica cambiar de ciudad de residencia). La resolución también detalla cómo se puede reclamar o recurrir esta decisión si fuera necesario.",
+    "resumen_tweet": "El INGESA nombra a 3 especialistas en Cirugía General para los hospitales de Ceuta y Melilla. Los adjudicatarios tienen 15 días para tomar posesión de su plaza tras el proceso selectivo. #BOE #Transparencia #Sanidad",
+    "banderas_rojas": [
+      "Se identifican nominalmente tres adjudicatarios de plazas fijas en la especialidad de Cirugía General y del Aparato Digestivo.",
+      "Los destinos están claramente asignados a los hospitales universitarios de las ciudades autónomas de Ceuta y Melilla.",
+      "El documento establece plazos diferenciados para la toma de posesión según la residencia del nombrado."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Navil Abdelkader Mohamed (plaza fija en Melilla)",
+        "Asnel Dorisme Durena (plaza fija en Melilla)",
+        "Claudia Ramos Montes (plaza fija en Ceuta)"
+      ],
+      "perdedores": [
+        "Cualquier aspirante que haya finalizado el proceso y no figure en la lista definitiva por no cumplir los requisitos finales o no obtener puntuación suficiente."
+      ]
+    },
+    "comunidad_autonoma": "Ceuta y Melilla",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es explícito: el nombramiento de personal fijo en una categoría médica específica tras un proceso de selección previo.",
+        "quote": "se convocó proceso selectivo para acceso a la condición de personal estatutario fijo en la categoría de Titulado/a Especialista en Ciencias de la Salud"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican con claridad los plazos de ejecución (toma de posesión) y el lugar físico donde debe realizarse el trámite.",
+        "quote": "La toma de posesión se llevará a efecto en la Dirección Gerencia del Área Sanitaria correspondiente."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios finales están identificados con DNI parcial, nombre y destino geográfico exacto en el anexo."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan exhaustivamente las vías de recurso, plazos y órganos competentes tanto en vía administrativa como judicial."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifican nominalmente tres adjudicatarios de plazas fijas en la especialidad de Cirugía General y del Aparato Digestivo.",
+        "quote": "Nombrar a las personas que figura en el anexo de la presente resolución personal estatutario fijo de la categoría de Titulado/a Especialista"
+      },
+      {
+        "finding": "El documento establece plazos diferenciados para la toma de posesión según la residencia del nombrado.",
+        "quote": "quince días naturales a partir de la publicación de la presente resolución. Dicho plazo será de un mes cuando suponga cambio de localidad"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
