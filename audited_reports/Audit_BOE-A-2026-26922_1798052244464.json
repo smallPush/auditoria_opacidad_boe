@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-26922",
+  "title": "Acuerdo de 15 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 15 de septiembre de 2026, en la Escuela Judicial.",
+  "timestamp": "2026-12-23T18:57:24.464Z",
+  "publicationDate": "2026-12-23",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo estándar de resolución de un concurso de méritos para la provisión de un puesto de trabajo en la Escuela Judicial. Destaca por su transparencia en cuanto a la identificación de la persona adjudicataria y la justificación de la elección, señalando explícitamente que fue la única candidata que superó la puntuación mínima. No se aprecian anomalías significativas, siguiendo el procedimiento habitual de publicación en el BOE para este tipo de nombramientos del Consejo General del Poder Judicial.",
+    "resumen_ciudadano": "La Comisión Permanente del Consejo General del Poder Judicial ha finalizado el proceso de selección convocado en septiembre de 2026 para el puesto de Jefatura de Unidad en la Escuela Judicial. La plaza ha sido asignada a Elena Santamaría Flores, quien pertenece al Cuerpo de Gestión de la Administración Civil del Estado. Según el texto, fue la única persona que logró aprobar todas las fases con la puntuación mínima necesaria. El acuerdo establece que dispone de tres días para incorporarse si no cambia de residencia, o de un mes si tiene que mudarse. También se indican los recursos legales posibles por si alguien desea impugnar la decisión.",
+    "resumen_tweet": "El CGPJ nombra a Elena Santamaría Flores jefa de unidad en la Escuela Judicial tras ser la única candidata en superar la puntuación mínima del concurso de méritos. #BOE #Transparencia #PoderJudicial",
+    "banderas_rojas": [
+      "Identificación clara de la adjudicataria del puesto y su procedencia administrativa.",
+      "Especificación de que solo una persona superó el corte de puntuación de la convocatoria.",
+      "Determinación de los plazos administrativos para el cese y la toma de posesión del nuevo cargo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Elena Santamaría Flores (adjudicataria de la plaza)"
+      ],
+      "perdedores": [
+        "Resto de candidatos al concurso que no superaron la puntuación mínima exigida"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define perfectamente el objeto (resolver un concurso de méritos) y el puesto específico (jefatura de unidad en la Escuela Judicial)."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detallan con precisión los plazos de toma de posesión, el momento de inicio del cómputo y el órgano responsable."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario es único e identificable. Se vincula a un puesto de trabajo concreto en la estructura del CGPJ.",
+        "quote": "se adjudica el puesto a Elena Santamaría Flores, con DNI ***1687**, funcionaria del Cuerpo de Gestión de la Administración Civil del Estado"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican claramente las vías de recurso administrativo y judicial, así como los plazos y órganos ante los que presentarlos.",
+        "quote": "Contra el presente acuerdo se podrá interponer recurso contencioso-administrativo ante la Sala de lo Contencioso-administrativo del Tribunal Supremo"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara de la adjudicataria del puesto y su procedencia administrativa.",
+        "quote": "se adjudica el puesto a Elena Santamaría Flores, con DNI ***1687**, funcionaria del Cuerpo de Gestión de la Administración Civil del Estado"
+      },
+      {
+        "finding": "Especificación de que solo una persona superó el corte de puntuación de la convocatoria.",
+        "quote": "única candidata que ha superado la puntuación mínima exigida en las dos fases del concurso"
+      },
+      {
+        "finding": "Determinación de los plazos administrativos para el cese y la toma de posesión del nuevo cargo.",
+        "quote": "el plazo de toma de posesión será de tres días hábiles, si no implica cambio de residencia de la persona adjudicataria o de un mes si comporta cambio de residencia"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
