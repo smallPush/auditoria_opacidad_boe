@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-26912",
+  "title": "Recurso de inconstitucionalidad n.º 7784-2026, en relación con determinados preceptos de la Ley 5/2026, de 31 de julio, de medidas fiscales, de gestión administrativa y financiera y de organización de la Generalitat.",
+  "timestamp": "2026-12-23T18:45:29.718Z",
+  "publicationDate": "2026-12-23",
+  "department": "Tribunal Constitucional",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "Este documento es una providencia del Tribunal Constitucional que admite a trámite un recurso del Gobierno central contra múltiples modificaciones legislativas de la Generalitat Valenciana. Lo más relevante es la suspensión automática de casi todos los artículos impugnados debido a la prerrogativa constitucional del Presidente del Gobierno (Art. 161.2 CE). El texto destaca por su extrema precisión técnica, llegando a impugnar palabras sueltas como 'duradero' o 'afectiva', lo que indica un conflicto competencial profundo en áreas de fuerte carga ideológica y social: vivienda, identidad LGTBI, extranjería (a través de requisitos de empadronamiento de hasta 15 años) y seguridad ciudadana (prohibición de prendas que oculten el rostro). Es un documento de alta transparencia procedimental, pero que deja en el aire la situación jurídica de quienes ya estuvieran afectados por las leyes valencianas desde su entrada en vigor hasta esta suspensión.",
+    "resumen_ciudadano": "El Tribunal Constitucional ha paralizado provisionalmente varias reformas legales aprobadas por la Generalitat Valenciana tras un recurso presentado por el Gobierno de España. Entre las medidas suspendidas se encuentran: la exigencia de llevar 15 años empadronado para acceder a viviendas protegidas, la prohibición de entrar con el rostro cubierto (por ejemplo, con velo integral) en edificios públicos o transportes, y diversos cambios en las leyes de igualdad LGTBI, salud y servicios sociales. Esta suspensión significa que, mientras el tribunal dicta una sentencia definitiva, estas normas valencianas no pueden aplicarse. El conflicto principal reside en si la Comunidad Valenciana se ha extralimitado en sus funciones o si estas normas vulneran derechos fundamentales o leyes básicas del Estado.",
+    "resumen_tweet": "El Tribunal Constitucional suspende artículos clave de la 'Ley Ómnibus' valenciana: fin provisional a los 15 años de residencia para vivienda y a la prohibición de ocultar el rostro en espacios públicos. #BOE #Transparencia #ComunitatValenciana",
+    "banderas_rojas": [
+      "Suspensión cautelar automática de la normativa autonómica por invocación del artículo 161.2 de la Constitución.",
+      "Impugnación de requisitos de residencia extremadamente largos (15 años) para el acceso a la vivienda.",
+      "Conflicto sobre el uso de prendas que cubren el rostro en espacios públicos bajo competencia de la policía local.",
+      "Diferenciación de la eficacia de la suspensión entre las partes y los ciudadanos en general."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Gobierno de España (logra la suspensión inmediata)",
+        "Personas migrantes o residentes que no cumplían los 15 años de empadronamiento para vivienda",
+        "Usuarios de prendas religiosas o culturales que cubren el rostro (temporalmente)"
+      ],
+      "perdedores": [
+        "Generalitat Valenciana (ven paralizada su agenda legislativa)",
+        "Partidarios de endurecer los requisitos de acceso a ayudas sociales por tiempo de residencia"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Recurso de Inconstitucionalidad",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El documento es exhaustivo al enumerar cada artículo, apartado e incluso incisos literales sujetos a impugnación, sin dejar lugar a dudas sobre el objeto del proceso."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican claramente las fechas de efectos de la suspensión tanto para las partes implicadas como para el público general."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica perfectamente las leyes y artículos anteriores que son objeto de cambio, facilitando la trazabilidad jurídica, aunque no detalla recursos económicos por ser una providencia judicial.",
+        "quote": "artículo 44, apartado Uno, por el que se modifican los apartados 1 y 3 del artículo 2 de la Ley 2/2017, de 3 de febrero, por la función social de la vivienda"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Cita las bases legales que permiten la suspensión y el órgano responsable (Pleno del TC), aunque no explica en este texto los motivos de fondo del recurso del Gobierno.",
+        "quote": "por el presidente del Gobierno se ha invocado el art. 161.2 de la Constitución, lo que, a su tenor y conforme dispone el art. 30 LOTC, produce la suspensión"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Suspensión cautelar automática de la normativa autonómica por invocación del artículo 161.2 de la Constitución.",
+        "quote": "produce la suspensión de la vigencia y aplicación de los preceptos impugnados, a excepción del artículo 71"
+      },
+      {
+        "finding": "Impugnación de requisitos de residencia extremadamente largos (15 años) para el acceso a la vivienda.",
+        "quote": "acreditado mediante un acumulado histórico de empadronamiento efectivo de al menos quince años en cualquier municipio de España"
+      },
+      {
+        "finding": "Conflicto sobre el uso de prendas que cubren el rostro en espacios públicos bajo competencia de la policía local.",
+        "quote": "restringir el uso de prendas o accesorios que oculten sustancialmente el rostro, por razones de seguridad organizativa"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
