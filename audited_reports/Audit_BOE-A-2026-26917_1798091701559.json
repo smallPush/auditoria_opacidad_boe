@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-26917",
+  "title": "Orden HAC/1382/2026, de 15 de diciembre, por la que se aprueba el modelo 576 «Impuesto Especial sobre Determinados Medios de Transporte. Autoliquidación», se determinan la forma y procedimiento para su presentación, y se modifican: la Orden EHA/1981/2005, de 21 de junio; Orden EHA/3851/2007, de 26 de diciembre; Orden EHA/3496/2009, de 17 de diciembre, y Orden HAC/171/2021, de 25 de febrero.",
+  "timestamp": "2026-12-24T05:55:01.559Z",
+  "publicationDate": "2026-12-23",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La Orden HAC/1382/2026 representa un esfuerzo de consolidación normativa para simplificar la gestión del impuesto de matriculación, unificando criterios que anteriormente estaban dispersos. El elemento más significativo es el inicio de la gestión compartida con la Agencia Tributaria de Cataluña, lo que implica una descentralización operativa basada en un convenio previo. Sin embargo, el texto es vago al definir la 'progresividad' de esta colaboración, lo que impide conocer el calendario exacto de transferencia de funciones. Además, la obligatoriedad de la presentación electrónica, aunque eficiente para la administración, consolida la exclusión de ciudadanos sin medios o habilidades digitales, sin prever alternativas físicas. La transparencia es alta en cuanto a procedimientos técnicos, pero baja en cuanto al control público sobre la efectividad del nuevo convenio con Cataluña.",
+    "resumen_ciudadano": "Esta norma actualiza y unifica los formularios para pagar el impuesto de matriculación de vehículos (modelo 576), solicitar exenciones (modelo 05) o pedir devoluciones (modelo 568). El cambio más relevante es que la Agencia Tributaria de Cataluña colaborará ahora con la Agencia Estatal en la gestión de este impuesto para los contribuyentes residentes en Cataluña. Se establece que todos los trámites deben realizarse obligatoriamente por internet, ya sea directamente por el interesado o a través de gestores autorizados. También se fijan plazos claros: generalmente, el trámite debe hacerse antes de que el vehículo esté matriculado o en los 15 días siguientes a su adquisición si no requiere matriculación inmediata.",
+    "resumen_tweet": "Nueva Orden HAC/1382/2026: Se actualiza el modelo 576 del impuesto de matriculación y se inicia la gestión compartida entre la AEAT y la Agencia Tributaria de Cataluña. Trámites electrónicos obligatorios. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se unifican normas sobre el modelo 576 que antes estaban repartidas en distintas órdenes ministeriales.",
+      "Se inicia una gestión tributaria compartida para los contribuyentes con domicilio fiscal en Cataluña.",
+      "Se establece la obligatoriedad total de la tramitación por vía electrónica a través de internet."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Agencia Tributaria de Cataluña (gana competencias en la gestión del impuesto)",
+        "Gestores administrativos (procedimiento más estandarizado y claro)",
+        "Agencia Estatal de Administración Tributaria (simplifica su normativa dispersa)"
+      ],
+      "perdedores": [
+        "Ciudadanos con brecha digital (obligatoriedad de internet sin alternativa física)",
+        "Contribuyentes en Cataluña (pueden enfrentar incertidumbre por la aplicación progresiva del convenio)"
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Orden Ministerial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "La orden define con precisión su objeto (modificar modelos tributarios) y el alcance de las obligaciones para los contribuyentes."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detallan con claridad los plazos de presentación, los responsables del pago y el procedimiento administrativo a seguir.",
+        "quote": "La presentación del modelo 576, se efectuará una vez solicitada la matriculación definitiva del medio de transporte y antes de que la misma se haya producido."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica claramente a los destinatarios (contribuyentes y residentes en Cataluña), aunque no especifica los recursos financieros destinados al convenio de colaboración.",
+        "quote": "el domicilio fiscal de los sujetos pasivos se encuentre dentro del territorio de la Comunidad Autónoma de Cataluña."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se establecen mecanismos de validación para colaboradores sociales (colegios profesionales), pero no se definen indicadores de seguimiento para la colaboración entre agencias tributarias.",
+        "quote": "La Agencia Estatal de Administración Tributaria, una vez recibidos los datos del visado, asignará un Número de Referencia de Encomienda a la presentación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se unifican normas sobre el modelo 576 que antes estaban repartidas en distintas órdenes ministeriales.",
+        "quote": "En cuanto al modelo 576, se unifican las disposiciones relativas a su presentación, actualmente dispersas en varias órdenes."
+      },
+      {
+        "finding": "Se inicia una gestión tributaria compartida para los contribuyentes con domicilio fiscal en Cataluña.",
+        "quote": "La presentación del modelo 576 por vía electrónica por parte de los sujetos pasivos cuyo domicilio fiscal se encuentre dentro de la Comunidad Autónoma de Cataluña se podrá efectuar con la colaboración de la Agencia Tributaria de Cataluña"
+      },
+      {
+        "finding": "Se establece la obligatoriedad total de la tramitación por vía electrónica a través de internet.",
+        "quote": "la presentación del modelo 576, se efectuará de forma obligatoria por vía electrónica a través de Internet, en la sede electrónica de la Agencia Estatal de Administración Tributaria."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
