@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-27039",
+  "title": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+  "timestamp": "2026-12-24T18:37:41.376Z",
+  "publicationDate": "2026-12-24",
+  "department": "Cortes Generales",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo-parlamentario de carácter preceptivo. Su función no es detallar la norma, sino certificar que el Congreso de los Diputados (a través de su Diputación Permanente) ha validado la legislación de urgencia dictada por el Gobierno. Se observa una transparencia formal elevada, ya que identifica claramente el órgano decisor, la fecha y la norma objeto de convalidación. Sin embargo, para una auditoría de contenido, el documento es dependiente al 100% del Real Decreto-ley 42/2026; un ciudadano no puede conocer sus derechos solo con este texto, aunque se le proporciona la referencia exacta para localizarlo.",
+    "resumen_ciudadano": "El Congreso de los Diputados ha confirmado la validez definitiva del Real Decreto-ley 42/2026. Esto significa que las reformas legales que permiten adaptar la jornada de trabajo, los nuevos permisos por fallecimiento (duelo), las ayudas para la prestación de ayuda para morir y las medidas para el cuidado de hijos menores ya son definitivas. Esta resolución afecta tanto a trabajadores del sector privado (Estatuto de los Trabajadores) como a funcionarios y empleados públicos (Estatuto Básico del Empleado Público).",
+    "resumen_tweet": "El Congreso convalida el RDL 42/2026: se confirman definitivamente las mejoras en permisos por duelo, adaptación de jornada y cuidados para trabajadores y funcionarios. #BOE #Transparencia #DerechosLaborales",
+    "banderas_rojas": [
+      "La decisión fue tomada por la Diputación Permanente y no por el Pleno, lo que indica que el Congreso no estaba en periodo ordinario de sesiones.",
+      "El documento especifica las cuatro áreas clave de la reforma laboral: jornada, duelo, ayuda para morir y cuidado de menores."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Trabajadores del sector privado (mejoras en conciliación y duelo)",
+        "Empleados públicos (adaptación de jornada)",
+        "Familias (permisos por nacimiento y cuidado)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, es un trámite de ratificación de derechos ya otorgados por decreto."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Resolución parlamentaria (Convalidación)",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del documento (hacer pública la convalidación) es explícito y el lenguaje es técnico pero directo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El procedimiento de convalidación parlamentaria está completado y se ordena su publicación para que tenga efectos públicos.",
+        "quote": "Se ordena la publicación para general conocimiento."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no detalla cuantías, identifica con precisión los textos legales afectados y, por tanto, a los destinatarios (trabajadores y empleados públicos)."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El control democrático se ejerce mediante la votación en la Diputación Permanente, identificando al responsable de la resolución.",
+        "quote": "Palacio del Congreso de los Diputados, 22 de diciembre de 2026.–La Presidenta del Congreso de los Diputados, Francina Armengol Socias."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "La decisión fue tomada por la Diputación Permanente y no por el Pleno, lo que indica que el Congreso no estaba en periodo ordinario de sesiones.",
+        "quote": "la Diputación Permanente del Congreso de los Diputados, en su sesión del día de hoy, acordó convalidar el Real Decreto-ley 42/2026"
+      },
+      {
+        "finding": "El documento especifica las cuatro áreas clave de la reforma laboral: jornada, duelo, ayuda para morir y cuidado de menores.",
+        "quote": "en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
