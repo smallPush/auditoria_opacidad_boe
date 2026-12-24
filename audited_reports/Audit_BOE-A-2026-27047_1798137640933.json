@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-27047",
+  "title": "Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Justicia, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 19 de octubre de 2026.",
+  "timestamp": "2026-12-24T18:40:40.933Z",
+  "publicationDate": "2026-12-24",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "Se trata de una resolución estándar de nombramiento por libre designación, un sistema que permite a la administración elegir discrecionalmente entre funcionarios que cumplen los requisitos. El texto cumple estrictamente con la legalidad administrativa al citar las leyes habilitantes y el procedimiento seguido, así como los recursos posibles. Sin embargo, como es habitual en la 'libre designación', no se detallan los méritos específicos que han decantado la balanza hacia la candidata elegida frente a otros posibles aspirantes, lo que limita la transparencia sobre la idoneidad técnica comparativa. La trazabilidad del puesto es excelente gracias al código de puesto y nivel administrativo.",
+    "resumen_ciudadano": "El Ministerio de la Presidencia, Justicia y Relaciones con las Cortes ha adjudicado el puesto de Subdirector/a Adjunto/a en la Subdirección General de Programación y Gestión Económica del Servicio Público de Justicia. La persona seleccionada mediante el sistema de libre designación (puesto de confianza técnica) es Irene Rodal Rodríguez. El puesto tiene un nivel 29 y se ubica en Madrid. La resolución detalla los plazos para la toma de posesión y los recursos que se pueden interponer si alguien no está de acuerdo con la decisión.",
+    "resumen_tweet": "Nombramiento en el Ministerio de Justicia: Irene Rodal Rodríguez es designada Subdirectora Adjunta de Programación y Gestión Económica (Nivel 29). Proceso de libre designación completado. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Identificación precisa del puesto y la adjudicataria mediante códigos administrativos y personales.",
+      "Se especifica que la decisión se toma a propuesta de una dirección general específica, definiendo la cadena de mando.",
+      "Uso de un sistema de libre designación que permite la discrecionalidad en la elección del personal funcionario."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Irene Rodal Rodríguez (obtiene el puesto de Nivel 29)"
+      ],
+      "perdedores": [
+        "Otros posibles candidatos que cumplieran los requisitos de la convocatoria de octubre de 2026 y no fueron seleccionados."
+      ]
+    },
+    "comunidad_autonoma": "Madrid",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito y el alcance (un puesto concreto) está perfectamente definido sin ambigüedades.",
+        "quote": "Esta Secretaría de Estado dispone resolver la referida convocatoria según se detalla en el anexo de la presente resolución."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen claramente los plazos y normas de toma de posesión, así como la autoridad responsable del nombramiento.",
+        "quote": "El régimen de toma de posesión del destino adjudicado será el establecido en el artículo 48, al que remite el 57"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El documento identifica al destinatario, el puesto de origen, el de destino y el código de identificación de la plaza de forma exhaustiva."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se mencionan los recursos administrativos, no existe información sobre por qué se eligió a esta persona frente a otros candidatos, lo cual es intrínseco a la libre designación."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se especifica que la decisión se toma a propuesta de una dirección general específica, definiendo la cadena de mando.",
+        "quote": "A propuesta de la persona titular de la Dirección General para la Eficiencia del Servicio Público de Justicia"
+      },
+      {
+        "finding": "Uso de un sistema de libre designación que permite la discrecionalidad en la elección del personal funcionario.",
+        "quote": "se anunció para su cobertura, por el procedimiento de libre designación, un puesto de trabajo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
