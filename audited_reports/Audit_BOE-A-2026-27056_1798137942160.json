@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-27056",
+  "title": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-24T18:45:42.160Z",
+  "publicationDate": "2026-12-24",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "El documento es un anuncio de convocatoria para puestos de libre designación o concurso en la administración local, cumpliendo con la formalidad legal de publicidad en el BOE. Su principal limitación desde la perspectiva de transparencia proactiva es que es un extracto que remite íntegramente a las bases publicadas en el Boletín Oficial de la Comunidad de Madrid (BOCM), lo que obliga al ciudadano a realizar una búsqueda adicional para conocer requisitos, baremos y salarios. No se detallan las funciones de los puestos ni la composición del órgano de selección en este texto, delegando toda la rendición de cuentas a documentos externos.",
+    "resumen_ciudadano": "El Ayuntamiento de Rivas-Vaciamadrid abre el proceso para cubrir cuatro puestos de Jefatura de Departamento (Gestión Tributaria, Organización y Función Pública, Bibliotecas y Formación Sociocultural). El sistema de selección es por concurso, lo que implica una valoración de méritos previos. Los interesados tienen un plazo de 15 días hábiles para presentar su solicitud a partir del día siguiente de la publicación en el BOE.",
+    "resumen_tweet": "El Ayuntamiento de Rivas-Vaciamadrid convoca 4 plazas de Jefatura de Departamento (Tributos, Bibliotecas, etc.) por concurso. 15 días hábiles para solicitudes. #BOE #Transparencia #EmpleoPublico",
+    "banderas_rojas": [
+      "Dependencia absoluta de una publicación externa para conocer los detalles esenciales de la convocatoria.",
+      "Identificación clara de los puestos ofertados y su clasificación técnica."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios de carrera que cumplan los requisitos de las subescalas técnicas y busquen promoción interna en Rivas-Vaciamadrid."
+      ],
+      "perdedores": [
+        "Ciudadanos externos a la administración (al ser concurso, suele restringirse a personal funcionario) y aspirantes con dificultades de acceso a prensa oficial autonómica."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución y los puestos a cubrir están perfectamente definidos en cuanto a su denominación y escala profesional."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El plazo de presentación está claramente delimitado y vinculado a un evento futuro cierto (la publicación en el BOE).",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque identifica los puestos, no menciona recursos económicos (salario, complementos) ni los requisitos técnicos específicos de los aspirantes en el texto.",
+        "quote": "Un puesto de Jefatura de Departamento de Organización y Función Pública, perteneciente a la escala de Administración General/Especial, subescala Técnica."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se indica que habrá anuncios sucesivos pero se remite a las bases para conocer los canales y mecanismos de control o impugnación.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Dependencia absoluta de una publicación externa para conocer los detalles esenciales de la convocatoria.",
+        "quote": "En el «Boletín Oficial de la Comunidad de Madrid» número 297, de 11 de diciembre de 2026, se han publicado las bases"
+      },
+      {
+        "finding": "Identificación clara de los puestos ofertados y su clasificación técnica.",
+        "quote": "Un puesto de Jefatura de Departamento de Gestión tributaria, perteneciente a la escala de Administración General/Especial, subescala Técnica."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
