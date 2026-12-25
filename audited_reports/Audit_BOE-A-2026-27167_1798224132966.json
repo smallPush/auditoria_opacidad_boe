@@ -1,0 +1,64 @@
+{
+  "boe_id": "BOE-A-2026-27167",
+  "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Los Realejos (Santa Cruz de Tenerife), referente a la convocatoria para proveer una plaza.",
+  "timestamp": "2026-12-25T18:42:12.966Z",
+  "publicationDate": "2026-12-25",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución del Ayuntamiento de Los Realejos para proveer una plaza de Subinspector de la Policía Local es un acto administrativo estándar. Sin embargo, desde una perspectiva de transparencia ciudadana, presenta la habitual fragmentación de información: el BOE actúa meramente como un disparador de plazos, obligando al interesado a consultar el Boletín Oficial de la Provincia para conocer los requisitos reales. No se detectan anomalías graves, pero la dependencia de remisiones externas dificulta el acceso directo a la información.",
+    "resumen_ciudadano": "El Ayuntamiento de Los Realejos (Santa Cruz de Tenerife) abre el plazo de inscripción para una plaza de Subinspector/a de la Policía Local. Esta plaza se cubrirá mediante el sistema de concurso-oposición y está reservada para promoción interna (personal que ya trabaja en el ayuntamiento y desea ascender). El plazo para presentar las solicitudes es de 20 días hábiles a partir del día siguiente a la publicación en el BOE.",
+    "resumen_tweet": "Convocatoria en Los Realejos (#Tenerife) para 1 plaza de Subinspector de Policía Local (promoción interna). 20 días para solicitudes tras publicación en el BOE. Más info en las bases del BOP. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "La normativa detallada (las bases) no se incluye en el BOE, sino que se remite al Boletín Oficial de la Provincia.",
+      "El plazo de inscripción queda fijado con precisión temporal respecto a la publicación nacional."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Agentes de la Policía Local de Los Realejos que cumplan los requisitos para el ascenso por promoción interna."
+      ],
+      "perdedores": [
+        "Ciudadanos externos que aspiren a esta plaza, ya que es exclusiva para el turno de promoción interna."
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es explícito: convocar una plaza específica bajo un sistema administrativo concreto.",
+        "quote": "Una plaza de Subinspector/a, perteneciente a la escala de Administración Especial, subescala Servicios especiales"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente el plazo de 20 días hábiles y el punto de inicio del cómputo.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el destinatario (aspirantes a promoción interna) y la plaza objeto de la convocatoria."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "El control de los anuncios posteriores se remite a las bases publicadas en otro boletín, lo que añade un paso extra de seguimiento."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El plazo de inscripción queda fijado con precisión temporal respecto a la publicación nacional.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
