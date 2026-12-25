@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-27170",
+  "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Torrox (Málaga), referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-25T18:44:46.526Z",
+  "publicationDate": "2026-12-25",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "El documento es una resolución administrativa estándar para la convocatoria de empleo público a nivel local. Destaca por su brevedad, limitándose a informar sobre la apertura del plazo de solicitudes y remitir al Boletín Oficial de la Provincia (BOP) para el contenido íntegro de las bases. Si bien cumple con la legalidad de publicación, obliga al ciudadano a consultar múltiples fuentes (BOP, BOJA y BOE) para obtener la información completa de los requisitos y el baremo de méritos, lo cual supone una fragmentación de la información que dificulta la fiscalización inmediata.",
+    "resumen_ciudadano": "El Ayuntamiento de Torrox (Málaga) convoca cinco plazas de conserje. Cuatro de estas plazas son de acceso libre y una está reservada para personas con discapacidad. El proceso de selección será mediante el sistema de concurso-oposición (valoración de experiencia/méritos y examen). Los interesados tienen un plazo de veinte días hábiles, empezando a contar desde el día siguiente a la publicación de este anuncio en el BOE, para presentar sus solicitudes siguiendo las instrucciones detalladas en las bases publicadas previamente en el Boletín de la Provincia de Málaga.",
+    "resumen_tweet": "Ayuntamiento de Torrox (Málaga) convoca 5 plazas de Conserje (4 libres + 1 discapacidad) por concurso-oposición. 20 días hábiles para solicitudes desde mañana. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se delega la transparencia de los detalles de la convocatoria a un boletín de nivel inferior (provincial).",
+      "Diferenciación clara entre plazas de turno libre y plazas reservadas por cupo de discapacidad."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personas en búsqueda de empleo público en el área de Málaga",
+        "Personas con discapacidad que cuentan con una plaza reservada específica"
+      ],
+      "perdedores": [
+        "Aspirantes que no realicen el seguimiento de los tres boletines mencionados (BOP, BOJA, BOE) para conocer los detalles del proceso"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la disposición es explícito: convocar plazas de conserje bajo un sistema de selección específico."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de presentación de instancias y la entidad responsable de la convocatoria.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el número de plazas, la escala administrativa y el sistema de acceso (concurso-oposición).",
+        "quote": "Cuatro plazas de Conserje, pertenecientes a la escala de Administración General, subescala Subalterna, por el sistema de concurso-oposición, en turno libre."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se menciona que los anuncios futuros se realizarán según las bases, aunque no se especifica el canal concreto (tablón, web, etc.) en este texto.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Diferenciación clara entre plazas de turno libre y plazas reservadas por cupo de discapacidad.",
+        "quote": "Una plaza de Conserje, perteneciente a la escala de Administración General, subescala Subalterna, por el sistema de concurso-oposición, en turno reservado a personas con discapacidad."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
