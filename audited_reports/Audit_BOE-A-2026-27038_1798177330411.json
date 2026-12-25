@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-27038",
+  "title": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+  "timestamp": "2026-12-25T05:42:10.411Z",
+  "publicationDate": "2026-12-24",
+  "department": "Cortes Generales",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "La resolución es un acto puramente procedimental y administrativo emanado del Congreso de los Diputados. Su función es certificar que la Diputación Permanente ha validado (convalidado) una norma dictada previamente por el Gobierno (un Real Decreto-ley). El texto es extremadamente sucinto y no contiene el fondo de las medidas sobre pensiones, limitándose a dar fe del trámite parlamentario. La transparencia en este documento es alta respecto al proceso legal, pero nula respecto al contenido económico o impacto real de la revalorización, ya que obliga al ciudadano a buscar el BOE número 311 para comprender qué se ha aprobado realmente.",
+    "resumen_ciudadano": "El Congreso de los Diputados ha confirmado oficialmente la validez del decreto ley que regula la subida de las pensiones públicas y otras medidas de la Seguridad Social. Este anuncio es un paso formal obligatorio para que las medidas adoptadas por el Gobierno de forma urgente sigan teniendo fuerza de ley tras pasar por el control del Parlamento.",
+    "resumen_tweet": "El Congreso convalida el Real Decreto-ley 46/2026 para la revalorización de las pensiones públicas y medidas urgentes de Seguridad Social. Un trámite esencial para asegurar las prestaciones. #BOE #Pensiones #Transparencia",
+    "banderas_rojas": [
+      "El documento no incluye el contenido de la revalorización de las pensiones, solo la ratificación del acuerdo parlamentario.",
+      "Se explicita que la decisión fue tomada por la Diputación Permanente, indicando la fecha exacta de la sesión."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Pensionistas (por la ratificación de la subida de sus prestaciones)",
+        "Gobierno (al recibir el respaldo parlamentario a su decreto urgente)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos en este trámite de validación formal."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Procedimiento Parlamentario",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es claro y directo: informar de la publicación del acuerdo de convalidación parlamentaria de una norma específica.",
+        "quote": "Se ordena la publicación para general conocimiento."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica con precisión al responsable del acuerdo, el marco constitucional habilitante y el objeto del trámite.",
+        "quote": "De conformidad con lo dispuesto en el artículo 86.2 de la Constitución"
+      },
+      {
+        "id": "resources",
+        "points": 0,
+        "reason": "El texto no contiene información sobre importes, beneficiarios o requisitos, ya que estos se encuentran en el Real Decreto-ley original que aquí solo se cita."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El documento cumple con la obligación de publicidad del control parlamentario sobre el poder ejecutivo.",
+        "quote": "publicado en el «Boletín Oficial del Estado» número 311, de 16 de diciembre de 2026."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El documento no incluye el contenido de la revalorización de las pensiones, solo la ratificación del acuerdo parlamentario.",
+        "quote": "acordó convalidar el Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas"
+      },
+      {
+        "finding": "Se explicita que la decisión fue tomada por la Diputación Permanente, indicando la fecha exacta de la sesión.",
+        "quote": "la Diputación Permanente del Congreso de los Diputados, en su sesión del día de hoy, acordó convalidar"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
