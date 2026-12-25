@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-27151",
+  "title": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Antonio González Fernández, Fiscal con destino en la Fiscalía Provincial de Málaga.",
+  "timestamp": "2026-12-25T18:25:04.533Z",
+  "publicationDate": "2026-12-25",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución es un acto administrativo de gestión de personal estándar y transparente en cuanto a su objeto y base legal. No presenta problemas de opacidad significativos, ya que identifica claramente al beneficiario, su cargo, la autoridad competente y la fecha de efectos. La única limitación informativa, propia de este tipo de documentos individuales, es la falta de concreción de la cuantía económica de la pensión, que se remite genéricamente a la Ley de Clases Pasivas.",
+    "resumen_ciudadano": "Este documento oficial comunica la jubilación voluntaria de Antonio González Fernández, quien ejercía como Fiscal en la Fiscalía Provincial de Málaga. La resolución establece que dejará su cargo oficialmente el 11 de enero de 2027 y que tendrá derecho a la pensión que le corresponda según la normativa vigente de funcionarios públicos.",
+    "resumen_tweet": "Se publica la jubilación voluntaria del fiscal Antonio González Fernández (Málaga), efectiva en enero de 2027. Un trámite administrativo transparente conforme al Reglamento del Ministerio Fiscal. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se identifica con precisión al funcionario objeto de la resolución y su destino actual.",
+      "Se establece una fecha concreta para el cese de actividad y el inicio de los efectos de la jubilación.",
+      "Se enumera el complejo marco normativo que regula este tipo de jubilaciones en el Ministerio Fiscal."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Antonio González Fernández (quien accede a la jubilación voluntaria solicitada)"
+      ],
+      "perdedores": [
+        "No se identifican partes perjudicadas, al ser un acto de jubilación solicitado y reglado."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Personal y Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es inequívoco: declarar una jubilación voluntaria. El alcance y el sujeto están definidos sin ambigüedad.",
+        "quote": "Vengo en declarar la jubilación voluntaria de don Antonio González Fernández, Fiscal con destino en la Fiscalía Provincial de Málaga"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla la autoridad que firma, el procedimiento seguido y, fundamentalmente, la fecha exacta de aplicación.",
+        "quote": "cuya jubilación producirá efectos a partir del día 11 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "El destinatario está identificado, pero los recursos financieros (pensión) no se cuantifican, remitiendo a leyes generales.",
+        "quote": "con los derechos pasivos que le correspondan por esta causa"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "La resolución se somete a publicidad oficial y cita las normas que permiten verificar la legalidad de la decisión administrativa.",
+        "quote": "Procédase a la publicación en el «Boletín Oficial de Estado» de la presente resolución de acuerdo con lo dispuesto en el artículo 138.3 del Reglamento"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión al funcionario objeto de la resolución y su destino actual.",
+        "quote": "jubilación voluntaria de don Antonio González Fernández, Fiscal con destino en la Fiscalía Provincial de Málaga"
+      },
+      {
+        "finding": "Se establece una fecha concreta para el cese de actividad y el inicio de los efectos de la jubilación.",
+        "quote": "cuya jubilación producirá efectos a partir del día 11 de enero de 2027"
+      },
+      {
+        "finding": "Se enumera el complejo marco normativo que regula este tipo de jubilaciones en el Ministerio Fiscal.",
+        "quote": "se regirá por lo dispuesto en la Ley Orgánica 6/1985, de 1 de julio, en la ley 50/1981, de 30 de diciembre, y en el presente reglamento"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
