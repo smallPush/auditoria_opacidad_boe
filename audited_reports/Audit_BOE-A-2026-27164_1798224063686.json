@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27164",
+  "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Jaén, referente a la convocatoria para proveer una plaza.",
+  "timestamp": "2026-12-25T18:41:03.686Z",
+  "publicationDate": "2026-12-25",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "La resolución es un anuncio estándar de convocatoria de empleo público. Su principal debilidad desde el punto de vista de la transparencia proactiva es la fragmentación de la información: para conocer los requisitos de titulación, el temario o el proceso selectivo exacto, el ciudadano debe acudir al Boletín Oficial de la Provincia (BOP) de Jaén de meses anteriores. Aunque es la práctica habitual administrativa, dificulta el acceso directo desde el BOE. El texto es escueto pero preciso en cuanto al plazo de inscripción.",
+    "resumen_ciudadano": "El Ayuntamiento de Jaén abre el proceso para contratar a un Arquitecto/a Técnico/a como personal laboral fijo. El sistema de selección será la oposición (exámenes) y es de turno libre, lo que significa que cualquier persona que cumpla los requisitos de las bases puede presentarse. Los interesados tienen 20 días hábiles para presentar sus solicitudes, contando desde el día siguiente a la publicación en el BOE.",
+    "resumen_tweet": "Ayuntamiento de Jaén convoca 1 plaza de Arquitecto/a Técnico/a (Personal Laboral Fijo) mediante oposición. Plazo de 20 días hábiles para solicitudes. Más info en el BOP de Jaén del 21/09/2026. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se convoca una única plaza específica de personal laboral fijo.",
+      "El plazo de inscripción está claramente delimitado en días hábiles.",
+      "La información detallada no reside en este documento, sino en publicaciones previas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aspirantes a la función pública con titulación en Arquitectura Técnica",
+        "Ayuntamiento de Jaén (al cubrir una necesidad de plantilla)"
+      ],
+      "perdedores": [
+        "Ciudadanos que no tengan acceso o conocimiento de cómo localizar el Boletín Oficial de la Provincia de Jaén de septiembre de 2026"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es inequívoco: informar del inicio del plazo para una convocatoria de empleo específica."
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Se define el plazo y el responsable, aunque el procedimiento de presentación concreto se remite a las bases publicadas en otro boletín.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el recurso humano (una plaza) y su naturaleza laboral, pero no hay información sobre dotación presupuestaria o retribuciones.",
+        "quote": "Una plaza de Arquitecto/a Técnico/a de la plantilla de personal laboral fijo"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se menciona que los anuncios futuros seguirán los cauces de las bases, pero no se establece un enlace directo o portal específico de seguimiento.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se convoca una única plaza específica de personal laboral fijo.",
+        "quote": "Una plaza de Arquitecto/a Técnico/a de la plantilla de personal laboral fijo, por el sistema de oposición, en turno libre."
+      },
+      {
+        "finding": "El plazo de inscripción está claramente delimitado en días hábiles.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
