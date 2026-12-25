@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-27053",
+  "title": "Resolución de 15 de diciembre de 2026, de la Universidad de La Laguna, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+  "timestamp": "2026-12-25T05:56:52.609Z",
+  "publicationDate": "2026-12-24",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución es un acto administrativo estándar de nombramiento de personal funcionario docente. Cumple con los requisitos formales de citación de bases legales (LOSU y reglamentos internos) y plazos de toma de posesión. No obstante, desde la perspectiva de la transparencia proactiva para el ciudadano, el documento es puramente transaccional: no detalla los méritos que llevaron a la selección ni los recursos económicos exactos (salarios) asociados a las plazas, remitiéndose a resoluciones previas publicadas meses atrás. La trazabilidad es buena respecto a los beneficiarios, pero el proceso de decisión queda oculto tras la referencia a comisiones evaluadoras externas al texto.",
+    "resumen_ciudadano": "La Universidad de La Laguna ha nombrado oficialmente a dos nuevos Profesores Titulares en el área de Zoología (María Sabrina Clemente Martín y Carlos Ruiz Carreira). Estos nombramientos son el resultado de un concurso público iniciado en septiembre de 2026. Los seleccionados disponen de un plazo de 20 días hábiles para tomar posesión de sus cargos y comenzar a ejercer. Este acto pone fin al proceso administrativo de selección para estas plazas específicas.",
+    "resumen_tweet": "La Universidad de La Laguna nombra nuevos Profesores Titulares en el área de Zoología. Los seleccionados tienen 20 días para tomar posesión tras superar el concurso público de 2026. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Los candidatos debieron acreditar requisitos específicos de un reglamento de 2024 para acceder a las plazas.",
+      "Se establece un mecanismo claro de impugnación para quienes no estén de acuerdo con la resolución."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Sabrina Clemente Martín",
+        "Carlos Ruiz Carreira",
+        "Universidad de La Laguna (refuerza su plantilla docente)"
+      ],
+      "perdedores": [
+        "Resto de aspirantes que participaron en el concurso de septiembre de 2026 y no fueron seleccionados."
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Personal Docente e Investigador (PDI)",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución (nombramiento de profesores) y el alcance (quiénes y en qué área) son perfectamente explícitos.",
+        "quote": "ha resuelto efectuar los nombramientos que se relacionan a continuación"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente el plazo para que la resolución sea efectiva y quién debe actuar (los interesados).",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días, a contar desde el día siguiente a la publicación de la presente"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Los destinatarios están plenamente identificados, aunque no se especifica la cuantía económica o partida presupuestaria exacta de los salarios públicos.",
+        "quote": "Sra. María Sabrina Clemente Martín, Profesora Titular de Universidad, en el área de conocimiento de «Zoología»"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan los recursos administrativos y judiciales posibles, así como el órgano ante el que deben presentarse.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, se podrá interponer con carácter potestativo recurso de reposición"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Los candidatos debieron acreditar requisitos específicos de un reglamento de 2024 para acceder a las plazas.",
+        "quote": "habiéndose acreditado por las personas candidatas propuestas los requisitos establecidos en el artículo 24 de la Resolución de 23 de diciembre de 2024"
+      },
+      {
+        "finding": "Se establece un mecanismo claro de impugnación para quienes no estén de acuerdo con la resolución.",
+        "quote": "se podrá interponer con carácter potestativo recurso de reposición, en el plazo de un mes, ante el Sr. Rector"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
