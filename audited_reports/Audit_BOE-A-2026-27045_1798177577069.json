@@ -1,0 +1,78 @@
+{
+  "boe_id": "BOE-A-2026-27045",
+  "title": "Real Decreto 1106/2026, de 22 de diciembre, por el que se modifica el Estatuto de la Agencia Estatal Consejo Superior de Investigaciones Científicas, aprobado por el Real Decreto 1730/2007, de 21 de diciembre, por el que se crea la Agencia Estatal Consejo Superior de Investigaciones Científicas y se aprueba su Estatuto.",
+  "timestamp": "2026-12-25T05:46:17.069Z",
+  "publicationDate": "2026-12-24",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 70,
+    "analisis_critico": "La modificación del Estatuto del CSIC responde a una necesidad de modernización administrativa y de alineación con la Ley de la Ciencia de 2022. El texto destaca por formalizar la estructura de transferencia tecnológica y regularizar la situación de sus centros en el extranjero (Bruselas, Roma y Grenoble). Sin embargo, el documento se limita a la arquitectura institucional sin dotar de cifras presupuestarias ni plantillas específicas en este nivel normativo. Se percibe una delegación de la ejecución técnica al Consejo Rector, lo que permite flexibilidad pero traslada la transparencia operativa a reglamentos internos no siempre tan visibles para el ciudadano. La mención a la 'urgencia' en la exposición de motivos parece justificar una tramitación rápida para evitar la pérdida de competitividad internacional.",
+    "resumen_ciudadano": "Este Real Decreto reorganiza el Consejo Superior de Investigaciones Científicas (CSIC) principalmente en dos áreas: primero, crea una nueva Vicepresidencia dedicada específicamente a asegurar que los descubrimientos científicos lleguen al mercado y a las empresas (innovación y transferencia). Segundo, otorga reconocimiento legal formal a tres oficinas del CSIC fuera de España: la de Bruselas (ante la UE), la de Roma (Arqueología) y la de Grenoble (Ciencia de Fotones). Esto busca mejorar la gestión de los investigadores destinados fuera y potenciar la presencia de la ciencia española en foros internacionales.",
+    "resumen_tweet": "El #BOE publica la reforma del CSIC: se crea la Vicepresidencia de Innovación para conectar ciencia y empresa, y se formalizan legalmente sus centros en Bruselas, Roma y Grenoble. Objetivo: más transferencia y mejor presencia exterior. #Transparencia",
+    "banderas_rojas": [
+      "Creación de una nueva estructura directiva específica para la transferencia de conocimiento.",
+      "Reconocimiento jurídico de la sede de Bruselas como centro oficial en el extranjero.",
+      "Regulación de la presencia científica española en grandes instalaciones internacionales de física en Francia.",
+      "Asunción de la dependencia jerárquica de los centros exteriores respecto a los Embajadores correspondientes."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal investigador (mejor soporte para transferir sus resultados al mercado)",
+        "Empresas de I+D (mayor coordinación directa con el CSIC)",
+        "Personal desplazado en Roma, Bruselas y Grenoble (mejor marco de protección jurídica)"
+      ],
+      "perdedores": [
+        "Autonomía operativa de los centros exteriores (quedan bajo control jerárquico más estricto de los Embajadores)",
+        "Contribuyente (falta de detalle presupuestario sobre el coste de la nueva estructura directiva)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Reorganización Administrativa",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con precisión las nuevas funciones de cada vicepresidencia y el estatus jurídico de los centros mencionados, utilizando un lenguaje técnico-administrativo correcto y directo.",
+        "quote": "El CSIC contará con cuatro Vicepresidencias: la Vicepresidencia de Investigación Científica y Técnica, la Vicepresidencia de Organización y Relaciones Institucionales, la Vicepresidencia de Relaciones Internacionales y la Vicepresidencia de Innovación y Transferencia."
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Se identifican los responsables (Consejo Rector, Presidencia) y el procedimiento de entrada en vigor, aunque la organización interna detallada de los nuevos centros queda supeditada a normas internas posteriores.",
+        "quote": "El Consejo Rector del CSIC elaborará la normativa interna apropiada para regular la estructura y funcionamiento de los centros del CSIC en el extranjero previstos en este artículo."
+      },
+      {
+        "id": "resources",
+        "points": 10,
+        "reason": "Aunque se mencionan las infraestructuras en el extranjero, no hay un desglose de recursos económicos adicionales ni de la dotación de personal específica para la nueva Vicepresidencia.",
+        "quote": "permitiendo asimismo la asignación de los recursos públicos de manera óptima con el fin de alcanzar los objetivos propios del CSIC."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se establecen mecanismos de reporte e información periódica al Ministerio y a la Acción Exterior, pero faltan indicadores de desempeño para evaluar el éxito de la transferencia tecnológica."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Creación de una nueva estructura directiva específica para la transferencia de conocimiento.",
+        "quote": "mediante la creación de una nueva Vicepresidencia de Innovación y Transferencia."
+      },
+      {
+        "finding": "Reconocimiento jurídico de la sede de Bruselas como centro oficial en el extranjero.",
+        "quote": "Se reconoce a la Oficina del CSIC ante la Unión Europea, con sede en Bruselas (Bélgica), como centro del CSIC en el extranjero."
+      },
+      {
+        "finding": "Regulación de la presencia científica española en grandes instalaciones internacionales de física en Francia.",
+        "quote": "Se reconoce como centro del CSIC en el extranjero el «Centro Español para la Innovación y la Excelencia en la Investigación en Ciencia de Fotones y Neutrones»"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
