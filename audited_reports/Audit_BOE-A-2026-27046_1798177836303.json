@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-27046",
+  "title": "Orden TED/1383/2026, de 18 de diciembre, por la que se aprueban las cuotas de la Corporación de Reservas Estratégicas de Productos Petrolíferos correspondientes al ejercicio 2027.",
+  "timestamp": "2026-12-25T05:50:36.303Z",
+  "publicationDate": "2026-12-24",
+  "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden TED/1383/2026 es una disposición técnica recurrente que establece las cuotas financieras necesarias para mantener las reservas estratégicas de hidrocarburos de España. La transparencia es alta en cuanto a las tarifas aplicables por unidad de producto, lo que permite a las empresas calcular sus costes. Sin embargo, existe una opacidad parcial sobre la justificación económica de estas cifras: el texto menciona que se basan en un presupuesto y un plan estratégico elaborados por CORES, pero estos documentos no se adjuntan ni se resumen, impidiendo al ciudadano evaluar si las cuotas son proporcionales a los gastos reales de almacenamiento o si existe un superávit. Es relevante notar que la orden se firma por un Gobierno en funciones, lo cual es legalmente posible por considerarse despacho ordinario.",
+    "resumen_ciudadano": "Esta norma establece cuánto dinero deberán pagar en 2027 las empresas que venden gasolina, gasóleo, queroseno, gases licuados y gas natural para sufragar el mantenimiento de las reservas estratégicas de energía en España (el 'stock' de seguridad para casos de emergencia). Las cuotas se calculan según la cantidad vendida o consumida por cada empresa. Aunque es un trámite administrativo anual, su importancia reside en que estos costes suelen ser trasladados por las empresas energéticas al precio final que pagan los consumidores en las gasolineras o en sus facturas de gas.",
+    "resumen_tweet": "Publicadas las cuotas de CORES para 2027. Las empresas de hidrocarburos ya conocen cuánto pagarán por mantener las reservas estratégicas de combustible. Un coste técnico que acaba influyendo en el precio de la energía. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se establecen importes exactos por tipo de combustible, como los 0,0864 euros por metro cúbico para gasolinas.",
+      "La norma se tramita con un Gobierno en funciones, amparándose en el concepto de despacho ordinario de asuntos públicos.",
+      "El pago de las cuotas de gas natural y GLP tiene un calendario distinto al de los hidrocarburos líquidos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Corporación de Reservas Estratégicas (CORES), que asegura su financiación para el ejercicio 2027.",
+        "El sistema de seguridad energética nacional, al garantizarse los recursos para las reservas mínimas."
+      ],
+      "perdedores": [
+        "Operadores de hidrocarburos y gas natural, que deben asumir el coste operativo de las cuotas.",
+        "Consumidores finales, que indirectamente soportan estos costes en el precio de los combustibles y suministros."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Regulación Económica",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito es nítido: financiar a CORES para la gestión de reservas estratégicas, y las obligaciones de los sujetos están detalladas sin ambigüedad.",
+        "quote": "Estas cuotas tienen como finalidad financiar los costes previstos por la Corporación que generen la constitución, almacenamiento y conservación de las existencias estratégicas"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen con precisión los plazos de entrada en vigor y los periodos de liquidación para cada tipo de producto.",
+        "quote": "La presente orden será objeto de publicación en el «Boletín Oficial del Estado» y entrará en vigor el día 1 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Las cuotas son valores numéricos concretos aplicables a volúmenes de venta, permitiendo la trazabilidad del ingreso.",
+        "quote": "Gasóleos de automoción, otros gasóleos, querosenos de aviación y otros querosenos: 0,0929 euros por metro cúbico"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Aunque se mencionan los recursos administrativos, el texto no incluye el presupuesto detallado de CORES que justifica estas cuotas específicas.",
+        "quote": "Vista la propuesta de cuotas para el año natural 2027 remitida por Cores, así como el presupuesto comprensivo de ingresos y gastos previstos"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establecen importes exactos por tipo de combustible, como los 0,0864 euros por metro cúbico para gasolinas.",
+        "quote": "Gasolinas auto y aviación: 0,0864 euros por metro cúbico vendido o consumido, y por día de existencias mantenido"
+      },
+      {
+        "finding": "La norma se tramita con un Gobierno en funciones, amparándose en el concepto de despacho ordinario de asuntos públicos.",
+        "quote": "puede ser tramitada aun cuando el Gobierno está en funciones desde la aprobación del Real Decreto 1085/2026"
+      },
+      {
+        "finding": "El pago de las cuotas de gas natural y GLP tiene un calendario distinto al de los hidrocarburos líquidos.",
+        "quote": "la primera declaración resumen anual y pago de las cuotas aprobadas en esta orden corresponderá a las ventas o consumos por ellos realizados durante el año 2027"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
