@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-27051",
+  "title": "Resolución de 14 de diciembre de 2026, de la Universidad de Burgos, por la que se nombra Profesor Titular de Universidad a don Radu Bogdan Toma Toma.",
+  "timestamp": "2026-12-25T06:05:43.707Z",
+  "publicationDate": "2026-12-24",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para el nombramiento de un funcionario de carrera en el ámbito universitario. Desde el punto de vista de la transparencia, el acto cumple con la formalidad legal de publicar el resultado de un concurso de acceso. Sin embargo, como es habitual en estos anuncios individuales, no se detallan los méritos específicos ni las puntuaciones obtenidas en comparación con otros posibles candidatos, remitiendo a una resolución anterior para los detalles de la convocatoria. La trazabilidad es adecuada gracias a la inclusión del código de la plaza en la Relación de Puestos de Trabajo (RPT).",
+    "resumen_ciudadano": "La Universidad de Burgos ha nombrado a Radu Bogdan Toma Toma como Profesor Titular de Universidad en el área de Didáctica de las Ciencias Experimentales. Este nombramiento es el resultado final de un proceso de selección iniciado en septiembre de 2026. El nuevo profesor dispone de veinte días para tomar posesión oficial de su cargo y comenzar sus funciones como funcionario de carrera.",
+    "resumen_tweet": "La Universidad de Burgos nombra a Radu Bogdan Toma Toma como Profesor Titular en el área de Didáctica de las Ciencias Experimentales tras superar el concurso de acceso. #BOE #Transparencia #UniversidadBurgos",
+    "banderas_rojas": [
+      "Identificación precisa de la plaza mediante códigos internos de la universidad.",
+      "Plazo imperativo para la toma de posesión del cargo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Radu Bogdan Toma Toma",
+        "Universidad de Burgos (cubre la plaza docente)"
+      ],
+      "perdedores": [
+        "Otros candidatos no seleccionados en el concurso TU-2026-5 (si los hubiera)"
+      ]
+    },
+    "comunidad_autonoma": "Castilla y León",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto identifica claramente quién es nombrado, para qué puesto, en qué departamento y bajo qué marco legal."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con exactitud el plazo y el procedimiento para que el nombramiento sea efectivo.",
+        "quote": "en el plazo máximo de veinte días, a contar desde el día siguiente de la publicación del nombramiento en el «Boletín Oficial del Estado», el candidato propuesto deberá tomar posesión"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no se menciona el salario (regulado por ley para funcionarios), se identifica el código de la plaza en la RPT, lo que permite el control presupuestario.",
+        "quote": "código de la plaza en la Relación de Puestos de Trabajo de Personal Docente e Investigador: DID-DCE-TU-02."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma completa los recursos administrativos y judiciales que pueden interponerse contra la decisión.",
+        "quote": "podrán interponer recurso contencioso-administrativo ante el órgano judicial competente en el plazo de dos meses desde el día siguiente a su publicación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación precisa de la plaza mediante códigos internos de la universidad.",
+        "quote": "código en el concurso: TU-2026-5 y código de la plaza en la Relación de Puestos de Trabajo de Personal Docente e Investigador: DID-DCE-TU-02."
+      },
+      {
+        "finding": "Plazo imperativo para la toma de posesión del cargo.",
+        "quote": "en el plazo máximo de veinte días, a contar desde el día siguiente de la publicación del nombramiento en el «Boletín Oficial del Estado»"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
