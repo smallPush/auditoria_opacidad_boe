@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-27249",
+  "title": "Resolución de 21 de diciembre de 2026, del Cabildo Insular de Las Palmas de Gran Canaria (Las Palmas), referente a la convocatoria para proveer una plaza.",
+  "timestamp": "2026-12-26T17:41:56.848Z",
+  "publicationDate": "2026-12-26",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución es un anuncio estándar de convocatoria de empleo público local. La transparencia es técnica pero fragmentada: el BOE actúa meramente como un tablón de anuncios que remite a otro diario oficial (BOP) para conocer los detalles esenciales como los requisitos específicos, el temario o el baremo de méritos. No se aprecian anomalías, pero para el ciudadano implica un esfuerzo adicional de búsqueda en distintas fuentes para completar la información necesaria.",
+    "resumen_ciudadano": "El Cabildo de Gran Canaria ha convocado una plaza de Vigilante de Patrimonio mediante el sistema de concurso-oposición (combinando examen y valoración de méritos). Los interesados pueden presentar su solicitud durante un plazo de 20 días hábiles a partir del día siguiente de esta publicación. Las bases completas con los requisitos se encuentran en el Boletín Oficial de la Provincia de Las Palmas número 152.",
+    "resumen_tweet": "El Cabildo de Gran Canaria convoca una plaza de Vigilante de Patrimonio. Plazo de 20 días hábiles para solicitudes. Bases completas en el BOP de Las Palmas n.º 152. #BOE #Transparencia #GranCanaria #EmpleoPúblico",
+    "banderas_rojas": [
+      "Remisión a fuentes externas para conocer las bases completas.",
+      "Se define el sistema selectivo como concurso-oposición en turno libre."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personas con perfil técnico en vigilancia de patrimonio que busquen empleo público en Gran Canaria."
+      ],
+      "perdedores": [
+        "Ciudadanos que no tengan acceso a internet o al Boletín Oficial de la Provincia para consultar las bases completas, dada la brevedad del anuncio en el BOE."
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo de la resolución es explícito y el puesto de trabajo está claramente categorizado dentro de la estructura administrativa.",
+        "quote": "Una plaza de Vigilante de Patrimonio, perteneciente a la escala de Administración Especial, subescala Servicios especiales"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de inscripción y el momento en que empieza a contar.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no detalla el sueldo, identifica exactamente dónde encontrar los requisitos y el diario oficial que contiene toda la información de recursos.",
+        "quote": "En el «Boletín Oficial de la Provincia de Las Palmas» número 152, de 21 de diciembre de 2026, se han publicado las bases"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se indica dónde se publicarán los futuros pasos, pero no se mencionan en este texto los criterios de selección ni la composición del tribunal.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Remisión a fuentes externas para conocer las bases completas.",
+        "quote": "En el «Boletín Oficial de la Provincia de Las Palmas» número 152, de 21 de diciembre de 2026, se han publicado las bases"
+      },
+      {
+        "finding": "Se define el sistema selectivo como concurso-oposición en turno libre.",
+        "quote": "por el sistema de concurso-oposición, en turno libre."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
