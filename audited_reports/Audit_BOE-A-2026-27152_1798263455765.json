@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-27152",
+  "title": "Resolución de 17 de diciembre de 2026, de la Dirección General para la Eficiencia del Servicio Público de Justicia, por la que se declara la jubilación de don Juan Antonio Llusar Martí, Fiscal con destino en la Fiscalía Provincial de Castellón.",
+  "timestamp": "2026-12-26T05:37:35.765Z",
+  "publicationDate": "2026-12-25",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Se trata de un acto administrativo reglado y transparente que comunica la jubilación voluntaria de un funcionario público de carrera en el Ministerio Fiscal. La resolución es breve, estándar y cumple con los requisitos legales de publicidad. No presenta opacidad ni riesgos de discrecionalidad arbitraria, ya que responde al ejercicio de un derecho del trabajador (jubilación voluntaria) bajo el marco normativo de las Clases Pasivas del Estado y el Reglamento del Ministerio Fiscal.",
+    "resumen_ciudadano": "Este documento oficial anuncia formalmente la jubilación de Don Juan Antonio Llusar Martí, quien ejercía como Fiscal en Castellón. La resolución confirma que su retiro es voluntario, establece la fecha exacta en la que dejará de trabajar (11 de enero de 2027) y asegura que recibirá la pensión o derechos pasivos que le correspondan según la ley.",
+    "resumen_tweet": "Publicada la jubilación voluntaria de Juan Antonio Llusar Martí, Fiscal en Castellón, efectiva a partir de enero de 2027. Un trámite administrativo estándar que garantiza los derechos del funcionario. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Se identifica claramente al beneficiario y su cargo específico en la administración de justicia.",
+      "Se establece una fecha de efectos concreta para el cese de la actividad laboral.",
+      "Se cita la normativa específica que regula este procedimiento administrativo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Juan Antonio Llusar Martí (obtiene el reconocimiento de su derecho a la jubilación voluntaria y pensión correspondiente)"
+      ],
+      "perdedores": [
+        "No aplica (es un trámite de recursos humanos sin carácter litigioso)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad Valenciana",
+    "tipologia": "Recursos Humanos y Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es inequívoco: declarar una jubilación. El lenguaje es técnico pero directo y comprensible.",
+        "quote": "Vengo en declarar la jubilación voluntaria de don Juan Antonio Llusar Martí"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el responsable de la resolución y la fecha exacta en que la medida entra en vigor.",
+        "quote": "cuya jubilación producirá efectos a partir del día 11 de enero de 2027."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no se detalla el importe de la pensión, se reconoce explícitamente el derecho a los recursos económicos derivados del régimen de Clases Pasivas.",
+        "quote": "con los derechos pasivos que le correspondan por esta causa"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La resolución se fundamenta en leyes orgánicas y reglamentos específicos, y se ordena su publicación oficial para control público.",
+        "quote": "Procédase a la publicación en el «Boletín Oficial de Estado» de la presente resolución de acuerdo con lo dispuesto en el artículo 138.3"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica claramente al beneficiario y su cargo específico en la administración de justicia.",
+        "quote": "declarar la jubilación voluntaria de don Juan Antonio Llusar Martí, Fiscal con destino en la Fiscalía Provincial de Castellón"
+      },
+      {
+        "finding": "Se establece una fecha de efectos concreta para el cese de la actividad laboral.",
+        "quote": "cuya jubilación producirá efectos a partir del día 11 de enero de 2027."
+      },
+      {
+        "finding": "Se cita la normativa específica que regula este procedimiento administrativo.",
+        "quote": "De conformidad con lo establecido en el artículo 138.2 del Reglamento del Ministerio Fiscal, aprobado por el Real Decreto 305/2022"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
