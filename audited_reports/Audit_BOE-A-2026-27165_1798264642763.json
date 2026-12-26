@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-27165",
+  "title": "Resolución de 18 de diciembre de 2026, del Ayuntamiento de Villacarrillo (Jaén), referente a la convocatoria para proveer varias plazas.",
+  "timestamp": "2026-12-26T05:57:22.763Z",
+  "publicationDate": "2026-12-25",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La resolución del Ayuntamiento de Villacarrillo cumple con los requisitos legales de publicidad para ofertas de empleo público. Sin embargo, desde una perspectiva de transparencia ciudadana, presenta la fragmentación habitual de la administración local: el BOE solo sirve para activar el reloj del plazo de solicitudes, mientras que los criterios de evaluación (temario, baremo de méritos y composición del tribunal) se encuentran dispersos en el Boletín Provincial. El uso del sistema de concurso-oposición, frente a la oposición libre, suele favorecer a quienes ya tienen experiencia previa en la administración convocante, lo cual es un factor relevante para la igualdad de oportunidades.",
+    "resumen_ciudadano": "El Ayuntamiento de Villacarrillo (Jaén) ha convocado un proceso selectivo para contratar de forma fija a dos jardineros. El sistema de selección será el de concurso-oposición, lo que significa que se valorarán tanto los exámenes como los méritos previos (experiencia, cursos, etc.). Los interesados tienen 20 días hábiles, a contar desde el día siguiente a la publicación de este anuncio en el BOE, para presentar sus solicitudes. Las reglas detalladas del proceso se encuentran publicadas en el Boletín Oficial de la Provincia de Jaén del 10 de diciembre de 2026.",
+    "resumen_tweet": "Villacarrillo (Jaén) abre convocatoria para 2 plazas de Jardinero/a (personal laboral fijo). Sistema de concurso-oposición. Plazo: 20 días hábiles desde mañana. Bases completas en BOP Jaén nº 238. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se delega la información detallada de los requisitos y el procedimiento a boletines de ámbito inferior (provincial).",
+      "El plazo de inscripción queda condicionado a la fecha de publicación en el BOE, no a la publicación de las bases completas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aspirantes con experiencia previa en jardinería en el sector público (beneficiados por la fase de concurso)",
+        "Ciudadanos de Villacarrillo que buscan empleo estable en su localidad"
+      ],
+      "perdedores": [
+        "Opositores noveles sin experiencia previa que compiten con menos puntos en la fase de concurso",
+        "Candidatos que no tengan acceso fácil a la prensa oficial provincial para consultar el temario específico"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Empleo Público Local",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la convocatoria y el tipo de plaza están definidos de forma nítida y sin ambigüedades.",
+        "quote": "Dos plazas de Jardinero/a de la plantilla de personal laboral fijo, por el sistema de concurso-oposición, en turno libre."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece un plazo temporal claro y se identifica a la autoridad responsable del proceso.",
+        "quote": "Villacarrillo, 18 de diciembre de 2026.–El Alcalde, Francisco Miralles Jiménez."
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica el número de plazas, pero no se detallan los requisitos específicos ni la remuneración prevista, remitiendo a las bases del BOP.",
+        "quote": "En el «Boletín Oficial de la Provincia de Jaén» número 238, de 10 de diciembre de 2026, se han publicado las bases que han de regir la convocatoria"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "El control y seguimiento se remiten a las bases publicadas anteriormente, dificultando el acceso directo a los criterios de decisión desde este documento.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se delega la información detallada de los requisitos y el procedimiento a boletines de ámbito inferior (provincial).",
+        "quote": "En el «Boletín Oficial de la Provincia de Jaén» número 238, de 10 de diciembre de 2026, se han publicado las bases"
+      },
+      {
+        "finding": "El plazo de inscripción queda condicionado a la fecha de publicación en el BOE, no a la publicación de las bases completas.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
