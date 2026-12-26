@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27155",
+  "title": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 2 de septiembre de 2026.",
+  "timestamp": "2026-12-26T05:41:48.684Z",
+  "publicationDate": "2026-12-25",
+  "department": "Ministerio de Educación, Formación Profesional y Deportes",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "La resolución adjudica un puesto de libre designación en el exterior (Andorra). Aunque el proceso cumple con la legalidad vigente (Ley 30/1984 y RD 364/1995), el sistema de 'libre designación' representa inherentemente un desafío para la transparencia, ya que no se detallan los méritos específicos ni la comparación objetiva que llevó a elegir a la persona adjudicataria frente a otros posibles candidatos. El texto se limita a confirmar el cumplimiento formal de los requisitos, lo cual es habitual en este tipo de nombramientos discrecionales en la administración pública española.",
+    "resumen_ciudadano": "El Ministerio de Educación ha nombrado a Paloma Fernández-Viagas Bartolomé como nueva Secretaria General de la Consejería de Educación en Andorra. Este puesto ha sido asignado mediante el sistema de libre designación (elección directa entre funcionarios que cumplen los requisitos). La resolución establece los plazos para que la interesada tome posesión de su nuevo cargo (3 días si ya reside allí o un mes si requiere traslado) y detalla los recursos legales disponibles para quienes quieran impugnar la decisión.",
+    "resumen_tweet": "Publicado el nombramiento de la nueva Secretaría General de Educación en Andorra mediante libre designación. Plazo de toma de posesión de hasta un mes si hay cambio de residencia. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Identificación completa de la persona adjudicataria y su puesto de procedencia en la Confederación Hidrográfica del Guadalquivir.",
+      "Especificación de los plazos de toma de posesión condicionados al cambio de residencia.",
+      "El puesto adjudicado se encuentra en el exterior, concretamente en Andorra la Vieja."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Paloma Fernández-Viagas Bartolomé (adjudicataria del puesto)"
+      ],
+      "perdedores": [
+        "Otros candidatos no seleccionados (cuyos méritos no se comparan públicamente)",
+        "Ciudadanía (por la falta de motivación en la elección de puestos de libre designación)"
+      ]
+    },
+    "comunidad_autonoma": "No aplicable (Servicio Exterior / Andorra)",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y el alcance de la misma están claramente definidos, identificando la convocatoria previa y el resultado actual.",
+        "quote": "se anunció convocatoria para la provisión, por el sistema de libre designación, de un puesto de trabajo que figuraba relacionado en el anexo I."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen con precisión los plazos para la toma de posesión y el cese en el puesto anterior, así como el inicio del cómputo de plazos.",
+        "quote": "Dicho plazo comenzará a contar a partir del día siguiente al del cese, que deberá efectuarse dentro de los tres días hábiles siguientes a la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica al destinatario y el nivel del puesto (24), pero no se especifican las retribuciones económicas asociadas ni los méritos concretos valorados.",
+        "quote": "una vez acreditada la observancia del procedimiento debido, así como el cumplimiento por parte del candidato elegido de los requisitos"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se detallan los recursos administrativos y judiciales posibles, pero no hay una justificación motivada de por qué este candidato es el idóneo frente a otros."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Especificación de los plazos de toma de posesión condicionados al cambio de residencia.",
+        "quote": "el plazo de toma de posesión del nuevo destino será de tres días hábiles, o de un mes si comporta cambio de residencia o el reingreso al servicio activo."
+      },
+      {
+        "finding": "El puesto adjudicado se encuentra en el exterior, concretamente en Andorra la Vieja.",
+        "quote": "CONSEJERIA DE EDUCACION EN ANDORRA - ANDORRA LA VIEJA. SECRETARIO / SECRETARIA GENERAL (1025790)."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
