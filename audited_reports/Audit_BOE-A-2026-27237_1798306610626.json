@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-27237",
+  "title": "Corrección de errores de la Circular 1/2026, de 25 de noviembre, de la Comisión Nacional del Mercado de Valores, relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados.",
+  "timestamp": "2026-12-26T17:36:50.626Z",
+  "publicationDate": "2026-12-26",
+  "department": "Comisión Nacional del Mercado de Valores",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La disposición es un acto administrativo de corrección técnica sobre una norma previa (Circular 1/2026 de la CNMV). Su función es puramente terminológica: ajusta el lenguaje técnico-contable tanto en español como en inglés para garantizar que los modelos de informe financiero semestral sean coherentes. El cambio principal radica en distinguir correctamente entre 'ejercicio' (todo el año) y 'periodo' (el semestre reportado). Aunque es un documento de baja complejidad política, es esencial para la seguridad jurídica de las empresas que cotizan en bolsa, evitando errores en el volcado de datos financieros que podrían confundir a los inversores internacionales. No se detectan problemas de opacidad, ya que especifica con exactitud quirúrgica el texto a sustituir y la página exacta del BOE original.",
+    "resumen_ciudadano": "La Comisión Nacional del Mercado de Valores (CNMV) ha publicado una corrección de errores para los formularios que las empresas con valores en bolsa deben usar para sus informes financieros de mitad de año. Básicamente, se han corregido términos técnicos que estaban mal escritos o mal traducidos en los anexos de la normativa original. Por ejemplo, en varios apartados se ha cambiado la palabra 'año' (year) por 'periodo' (period), para que quede claro que la información se refiere solo a los seis meses correspondientes y no a todo el año completo. Estas correcciones afectan a cómo las empresas presentan sus resultados, beneficios y gastos ante el regulador y el público.",
+    "resumen_tweet": "La CNMV corrige errores técnicos en los modelos de informes financieros semestrales de la Circular 1/2026. Se ajustan términos contables en español e inglés para evitar confusiones en los mercados. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se detectan errores terminológicos cruzados entre el español y el inglés en los modelos oficiales de reporte financiero.",
+      "La corrección afecta a múltiples estados financieros, incluyendo resultados de actividades continuadas, ingresos y gastos reconocidos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Empresas emisoras (obtienen formularios con terminología correcta y coherente)",
+        "Analistas financieros e inversores (recibirán información con etiquetas contables precisas)"
+      ],
+      "perdedores": [
+        "No existen perdedores directos, salvo el impacto reputacional menor para el organismo regulador por el error original en la publicación."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Financiera y Mercantil",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito es absolutamente explícito: corregir errores materiales identificados en los anexos de una Circular previa."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El procedimiento de aplicación es directo (sustitución de texto) y se detallan con precisión las páginas y líneas afectadas."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Al ser una corrección de texto de modelos oficiales, no implica gasto público directo ni asignación de recursos monetarios, sino el cumplimiento de requisitos de información por parte de los sujetos obligados.",
+        "quote": "relativa a los informes financieros semestrales a publicar por los emisores con valores admitidos a negociación en mercados regulados"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La rectificación es un ejercicio de transparencia administrativa que permite el seguimiento exacto de la normativa vigente tras la subsanación de erratas.",
+        "quote": "publicada en el «Boletín Oficial del Estado» número 302, de 5 de diciembre de 2026, se procede a efectuar las oportunas rectificaciones"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detectan errores terminológicos cruzados entre el español y el inglés en los modelos oficiales de reporte financiero.",
+        "quote": "Sustituir la palabra «period» por «year» en «Ejercicio actual / current period» por «Ejercicio actual / current year»"
+      },
+      {
+        "finding": "La corrección afecta a múltiples estados financieros, incluyendo resultados de actividades continuadas, ingresos y gastos reconocidos.",
+        "quote": "«E) Resultado del ejercicio / Profit/(loss) for the year» por «E) Resultado del periodo / Profit/(loss) for the period» de las páginas 166290, 166295 y 166323."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
