@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2026-27235",
+  "title": "Acuerdo internacional administrativo entre el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación del Reino de España y la Escuela Superior del Personal del Sistema de las Naciones Unidas, hecho en Madrid el 17 de diciembre de 2026.",
+  "timestamp": "2026-12-26T17:25:48.617Z",
+  "publicationDate": "2026-12-26",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "El acuerdo establece un marco de colaboración operativa para la presencia de la Escuela Superior del Personal de las Naciones Unidas (UNSSC) en Madrid. Aunque el texto es exhaustivo en la descripción física de los locales y el inventario del mobiliario, presenta una opacidad financiera significativa desde la perspectiva de la auditoría ciudadana. No se especifica el valor de mercado del arrendamiento que el Estado español deja de percibir (coste de oportunidad) ni se establece un techo presupuestario para las 'reparaciones importantes' que el Ministerio asume. La división de gastos es clara (España paga la estructura y mantenimiento mayor; la ONU paga suministros y seguridad interna), pero la falta de cifras concretas sobre el coste total para el erario público impide una evaluación completa del impacto económico del acuerdo.",
+    "resumen_ciudadano": "El Ministerio de Asuntos Exteriores de España ha firmado un acuerdo para ceder gratuitamente una oficina a la Escuela Superior del Personal de la ONU en Madrid, específicamente en el Paseo de la Castellana. El acuerdo detalla que el Gobierno de España se hará cargo de los locales y de cualquier reparación estructural o de habitabilidad necesaria, mientras que la organización internacional pagará sus propios recibos de luz, agua, comunicaciones y seguridad interna. Se incluye un inventario detallado de los muebles y equipos tecnológicos (como mesas, microondas y sistemas de red) que se ponen a disposición de la ONU.",
+    "resumen_tweet": "España cede gratis una oficina en la Castellana a la Escuela de Personal de la ONU. El Ministerio paga las grandes reparaciones; la ONU, la luz y seguridad interna. ¿Coste total para el contribuyente? No figura. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Cesión gratuita de un inmueble en una zona de alto valor inmobiliario (Paseo de la Castellana).",
+      "El Estado español asume los costes de mantenimiento estructural y reparaciones de habitabilidad sin límite de gasto definido.",
+      "Se incluye un inventario extremadamente detallado de mobiliario cotidiano, desde microondas hasta estores."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Escuela Superior del Personal de la ONU (UNSSC), que obtiene sede gratuita en ubicación prime y exenciones fiscales.",
+        "Personal de la ONU, que contará con instalaciones equipadas y mantenidas por el Estado español."
+      ],
+      "perdedores": [
+        "Contribuyentes españoles, que asumen los gastos de mantenimiento y el coste de oportunidad del inmueble sin conocer el importe total."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Relaciones Internacionales",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El lenguaje es directo y define sin ambigüedad el objeto del acuerdo y las responsabilidades básicas de cada parte.",
+        "quote": "El objeto del presente Acuerdo administrativo es establecer las disposiciones financieras y administrativas específicas que regirán la contribución del Ministerio a la UNSSC"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican claramente los responsables (MAEUEC y UNSSC), la ubicación física exacta y la fecha de entrada en vigor.",
+        "quote": "El presente Acuerdo administrativo entrará en vigor en el momento de su firma"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque identifica los recursos materiales con precisión (inventario), omite por completo los recursos financieros o el presupuesto estimado para el mantenimiento.",
+        "quote": "los pone, en su totalidad, a disposición de la UNSCC, a título gratuito y para su uso exclusivo y goce pacífico"
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "Prevé revisiones periódicas del inventario y resolución de controversias, pero no establece mecanismos de rendición de cuentas sobre el gasto público ejecutado.",
+        "quote": "Dicho inventario se incluirá en el presente documento como anexo II y se revisará periódicamente de conformidad con el calendario que acuerden las Partes."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Cesión gratuita de un inmueble en una zona de alto valor inmobiliario (Paseo de la Castellana).",
+        "quote": "los pone, en su totalidad, a disposición de la UNSCC, a título gratuito y para su uso exclusivo y goce pacífico"
+      },
+      {
+        "finding": "El Estado español asume los costes de mantenimiento estructural y reparaciones de habitabilidad sin límite de gasto definido.",
+        "quote": "El Ministerio se compromete a mantener, a su costa, los locales en buenas condiciones de habitabilidad haciéndose responsable de las reparaciones importantes"
+      },
+      {
+        "finding": "Se incluye un inventario extremadamente detallado de mobiliario cotidiano, desde microondas hasta estores.",
+        "quote": "Cocina equipada: encimera, mesa, 6 taburetes, 2 microondas, lavavajillas y frigorífico."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
