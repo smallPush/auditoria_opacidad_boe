@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-27245",
+  "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Bilbao (Bizkaia), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+  "timestamp": "2026-12-27T18:00:25.530Z",
+  "publicationDate": "2026-12-26",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución del Ayuntamiento de Bilbao actúa como un anuncio de convocatoria para 158 puestos especializados dentro de la Policía Local. Aunque el texto cumple con la función legal de notificar el inicio de los plazos, presenta una fragmentación informativa típica de la administración local: los detalles esenciales (méritos, requisitos específicos, composición del tribunal y baremos) no se encuentran en este documento, sino que remiten al Boletín Oficial de Bizkaia (BOB). Esta práctica, aunque legal, obliga al ciudadano a realizar una búsqueda adicional en otra plataforma para conocer las reglas del juego. La transparencia es formal pero no material en este extracto, dificultando la fiscalización inmediata de la igualdad de oportunidades en el acceso a dichos puestos.",
+    "resumen_ciudadano": "El Ayuntamiento de Bilbao ha convocado un concurso para cubrir un total de 158 plazas en diferentes especialidades de su Policía Local. Los puestos incluyen desde agentes de atención a víctimas y criminalística hasta investigación de accidentes y seguridad vial. El proceso se realizará mediante concurso (valoración de méritos). Los interesados disponen de 15 días hábiles, a contar desde el día siguiente a la publicación en el BOE, para presentar sus solicitudes. Las reglas detalladas que rigen este proceso fueron publicadas previamente en el Boletín Oficial de Bizkaia (BOB) del 22 de diciembre de 2026.",
+    "resumen_tweet": "El Ayuntamiento de Bilbao convoca 158 plazas de Policía Local (criminalística, seguridad vial, atención a víctimas y más) mediante concurso. Plazo: 15 días hábiles desde mañana. Bases en el Boletín de Bizkaia. #BOE #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se detallan diez categorías distintas de puestos especializados dentro de la escala de Policía Local.",
+      "El volumen total de plazas convocadas es significativo (158 puestos), destacando el área de criminalística.",
+      "La resolución remite íntegramente a otro boletín provincial para conocer las bases reguladoras."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Agentes de policía local con méritos acumulados que busquen especialización en áreas como criminalística o atención a víctimas.",
+        "Ayuntamiento de Bilbao, que regulariza y profesionaliza áreas específicas de su cuerpo de seguridad."
+      ],
+      "perdedores": [
+        "Candidatos externos o con menos experiencia que podrían verse en desventaja frente a un sistema de 'concurso' (méritos) frente a una oposición libre.",
+        "Ciudadanos que busquen transparencia inmediata, al estar los detalles del baremo en un boletín de distinto ámbito administrativo."
+      ]
+    },
+    "comunidad_autonoma": "País Vasco",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es inequívoco: anunciar la convocatoria de puestos por concurso y remitir a las bases específicas.",
+        "quote": "se han publicado las bases que han de regir la convocatoria para proveer por concurso"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de 15 días hábiles y el responsable del procedimiento (Ayuntamiento de Bilbao).",
+        "quote": "El plazo de presentación de solicitudes será de quince días hábiles a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado»."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifica el número exacto de destinatarios (plazas) por cada categoría, aunque no se mencionan recursos económicos o salarios asociados.",
+        "quote": "Diecinueve puestos de Agente inspección refuerzo táctico, pertenecientes a la escala de Administración Especial"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Los criterios de decisión y el sistema de seguimiento no son visibles en este texto; se delega toda la fiscalización a las bases publicadas en el boletín provincial.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista en las propias bases."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detallan diez categorías distintas de puestos especializados dentro de la escala de Policía Local.",
+        "quote": "Dieciocho puestos de Agente de atención y protección de víctimas, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares."
+      },
+      {
+        "finding": "El volumen total de plazas convocadas es significativo (158 puestos), destacando el área de criminalística.",
+        "quote": "Cincuenta y dos puestos de Agente criminalística general, pertenecientes a la escala de Administración Especial"
+      },
+      {
+        "finding": "La resolución remite íntegramente a otro boletín provincial para conocer las bases reguladoras.",
+        "quote": "En el «Boletín Oficial de Bizkaia» número 245, de 22 de diciembre de 2026, se han publicado las bases que han de regir la convocatoria"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
