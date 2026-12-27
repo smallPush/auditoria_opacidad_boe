@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27254",
+  "title": "Resolución de 22 de diciembre de 2026, del Ayuntamiento de Pol (Lugo), referente a la convocatoria para proveer una plaza.",
+  "timestamp": "2026-12-27T05:46:59.096Z",
+  "publicationDate": "2026-12-26",
+  "department": "Administración Local",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El anuncio cumple con los requisitos legales mínimos para una convocatoria de empleo público en el BOE, actuando como un mero aviso de inicio de plazos. Sin embargo, desde la perspectiva de la auditoría ciudadana, el texto es opaco por omisión: no detalla los requisitos específicos, el baremo de méritos ni las funciones del puesto, remitiendo íntegramente al Boletín Oficial de la Provincia (BOP) de Lugo. Esto supone una barrera de acceso a la información, obligando al interesado a realizar una búsqueda adicional. El uso del sistema de 'concurso' por 'estabilización' sugiere un proceso diseñado para consolidar a personal que ya está trabajando de forma interina, lo cual suele limitar las oportunidades reales de aspirantes externos.",
+    "resumen_ciudadano": "El Ayuntamiento de Pol (Lugo) abre el proceso para contratar de forma fija a un/a Trabajador/a Social. La selección se realizará mediante concurso de méritos (valoración de experiencia y formación) como parte de un proceso de estabilización de empleo. Los interesados tienen un plazo de 20 días hábiles, a contar desde el día siguiente a la publicación en el BOE, para presentar sus solicitudes siguiendo las instrucciones publicadas previamente en el Boletín Oficial de la Provincia de Lugo del 17 de diciembre de 2026.",
+    "resumen_tweet": "El Ayuntamiento de Pol (Lugo) convoca una plaza de Trabajador/a Social por concurso (estabilización). El plazo de solicitud es de 20 días hábiles tras la publicación en el #BOE. Consulta bases en el BOP de Lugo. #Transparencia #EmpleoPúblico",
+    "banderas_rojas": [
+      "Se convoca una única plaza de personal laboral fijo mediante un sistema que prioriza méritos sobre exámenes.",
+      "El plazo de inscripción está claramente definido en días hábiles."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Personal interino actual del Ayuntamiento de Pol (el sistema de concurso-estabilización suele favorecer la experiencia previa en el puesto)",
+        "Profesionales del sector social con amplia experiencia demostrable en la administración"
+      ],
+      "perdedores": [
+        "Nuevos graduados sin experiencia previa (el sistema de concurso sin examen les dificulta competir)",
+        "Ciudadanos que no tengan acceso o no sepan consultar el Boletín Oficial de la Provincia de Lugo para ver los detalles técnicos"
+      ]
+    },
+    "comunidad_autonoma": "Galicia",
+    "tipologia": "Empleo Público",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito: convocar una plaza específica bajo un sistema de selección determinado."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión el plazo de 20 días hábiles y el responsable de la convocatoria (Ayuntamiento de Pol).",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el número de plazas (una) y la categoría profesional, aunque los recursos económicos dependen de la plantilla presupuestaria local mencionada de forma genérica.",
+        "quote": "Una plaza de Trabajador/a social de la plantilla de personal laboral fijo"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se establece que los anuncios de seguimiento se realizarán según lo previsto en las bases reguladoras, garantizando la trazabilidad del proceso.",
+        "quote": "Los sucesivos anuncios referentes a esta convocatoria, cuando procedan de conformidad con las bases, se harán públicos en la forma prevista"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se convoca una única plaza de personal laboral fijo mediante un sistema que prioriza méritos sobre exámenes.",
+        "quote": "Una plaza de Trabajador/a social de la plantilla de personal laboral fijo, por el sistema de concurso, en turno libre/estabilización."
+      },
+      {
+        "finding": "El plazo de inscripción está claramente definido en días hábiles.",
+        "quote": "El plazo de presentación de solicitudes será de veinte días hábiles a contar desde el siguiente al de la publicación de esta resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
