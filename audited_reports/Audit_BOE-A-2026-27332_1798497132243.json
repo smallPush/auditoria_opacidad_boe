@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27332",
+  "title": "Resolución de 16 de diciembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se nombra Profesora Titular de Universidad a doña Alicia Nieto Reyes.",
+  "timestamp": "2026-12-28T22:32:12.243Z",
+  "publicationDate": "2026-12-28",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La disposición es un acto administrativo estándar de nombramiento de personal funcionario docente (Profesora Titular de Universidad). El texto es conciso y cumple con la legalidad vigente al citar la Ley Orgánica del Sistema Universitario (LOSU) y la resolución previa que convocó el concurso. La transparencia es alta respecto al resultado final del proceso, aunque la resolución no detalla las actas de evaluación ni las puntuaciones obtenidas, remitiendo implícitamente al expediente del concurso. No se detectan irregularidades ni falta de información esencial para este tipo de actos de trámite final.",
+    "resumen_ciudadano": "La Universidad Nacional de Educación a Distancia (UNED) ha nombrado oficialmente a Alicia Nieto Reyes como Profesora Titular de Universidad en el área de 'Economía Aplicada'. Este nombramiento es el paso final tras la superación de un concurso público convocado en septiembre de 2026, siguiendo los requisitos de la Ley Orgánica del Sistema Universitario.",
+    "resumen_tweet": "La UNED nombra a Alicia Nieto Reyes como Profesora Titular en el área de Economía Aplicada tras superar el proceso selectivo convocado en septiembre de 2026. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Identificación clara de la beneficiaria y la plaza obtenida tras un proceso de concurso.",
+      "Referencia explícita a la normativa universitaria vigente como base legal del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Alicia Nieto Reyes (obtiene la plaza de funcionaria)",
+        "UNED (cubre la vacante en el Departamento de Economía Aplicada)"
+      ],
+      "perdedores": [
+        "Resto de candidatos que participaron en el concurso convocado el 7 de septiembre de 2026"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramiento",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es unívoco: el nombramiento de una persona específica para un puesto concreto en un área de conocimiento determinada.",
+        "quote": "nombrar Profesora Titular de Universidad a doña Alicia Nieto Reyes, en el Área de Conocimiento «Economía Aplicada»"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica al responsable del acto (el Rector) y se vincula el nombramiento a una propuesta previa de una comisión de evaluación reglada.",
+        "quote": "De conformidad con la propuesta formulada por la Comisión constituida para juzgar el concurso convocado por Resolución de este Rectorado de 7 de septiembre de 2026"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La destinataria está plenamente identificada y el recurso (la plaza de funcionaria) está vinculado a un departamento y área de conocimiento específicos.",
+        "quote": "adscrita al Departamento de Economía Aplicada y Estadística."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El texto confirma que se han cumplido los requisitos legales y las bases de la convocatoria, permitiendo la trazabilidad hacia el proceso de selección original.",
+        "quote": "habiendo cumplido los requisitos establecidos en las bases de la convocatoria y demás disposiciones concordantes"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara de la beneficiaria y la plaza obtenida tras un proceso de concurso.",
+        "quote": "Este Rectorado ha resuelto nombrar Profesora Titular de Universidad a doña Alicia Nieto Reyes, en el Área de Conocimiento «Economía Aplicada»"
+      },
+      {
+        "finding": "Referencia explícita a la normativa universitaria vigente como base legal del nombramiento.",
+        "quote": "de acuerdo con el artículo 72 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
