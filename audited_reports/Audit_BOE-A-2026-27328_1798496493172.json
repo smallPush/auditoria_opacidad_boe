@@ -1,0 +1,66 @@
+{
+  "boe_id": "BOE-A-2026-27328",
+  "title": "Resolución de 16 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrática de Universidad a doña Gloria Alarcón García.",
+  "timestamp": "2026-12-28T22:21:33.172Z",
+  "publicationDate": "2026-12-28",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar de nombramiento de personal funcionario docente. La transparencia es alta debido a la identificación precisa de la beneficiaria, la plaza (código 110809) y el área de conocimiento. El texto sigue los protocolos de la Ley Orgánica del Sistema Universitario y las leyes de procedimiento administrativo, permitiendo una trazabilidad completa desde la convocatoria original de septiembre de 2026 hasta la resolución final. No se detectan anomalías ni falta de información relevante para este tipo de actos.",
+    "resumen_ciudadano": "La Universidad de Murcia ha nombrado formalmente a doña Gloria Alarcón García como Catedrática de Universidad en el área de 'Economía Aplicada'. Este nombramiento concluye un proceso de selección iniciado en septiembre de 2026. La nueva catedrática debe tomar posesión de su plaza en un plazo de 20 días hábiles para que el nombramiento sea efectivo. Cualquier persona interesada que considere que el proceso no ha sido correcto dispone de un mes para presentar un recurso ante el Rector.",
+    "resumen_tweet": "La Universidad de Murcia nombra a Gloria Alarcón García Catedrática de Economía Aplicada tras superar el concurso de acceso. Dispone de 20 días para la toma de posesión. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Identificación específica de la plaza mediante código numérico único.",
+      "Establecimiento de un plazo concreto para la efectividad del acto administrativo."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Gloria Alarcón García",
+        "Universidad de Murcia (por la cobertura de la plaza de cátedra)"
+      ],
+      "perdedores": [
+        "No aplica (proceso individual de nombramiento)"
+      ]
+    },
+    "comunidad_autonoma": "Región de Murcia",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito (nombramiento) y define con total claridad la identidad de la beneficiaria y el puesto a ocupar.",
+        "quote": "nombrar a doña Gloria Alarcón García, Catedrática de Universidad en el área/especialidad de conocimiento «Economía Aplicada»"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el plazo para la toma de posesión y el responsable del acto (el Rector), junto con los plazos legales de vigencia.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica el recurso humano (la interesada) y el recurso administrativo (la plaza con código 110809), cumpliendo con los requisitos de trazabilidad de este tipo de actos."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se hace referencia a la propuesta de la comisión de selección y se ofrecen vías de recurso administrativo y judicial con plazos claros.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse recurso de reposición ante el Rector"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Establecimiento de un plazo concreto para la efectividad del acto administrativo.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
