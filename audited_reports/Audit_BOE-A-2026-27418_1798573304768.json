@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-27418",
+  "title": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y Donaciones e Impuesto Especial sobre Determinados Medios de Transporte.",
+  "timestamp": "2026-12-29T19:41:44.768Z",
+  "publicationDate": "2026-12-29",
+  "department": "Ministerio de Hacienda",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden HAC/1394/2026 cumple una función técnica esencial al estandarizar los valores de mercado para vehículos y embarcaciones, reduciendo la arbitrariedad en las liquidaciones tributarias. Sin embargo, delega gran parte de la veracidad de los datos en las aportaciones de las asociaciones de fabricantes, lo cual, aunque lógico, deja poco espacio para la fiscalización ciudadana sobre cómo se ponderan esos precios frente a las variaciones reales de mercado. La norma es clara en su vigencia y aplicación, pero mantiene una dependencia estructural de anexos externos y fórmulas de depreciación que, aunque públicas, requieren un nivel de competencia técnica alto para el contribuyente medio.",
+    "resumen_ciudadano": "Esta norma establece los precios oficiales que Hacienda utilizará durante el año 2027 para calcular cuánto debes pagar en impuestos al comprar o heredar un vehículo usado (coche, moto, autocaravana) o una embarcación. Estos precios sirven para que el Estado compruebe si el valor que declaras es correcto. Incluye tablas detalladas por marca y modelo, y explica cómo calcular la pérdida de valor de un vehículo según su antigüedad. Afecta directamente a cualquier persona que planee realizar una transmisión de vehículos o barcos de segunda mano a partir del 1 de enero de 2027.",
+    "resumen_tweet": "Hacienda actualiza los precios oficiales para el cálculo de impuestos en la compraventa de coches y barcos usados en 2027. Consulta las tablas para evitar sorpresas en tus declaraciones de ITP y Sucesiones. #BOE #Transparencia #Impuestos",
+    "banderas_rojas": [
+      "Simplificación de modelos para evitar errores en la identificación de vehículos por parte del ciudadano.",
+      "Uso de fuentes externas (asociaciones de fabricantes) para determinar los precios base oficiales.",
+      "Mantenimiento de unidades de medida no oficiales (CV) por motivos comerciales y de facilidad de identificación."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Contribuyentes (seguridad jurídica al conocer el valor mínimo que Hacienda aceptará sin comprobaciones)",
+        "Gestores administrativos (herramienta clara para liquidar impuestos)"
+      ],
+      "perdedores": [
+        "Propietarios de vehículos con depreciación superior a la media de las tablas (deben demostrarlo si quieren pagar menos impuestos)",
+        "Compradores de vehículos extranjeros usados (sujeción a fórmulas de cálculo específicas)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Orden Ministerial de Gestión Tributaria",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con total precisión el objeto (precios medios), los impuestos afectados y la base legal que lo sustenta.",
+        "quote": "establece como uno de los medios para la comprobación de valores el de precios medios en el mercado"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica con claridad la fecha de entrada en vigor y el periodo de aplicación de los valores.",
+        "quote": "Esta orden entrará en vigor el día 1 de enero del año 2027."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La disposición incluye anexos exhaustivos con marcas, modelos, precios y fórmulas de cálculo de depreciación por años."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Aunque se citan las fuentes de los datos (asociaciones), no se detalla el proceso de verificación o corrección realizado por el Ministerio sobre esos datos privados.",
+        "quote": "Para la elaboración de las tablas de modelos y precios se han utilizado las aportaciones realizadas por las asociaciones de fabricantes y vendedores"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Simplificación de modelos para evitar errores en la identificación de vehículos por parte del ciudadano.",
+        "quote": "resulta necesario establecer un criterio de simplificación que permita al contribuyente la correcta identificación del medio de transporte de que se trate."
+      },
+      {
+        "finding": "Uso de fuentes externas (asociaciones de fabricantes) para determinar los precios base oficiales.",
+        "quote": "Para la elaboración de las tablas de modelos y precios se han utilizado las aportaciones realizadas por las asociaciones de fabricantes y vendedores"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
