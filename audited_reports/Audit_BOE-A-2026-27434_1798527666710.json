@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27434",
+  "title": "Resolución de 18 de diciembre de 2026, de la Universidad Autónoma de Madrid, por la que se nombran Profesoras y Profesores Titulares de Universidad.",
+  "timestamp": "2026-12-29T07:01:06.710Z",
+  "publicationDate": "2026-12-29",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La resolución es un acto administrativo estándar de nombramiento de personal funcionario docente. Cumple con los requisitos de transparencia al identificar claramente a los beneficiarios, las áreas de conocimiento y los centros de destino. El uso de códigos de concurso vinculados a convocatorias previas (BOE de 8 de agosto de 2026) permite la trazabilidad del proceso, aunque el documento actual es meramente ejecutorio. No se aprecian sesgos ni opacidad, ya que incluye los plazos de toma de posesión y las vías de recurso administrativo y judicial.",
+    "resumen_ciudadano": "La Universidad Autónoma de Madrid ha nombrado a dos nuevos Profesores Titulares de Universidad en el área de Física de la Materia Condensada (Facultad de Ciencias). Las personas nombradas son Carlos Antón Solanas y Enrique Burzuri Linares. Tras esta publicación, disponen de un plazo de veinte días hábiles para tomar posesión de sus plazas y adquirir oficialmente la condición de funcionarios.",
+    "resumen_tweet": "La Universidad Autónoma de Madrid nombra nuevos Profesores Titulares en el área de Física de la Materia Condensada. Los seleccionados tienen 20 días para tomar posesión de su plaza. #BOE #Transparencia #UAM",
+    "banderas_rojas": [
+      "Identificación plena de los nuevos funcionarios y sus plazas asignadas.",
+      "Establecimiento de un plazo concreto para la efectividad del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Carlos Antón Solanas",
+        "Enrique Burzuri Linares",
+        "Universidad Autónoma de Madrid (fortalecimiento de su plantilla docente)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, aunque el acto implica la finalización de un proceso competitivo donde otros candidatos pudieron ser descartados."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramientos / Personal docente",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define claramente el objeto (nombramiento de profesores) y la base legal que lo sustenta.",
+        "quote": "ha resuelto nombrar a los funcionarios docentes universitarios que se relacionan en el anexo I."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifica el plazo exacto de 20 días hábiles para la toma de posesión y la autoridad responsable del acto.",
+        "quote": "los candidatos propuestos deberán tomar posesión de su plaza, momento en el que adquirirán la condición de funcionarios"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El anexo identifica nominalmente a los destinatarios, su código de concurso, área de conocimiento y centro de destino."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma transparente los recursos administrativos y judiciales posibles, con sus respectivos plazos.",
+        "quote": "Contra la presente resolución podrá interponerse recurso contencioso-administrativo en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación plena de los nuevos funcionarios y sus plazas asignadas.",
+        "quote": "nombrar a los funcionarios docentes universitarios que se relacionan en el anexo I."
+      },
+      {
+        "finding": "Establecimiento de un plazo concreto para la efectividad del nombramiento.",
+        "quote": "En el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación del nombramiento"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
