@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2026-27435",
+  "title": "Resolución de 18 de diciembre de 2026, de la Universidad de Málaga, por la que se nombra Profesora Titular de Universidad a doña Cristina Flores Acedo Carmona.",
+  "timestamp": "2026-12-29T20:00:43.791Z",
+  "publicationDate": "2026-12-29",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "El documento es un acto administrativo estándar de nombramiento de personal funcionario docente e investigador. Cumple con los requisitos formales de citar la base legal (LOSU 2/2023 y Estatutos de la UMA) y el procedimiento previo (concurso). La transparencia es alta en cuanto a la identificación del sujeto y la plaza, aunque, como es habitual en estos extractos, no se detalla la cuantía económica exacta, remitiendo a las tablas salariales vigentes. La trazabilidad se asegura mediante el código de plaza 033TUN26.",
+    "resumen_ciudadano": "La Universidad de Málaga ha nombrado oficialmente a doña Cristina Flores Acedo Carmona como Profesora Titular de Universidad. Este nombramiento se produce tras superar un concurso público convocado en septiembre de 2026. La nueva profesora se integrará en el área de Organización de Empresas y tiene un plazo de 20 días para tomar posesión de su cargo. Cualquier persona interesada que considere que este acto lesiona sus derechos puede presentar un recurso de reposición o acudir a los tribunales.",
+    "resumen_tweet": "La Universidad de Málaga nombra a Cristina Flores Acedo Carmona Profesora Titular de Organización de Empresas. Plazo de 20 días para toma de posesión y detalle de recursos legales. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica con precisión la plaza específica mediante un código interno de la universidad.",
+      "El documento establece un plazo temporal estricto para la efectividad del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Cristina Flores Acedo Carmona (obtiene la titularidad de la plaza)",
+        "Universidad de Málaga (cubre una vacante en el área de Organización de Empresas)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos en este extracto, salvo posibles candidatos no seleccionados en el concurso previo."
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución es inequívoco: el nombramiento de una persona específica para un puesto docente concreto."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los plazos de toma de posesión y la autoridad que firma la resolución.",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento en el «Boletín Oficial del Estado», el/la candidato/a propuesto/a deberá tomar posesión"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica a la beneficiaria y la plaza, pero no se especifica el importe de la remuneración, remitiendo genéricamente a la ley.",
+        "quote": "con los emolumentos que le corresponden según las disposiciones vigentes"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma completa las vías de recurso, plazos y órganos ante los que impugnar la decisión.",
+        "quote": "podrán interponer los interesados, potestativamente, recurso de reposición en el plazo de un mes, ante el Rectorado de esta Universidad"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la plaza específica mediante un código interno de la universidad.",
+        "quote": "Doña Cristina Flores Acedo Carmona en el Área de Conocimiento de Organización de Empresas adscrita al Departamento de Organización de Empresas y Marketing (plaza 033TUN26)."
+      },
+      {
+        "finding": "El documento establece un plazo temporal estricto para la efectividad del nombramiento.",
+        "quote": "En el plazo máximo de veinte días, a contar desde el día siguiente al de la publicación del nombramiento en el «Boletín Oficial del Estado», el/la candidato/a propuesto/a deberá tomar posesión"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
