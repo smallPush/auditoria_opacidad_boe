@@ -1,0 +1,83 @@
+{
+  "boe_id": "BOE-A-2026-27422",
+  "title": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+  "timestamp": "2026-12-29T06:57:42.338Z",
+  "publicationDate": "2026-12-29",
+  "department": "Comunidad de Madrid",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La Ley 8/2026 actualiza el marco turístico de la Comunidad de Madrid para adaptarse a la normativa europea y a la realidad del mercado digital. Destaca la inclusión formal de figuras como las viviendas de uso turístico (VUT) y los 'hostels', así como el uso de inteligencia artificial en la Red de Oficinas de Turismo. Si bien el texto presume de transparencia y simplificación administrativa mediante la declaración responsable, delega gran parte de la concreción técnica (cuantías de seguros, requisitos mínimos de calidad) a desarrollos reglamentarios posteriores. Existe un esfuerzo por reforzar los derechos de los usuarios contra la discriminación, pero también se otorgan facultades claras a los empresarios para el desalojo de clientes bajo criterios de convivencia que podrían ser subjetivos si no se supervisan adecuadamente.",
+    "resumen_ciudadano": "Esta ley modifica las normas de turismo en Madrid para regular nuevos tipos de alojamiento como los pisos turísticos y áreas de autocaravanas. Entre las novedades principales, se garantiza el derecho a no ser discriminado en los establecimientos y se obliga a las empresas a ser totalmente transparentes con los precios y condiciones en las webs. Además, las empresas turísticas ahora deberán tener obligatoriamente un seguro de responsabilidad civil. Para agilizar la administración, se fija un plazo máximo de 6 meses para resolver expedientes y se establece que el registro de una actividad será automático tras presentar una declaración responsable, aunque la administración podrá inspeccionar en cualquier momento.",
+    "resumen_tweet": "Madrid actualiza su Ley de Turismo: regulación de pisos turísticos y hostels, seguros obligatorios para empresas y más derechos contra la discriminación. Los trámites deberán resolverse en un máximo de 6 meses. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Inclusión legal de nuevas modalidades de alojamiento como hosterías (hostels) y viviendas de uso turístico.",
+      "Uso de Inteligencia Artificial para gestionar flujos turísticos en la Red de Oficinas de Turismo.",
+      "Obligatoriedad de seguros de responsabilidad civil para todas las empresas prestadoras de servicios turísticos.",
+      "Establecimiento de un plazo máximo para la resolución de procedimientos administrativos."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Usuarios turísticos (mayor protección contra discriminación y transparencia de precios online)",
+        "Empresas de VUT y Hostels (obtienen reconocimiento legal explícito)",
+        "Administración autonómica (automatización del registro y control mediante IA)"
+      ],
+      "perdedores": [
+        "Empresas turísticas sin seguro (nuevos costes obligatorios de aseguramiento)",
+        "Usuarios con comportamientos incívicos (se facilita su desalojo mediante auxilio policial)",
+        "Operadores de viajes combinados (exigencia estricta de garantías contra insolvencia)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Modificación Legislativa",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "La norma define con precisión los nuevos derechos y deberes de usuarios y empresas, utilizando un lenguaje directo sobre la prohibición de discriminación y la libertad de precios.",
+        "quote": "sin que pueda haber discriminación alguna por razón de nacimiento, raza, sexo, identidad o expresión de género, otras características sexuales u orientación sexual"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el procedimiento de declaración responsable y comunicación, identificando a la dirección general competente y estableciendo plazos claros para la resolución.",
+        "quote": "Se establece el plazo máximo de seis meses para resolver y notificar la resolución de los siguientes procedimientos administrativos en materia de ordenación del turismo"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifican los requisitos de seguros y garantías financieras, aunque las cuantías exactas se relegan a un desarrollo reglamentario posterior."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se prevén mecanismos de comprobación e inspección, así como las consecuencias de la falsedad en las declaraciones, aunque no detalla los criterios de auditoría de la IA mencionada.",
+        "quote": "La dirección general competente en materia de turismo podrá efectuar, en cualquier momento, la comprobación del contenido de la declaración responsable"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Inclusión legal de nuevas modalidades de alojamiento como hosterías (hostels) y viviendas de uso turístico.",
+        "quote": "se actualizan, elevándolas a rango legal, las modalidades de los servicios de alojamiento turístico incluyendo a las hosterías (hostels), a las viviendas de uso turístico"
+      },
+      {
+        "finding": "Uso de Inteligencia Artificial para gestionar flujos turísticos en la Red de Oficinas de Turismo.",
+        "quote": "La Comunidad de Madrid impulsará la digitalización de la Red y la incorporación de herramientas tecnológicas y sistemas de inteligencia artificial"
+      },
+      {
+        "finding": "Obligatoriedad de seguros de responsabilidad civil para todas las empresas prestadoras de servicios turísticos.",
+        "quote": "será necesario que los prestadores cuenten con un seguro de responsabilidad civil profesional adecuado u otra garantía equivalente"
+      },
+      {
+        "finding": "Establecimiento de un plazo máximo para la resolución de procedimientos administrativos.",
+        "quote": "Se establece el plazo máximo de seis meses para resolver y notificar la resolución de los siguientes procedimientos administrativos en materia de ordenación del turismo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
