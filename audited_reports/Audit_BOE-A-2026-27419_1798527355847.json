@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-27419",
+  "title": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+  "timestamp": "2026-12-29T06:55:55.847Z",
+  "publicationDate": "2026-12-29",
+  "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden TED/1395/2026 es un documento de alta densidad técnica que actualiza los componentes regulados de la factura eléctrica para 2027. Aunque la transparencia cuantitativa es elevada (se publican tablas con precisión de seis decimales), la transparencia narrativa es limitada para el ciudadano medio. El texto se apoya en una red compleja de normativas previas (RD 148/2021, Ley 24/2013) para justificar los cálculos, lo que dificulta auditar si los precios son justos sin un conocimiento experto previo. Destaca la clara apuesta por la movilidad eléctrica al mantener en cero los términos de potencia para puntos de recarga, trasladando todo el peso al consumo real (término de energía). Un punto de opacidad relativa es la retribución al Operador del Mercado, que se declara 'provisional', dejando pendiente la metodología definitiva de financiación.",
+    "resumen_ciudadano": "Esta norma fija los precios de la 'parte fija' y otros costes regulados que aparecerán en tu factura de la luz durante el año 2027. Estos cargos sirven para pagar las primas a las energías renovables, la deuda acumulada del sistema eléctrico de años anteriores (déficit) y el sobrecoste de producir electricidad en las islas, Ceuta y Melilla. La orden establece precios específicos según tu tipo de contrato (segmento tarifario) y potencia contratada. Como novedad positiva para el medio ambiente, los puntos de carga de coches eléctricos no pagarán por la potencia contratada, solo por la energía que consuman, para fomentar su instalación.",
+    "resumen_tweet": "Nueva Orden TED/1395/2026 fija los cargos de la factura eléctrica para 2027. Se detallan precios de potencia, energía y costes extrapeninsulares (1.070M€). Vital para entender qué pagamos más allá del consumo. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se establece un coste de más de 1.000 millones de euros para cubrir el sobrecoste de la electricidad fuera de la península.",
+      "El sistema eléctrico todavía arrastra una deuda de casi 950 millones de euros que se pagará en 2027 por desajustes antiguos.",
+      "Los puntos de recarga de vehículos eléctricos reciben un incentivo fiscal/regulatorio al eliminar el coste fijo de potencia."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Usuarios de vehículos eléctricos (pagan 0€ en término de potencia por recarga)",
+        "Productores de hidrógeno renovable (mencionados como beneficiarios de condiciones específicas)",
+        "Habitantes de territorios no peninsulares (su sobrecoste eléctrico es subvencionado por el sistema global)"
+      ],
+      "perdedores": [
+        "Consumidores eléctricos generales (siguen sufragando el déficit histórico de 2013 y FADE)",
+        "Agentes del mercado eléctrico (sujetos a precios de retribución del operador aún provisionales)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Regulación económica del sector energético",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la norma es explícito: establecer los precios de los cargos y costes regulados para el ejercicio 2027, con un desglose claro por periodos y segmentos.",
+        "quote": "es objeto de esta orden fijar los precios de los cargos del sistema eléctrico que resultan de aplicación al ejercicio 2027."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "La fecha de aplicación es inequívoca (1 de enero de 2027) y se publican las tablas de precios necesarias para que las comercializadoras las apliquen.",
+        "quote": "Los precios aplicables a los distintos segmentos tarifarios de los cargos del sistema eléctrico a partir del 1 de enero de 2027 son:"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se detallan importes exactos tanto para los precios unitarios como para las partidas globales de déficit y extracostes territoriales."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se mencionan informes de la CNMC y trámites de audiencia, pero algunos pagos (Operador del Mercado) se mantienen como provisionales sin una metodología final publicada.",
+        "quote": "retribución que será provisional hasta que sea aprobada la metodología de retribución del operador"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece un coste de más de 1.000 millones de euros para cubrir el sobrecoste de la electricidad fuera de la península.",
+        "quote": "La compensación del extracoste de la actividad de producción en los sistemas eléctricos en los territorios no peninsulares con cargo al sistema eléctrico prevista para el año 2027 será de 1.070.346,65 miles de euros."
+      },
+      {
+        "finding": "Los puntos de recarga de vehículos eléctricos reciben un incentivo fiscal/regulatorio al eliminar el coste fijo de potencia.",
+        "quote": "Dichos segmentos se han configurado de tal forma que se recupere el 100 % de los cargos a través del término de energía."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
