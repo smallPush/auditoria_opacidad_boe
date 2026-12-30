@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-27485",
+  "title": "Orden PJC/1403/2026, de 16 de diciembre, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo para ingreso, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+  "timestamp": "2026-12-30T19:27:46.486Z",
+  "publicationDate": "2026-12-30",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "La orden analizada es un acto administrativo reglado que cumple con los estándares de transparencia para la provisión de puestos de trabajo en la Administración de Justicia. Establece con precisión los plazos, la documentación necesaria (formulario F1R) y las situaciones administrativas especiales (excedencias, permisos por traslado y régimen de incompatibilidades). El texto es exhaustivo en cuanto a la protección de derechos económicos de los nuevos funcionarios al prever mecanismos para evitar el vacío en la percepción de haberes. No obstante, el documento conlleva un impacto laboral negativo directo para el personal interino, cuyo cese se produce de forma automática sin que se detallen criterios de prioridad o recolocación en este texto específico. El análisis se ve limitado por el hecho de que el texto proporcionado está incompleto, truncándose en el Anexo I.",
+    "resumen_ciudadano": "Esta disposición adjudica las plazas de trabajo definitivas a los nuevos funcionarios del Cuerpo de Gestión Procesal y Administrativa que aprobaron las oposiciones (turno libre). La orden detalla que los seleccionados deben tomar posesión de su puesto en un plazo de 20 días hábiles a partir del 11 de enero de 2027. También regula situaciones para quienes ya eran funcionarios (como pasar a excedencia), otorga permisos de 1 a 3 días por traslado de ciudad y advierte que el personal interino que ocupe estas plazas actualmente será cesado el mismo día que llegue el nuevo titular. Los nuevos funcionarios no podrán concursar para cambiar de destino hasta que pasen dos años.",
+    "resumen_tweet": "El Ministerio de Justicia adjudica destinos al nuevo personal de Gestión Procesal. Incluye plazos de toma de posesión y permisos por traslado. Los interinos en dichas plazas cesarán automáticamente. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Impacto directo sobre el empleo interino: El personal temporal que ocupa las plazas adjudicadas pierde su empleo de forma inmediata.",
+      "Limitación a la movilidad geográfica: Se impone un periodo de permanencia obligatoria de dos años en el destino adjudicado.",
+      "Mecanismo de continuidad de haberes: Se establecen permisos retribuidos para evitar que el cambio de puesto suponga una pérdida salarial por los días de viaje."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Nuevos funcionarios de carrera del Cuerpo de Gestión Procesal (obtienen plaza fija)",
+        "Gestorías territoriales (al automatizar procesos de excedencia)"
+      ],
+      "perdedores": [
+        "Personal interino (cesan automáticamente en sus puestos)",
+        "Nuevos funcionarios con deseos de movilidad (quedan bloqueados 2 años en el destino)"
+      ]
+    },
+    "comunidad_autonoma": "Multiautonómico (Estatal con afectación en Extremadura, Baleares, Castilla-La Mancha, Castilla y León, entre otras)",
+    "tipologia": "Gestión de Personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de adjudicar destinos y las obligaciones de los interesados (toma de posesión y plazos) están definidos con total claridad.",
+        "quote": "deberán tomar posesión de su cargo ante el responsable de la oficina judicial de destino dentro del plazo de veinte días hábiles"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detallan los responsables (Gerencias y responsables de oficina judicial), el procedimiento documental (F1R) y los plazos exactos de ejecución.",
+        "quote": "deberán obrar con suficiente antelación en dichos órganos judiciales los documentos F1R, que habrán sido remitidos, por cuadruplicado ejemplar"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios están identificados nominalmente en el anexo y se prevén los recursos de tiempo (permisos) y administrativos (excedencias de oficio) necesarios.",
+        "quote": "deberá remitirse dicha documentación a estos órganos para que procedan a concederle de oficio la situación de excedencia voluntaria"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "La disposición incluye el régimen de recursos administrativos y judiciales, así como el seguimiento de la toma de posesión mediante el Registro Central de Personal.",
+        "quote": "Contra la presente orden podrá interponerse recurso potestativo de reposición ante el Ministerio de Justicia, en el plazo de un mes"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Impacto directo sobre el empleo interino: El personal temporal que ocupa las plazas adjudicadas pierde su empleo de forma inmediata.",
+        "quote": "Las personas funcionarias interinas que actualmente ocupen plazas que han sido adjudicadas a los aspirantes aprobados, cesarán el mismo día en que se produzca la toma de posesión del titular."
+      },
+      {
+        "finding": "Limitación a la movilidad geográfica: Se impone un periodo de permanencia obligatoria de dos años en el destino adjudicado.",
+        "quote": "no podrán participar en concurso de traslados hasta que transcurran dos años desde la fecha de esta orden."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
