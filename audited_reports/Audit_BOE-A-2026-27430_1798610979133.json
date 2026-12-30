@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2026-27430",
+  "title": "Resolución de 16 de diciembre de 2026, de la Universidad Politécnica de Cartagena, por la que se nombra Profesor Titular de Universidad a don Eloy Hontoria Hernández.",
+  "timestamp": "2026-12-30T06:09:39.133Z",
+  "publicationDate": "2026-12-29",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "Este acto administrativo es un nombramiento de personal funcionario docente tras un proceso selectivo. La resolución cumple rigurosamente con los estándares de formalidad administrativa al citar la base legal (Ley Orgánica 2/2023 y Estatutos de la UPCT), identificar la plaza específica mediante código (TU717) y definir los plazos de toma de posesión. La transparencia es alta respecto al resultado final y las vías de recurso, aunque, como es habitual en estos documentos, no se incluyen los detalles de la valoración de méritos de la Comisión de Selección, que residen en el expediente administrativo de la universidad.",
+    "resumen_ciudadano": "La Universidad Politécnica de Cartagena ha nombrado oficialmente a Eloy Hontoria Hernández como Profesor Titular de Universidad en el área de Organización de Empresas. Este nombramiento es el resultado de un concurso público convocado en julio de 2026. Para que el nombramiento sea efectivo, el interesado dispone de un plazo de 20 días hábiles para tomar posesión de su cargo a partir de la publicación en el BOE. El puesto se encuentra en la Escuela Técnica Superior de Ingeniería de Telecomunicación.",
+    "resumen_tweet": "La Universidad Politécnica de Cartagena nombra a Eloy Hontoria Hernández Profesor Titular de Organización de Empresas tras superar el concurso público 26TU04. Tiene 20 días para tomar posesión de la plaza TU717. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica con precisión el código de la plaza adjudicada para evitar ambigüedades en la relación de puestos de trabajo.",
+      "El documento especifica claramente el plazo administrativo para que el nombramiento sea efectivo.",
+      "Se detallan de forma explícita las vías de recurso administrativo y judicial para posibles impugnaciones."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Eloy Hontoria Hernández"
+      ],
+      "perdedores": [
+        "Resto de candidatos participantes en el concurso de acceso 26TU04 que no resultaron adjudicatarios"
+      ]
+    },
+    "comunidad_autonoma": "Región de Murcia",
+    "tipologia": "Resolución",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto de la resolución y la identidad del nombrado son totalmente claros y explícitos.",
+        "quote": "Nombrar a don Eloy Hontoria Hernández, con DNI ***5897**, Profesor Titular de Universidad, del área de conocimiento de Organización de Empresas"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define el plazo exacto de 20 días y la condición obligatoria para la adquisición de la condición de funcionario.",
+        "quote": "Para adquirir la condición de funcionario del Cuerpo de Profesores y Profesoras Titulares de Universidad, la persona interesada deberá tomar posesión"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica la ubicación orgánica (departamento) y física (escuela) del recurso humano nombrado.",
+        "quote": "adscrito al Departamento de Economía de la Empresa y con destino en la Escuela Técnica Superior de Ingeniería de Telecomunicación"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se cita la propuesta de una Comisión de Selección técnica y se ofrecen las vías de recurso legales pertinentes.",
+        "quote": "Examinada la propuesta de adjudicación formulada por la Comisión de Selección del concurso 26TU04"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión el código de la plaza adjudicada para evitar ambigüedades en la relación de puestos de trabajo.",
+        "quote": "adscrito al Departamento de Economía de la Empresa y con destino en la Escuela Técnica Superior de Ingeniería de Telecomunicación, en la plaza con código TU717."
+      },
+      {
+        "finding": "El documento especifica claramente el plazo administrativo para que el nombramiento sea efectivo.",
+        "quote": "la persona interesada deberá tomar posesión de su destino en el plazo máximo de veinte días, a contar desde el día siguiente de la publicación"
+      },
+      {
+        "finding": "Se detallan de forma explícita las vías de recurso administrativo y judicial para posibles impugnaciones.",
+        "quote": "cabe interponer recurso potestativo de reposición ante el mismo órgano que dictó el acto, en el plazo de un mes"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
