@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2026-27428",
+  "title": "Decreto de 14 de diciembre de 2026, de la Fiscal General del Estado, por el que se nombra Delegada de Derechos Humanos y Memoria Democrática en la Fiscalía de la Comunidad Autónoma del País Vasco a doña María Pilar Giménez Esteban.",
+  "timestamp": "2026-12-30T06:03:43.878Z",
+  "publicationDate": "2026-12-29",
+  "department": "Ministerio Fiscal",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El decreto formaliza el nombramiento de una fiscal delegada para una materia de alta sensibilidad política y social como son los Derechos Humanos y la Memoria Democrática en el País Vasco. Desde una perspectiva de integridad, el proceso cumple con los requisitos formales del Reglamento del Ministerio Fiscal, incluyendo la convocatoria interna y la audiencia del Consejo Fiscal. No obstante, destaca que solo se presentó una candidata, lo que anula la competitividad del proceso, aunque la resolución justifica su idoneidad basándose en su experiencia previa en la misma materia a nivel provincial (Bizkaia). El texto es administrativamente impecable en cuanto a la trazabilidad del procedimiento, aunque no detalla los criterios específicos de ponderación de méritos más allá de fórmulas genéricas.",
+    "resumen_ciudadano": "La Fiscal General del Estado ha nombrado a María Pilar Giménez Esteban como nueva Fiscal Delegada de Derechos Humanos y Memoria Democrática para el País Vasco. Este puesto es responsable de coordinar las acciones de la fiscalía en casos relacionados con la protección de derechos fundamentales y la memoria histórica en dicha comunidad. El nombramiento se produce tras una convocatoria interna en la que Giménez Esteban fue la única solicitante. Se ha valorado positivamente su experiencia previa realizando funciones similares en la provincia de Bizkaia. Este decreto permite que la fiscal asuma sus nuevas funciones de forma oficial y establece los cauces legales para cualquier posible reclamación contra esta decisión.",
+    "resumen_tweet": "Nombrada María Pilar Giménez Esteban como Fiscal Delegada de Derechos Humanos y Memoria Democrática en el País Vasco. Única candidata con experiencia previa en Bizkaia. Proceso conforme al reglamento fiscal. #BOE #Transparencia #PaísVasco",
+    "banderas_rojas": [
+      "Solo se presentó una candidata a la plaza convocada para la especialidad de Derechos Humanos.",
+      "La candidata ya desempeñaba funciones de delegada en la misma materia a nivel provincial.",
+      "El proceso incluyó el informe preceptivo de la Fiscal de Sala especializada antes del nombramiento final."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Pilar Giménez Esteban (obtiene el cargo tras ser la única candidata)",
+        "Fiscalía de la Comunidad Autónoma del País Vasco (cubre una plaza de especialidad necesaria)"
+      ],
+      "perdedores": [
+        "No hay perdedores directos, al no haber concurrido otros candidatos al proceso de selección"
+      ]
+    },
+    "comunidad_autonoma": "País Vasco",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto del decreto (un nombramiento) y el cargo específico están definidos con total claridad desde el título y en el cuerpo del texto.",
+        "quote": "Nombrar al Ilma. Sra. Fiscal doña María Pilar Giménez Esteban como Delegada de Derechos Humanos y Memoria Democrática en la Fiscalía de la Comunidad Autónoma del País Vasco."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se describen detalladamente las etapas del procedimiento administrativo seguido, desde la convocatoria hasta la resolución final, mencionando fechas y responsables.",
+        "quote": "la Excma. Sra. Fiscal Superior procedió a acordar la incoación del Expediente Gubernativo número 88/26 por decreto de fecha 29 de junio de 2026 convocando la plaza"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La persona destinataria está plenamente identificada con nombre y apellidos, y se especifican los méritos y el puesto que venía ocupando previamente.",
+        "quote": "se presentó únicamente la Ilma. Sra. Fiscal doña María Pilar Giménez Esteban, siendo propuesta por la Jefatura al estimar que presenta las condiciones necesarias"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El decreto incluye una sección de recursos donde se especifica claramente dónde, cómo y en qué plazo se puede impugnar la decisión ante la vía administrativa o judicial."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Solo se presentó una candidata a la plaza convocada para la especialidad de Derechos Humanos.",
+        "quote": "Transcurrido el plazo concedido en la referida convocatoria, se presentó únicamente la Ilma. Sra. Fiscal doña María Pilar Giménez Esteban"
+      },
+      {
+        "finding": "La candidata ya desempeñaba funciones de delegada en la misma materia a nivel provincial.",
+        "quote": "doña María Pilar Giménez Esteban, ejerce en la actualidad como Fiscal delegada en la Fiscalía Provincial de Bizkaia"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
