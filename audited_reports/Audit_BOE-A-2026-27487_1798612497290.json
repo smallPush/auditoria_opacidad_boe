@@ -1,0 +1,67 @@
+{
+  "boe_id": "BOE-A-2026-27487",
+  "title": "Orden PJC/1405/2026, de 17 de diciembre, por la que se resuelve concurso de traslados para la cobertura de plazas en el Ministerio Fiscal.",
+  "timestamp": "2026-12-30T06:34:57.290Z",
+  "publicationDate": "2026-12-30",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 80,
+    "analisis_critico": "El documento es una resolución administrativa estándar que adjudica plazas en el Ministerio Fiscal tras un concurso de traslados. Si bien cumple con la función de informar quién se mueve a dónde, carece de un desglose de los méritos o puntuaciones que justifican cada adjudicación específica dentro de este listado, limitándose a remitir al marco reglamentario general. La estructura es clara y tabular, facilitando la identificación de los movimientos de personal, pero la transparencia es puramente procedimental y no explicativa sobre la idoneidad de los candidatos seleccionados frente a los descartados.",
+    "resumen_ciudadano": "Este documento oficial publica los resultados de un concurso de traslados para fiscales. Se detalla el nombre de cada profesional que ha obtenido una nueva plaza, indicando su puesto y ciudad de origen, así como su nuevo destino y cargo adjudicado. Es un movimiento de personal interno dentro del Ministerio Fiscal para cubrir vacantes de tercera categoría en diversas provincias de España.",
+    "resumen_tweet": "Publicada la resolución del concurso de traslados en el Ministerio Fiscal. Decenas de fiscales cambian de destino en toda España según la nueva adjudicación de plazas vacantes. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se omiten los criterios de puntuación o méritos específicos obtenidos por cada candidato en el listado final.",
+      "La resolución se basa en una propuesta previa de la Inspección Fiscal de la Fiscalía General del Estado.",
+      "El concurso afecta principalmente a vacantes de tercera categoría de la Carrera Fiscal."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Los miembros de la Carrera Fiscal citados en la tabla que han obtenido su plaza solicitada (ej. Pilar Robles Redondo, Iago Pose, etc.).",
+        "Las fiscalías provinciales que reciben nuevo personal para cubrir vacantes."
+      ],
+      "perdedores": [
+        "Candidatos que no aparecen en el listado y que no obtuvieron la plaza deseada en el concurso.",
+        "Localidades de origen que pierden personal (aunque estas plazas suelen entrar en nuevos concursos)."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del documento es explícito: resolver un concurso de traslados y adjudicar plazas, lo cual se indica claramente en el título y el primer párrafo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "El procedimiento de adjudicación es totalmente identificable gracias a una tabla detallada que especifica nombre, origen y destino de cada funcionario.",
+        "quote": "Se adjudica a los siguientes miembros de la Carrera Fiscal:"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifican perfectamente los destinatarios (recursos humanos), aunque no se mencionan costes económicos asociados (dietas de traslado, cambios salariales), que suelen ir por otra vía presupuestaria."
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "Aunque se cita el reglamento aplicable, no hay transparencia sobre los criterios de decisión específicos o el seguimiento de la idoneidad; el ciudadano no puede verificar por qué se eligió a un fiscal sobre otro basándose solo en este texto.",
+        "quote": "de conformidad con lo previsto en el artículo 69.1 del Reglamento del Ministerio Fiscal, aprobado por Real Decreto 305/2022"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El concurso afecta principalmente a vacantes de tercera categoría de la Carrera Fiscal.",
+        "quote": "Primero. Adjudicación de plazas vacantes de tercera categoría."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
