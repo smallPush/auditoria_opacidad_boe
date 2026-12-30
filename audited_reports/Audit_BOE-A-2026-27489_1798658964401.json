@@ -1,0 +1,63 @@
+{
+  "boe_id": "BOE-A-2026-27489",
+  "title": "Resolución de 1 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación voluntaria del notario de Grado don Luis Alberto González Fanjul.",
+  "timestamp": "2026-12-30T19:29:24.401Z",
+  "publicationDate": "2026-12-30",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "El documento es un acto administrativo de carácter declarativo y reglado sobre la vida laboral de un funcionario público (notario). Es extremadamente conciso y directo, cumpliendo con la formalidad mínima de citar la base legal y el hecho causante (cumplimiento de la edad y solicitud del interesado). Desde una perspectiva de transparencia ciudadana, el texto es opaco respecto a las consecuencias prácticas de la jubilación: no se menciona quién se hará cargo del protocolo notarial de Grado de forma interina ni qué sucederá con la plaza, dejando al ciudadano sin información sobre la continuidad del servicio público en su localidad.",
+    "resumen_ciudadano": "La Dirección General de Seguridad Jurídica y Fe Pública ha formalizado la jubilación del notario de Grado (Asturias), Luis Alberto González Fanjul. Este trámite responde a la petición del propio notario al alcanzar la edad de jubilación permitida por ley. A partir de esta resolución, el notario deja de ejercer sus funciones oficiales y se inicia el proceso administrativo para gestionar su vacante.",
+    "resumen_tweet": "El BOE oficializa la jubilación voluntaria del notario de Grado, Luis Alberto González Fanjul. Un trámite rutinario que marca el fin de su actividad profesional en Asturias. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se identifica correctamente al sujeto afectado y la causa legal de la resolución.",
+      "La resolución se publica con casi un mes de retraso respecto a la fecha de firma (1 de diciembre frente al 30 de diciembre)."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Luis Alberto González Fanjul (accede a la situación de jubilación solicitada)"
+      ],
+      "perdedores": [
+        "Vecinos de Grado (Asturias) que pierden temporalmente el servicio del notario titular"
+      ]
+    },
+    "comunidad_autonoma": "Principado de Asturias",
+    "tipologia": "Recursos Humanos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es claro y no induce a error: declarar la jubilación de un profesional con nombre y apellidos."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se citan las competencias de la Directora General y los artículos de la Ley 29/1983 y el Reglamento Notarial que habilitan la decisión.",
+        "quote": "en uso de las facultades atribuidas por el artículo 7.1 h) del Real Decreto 204/2024, de 27 de febrero"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifica al destinatario de forma unívoca y el requisito cumplido (edad legal). No se mencionan recursos económicos por ser un acto de personal."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Si bien se justifica legalmente la decisión, no se informa al ciudadano sobre los recursos administrativos posibles ni sobre la situación en que queda la notaría."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "La resolución se publica con casi un mes de retraso respecto a la fecha de firma (1 de diciembre frente al 30 de diciembre).",
+        "quote": "Madrid, 1 de diciembre de 2026.–La Directora General de Seguridad Jurídica y Fe Pública"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
