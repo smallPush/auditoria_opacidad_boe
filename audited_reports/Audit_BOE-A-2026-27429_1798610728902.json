@@ -1,0 +1,73 @@
+{
+  "boe_id": "BOE-A-2026-27429",
+  "title": "Resolución de 17 de diciembre de 2026, de la Dirección General de Justicia y Autogobierno, de la Conselleria de Servicios Sociales y Justicia, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 17 de septiembre de 2026, para los Cuerpos de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia.",
+  "timestamp": "2026-12-30T06:05:28.902Z",
+  "publicationDate": "2026-12-29",
+  "department": "Comunitat Valenciana",
+  "report": {
+    "nivel_transparencia": 70,
+    "analisis_critico": "La resolución adjudica puestos de trabajo en la Administración de Justicia de la Comunitat Valenciana mediante el sistema de 'libre designación'. Este método, a diferencia del concurso de méritos, otorga una amplia discrecionalidad a la autoridad administrativa, lo que reduce la objetividad en la selección. Un problema significativo de transparencia es la remisión a un enlace web externo para consultar la lista de adjudicatarios, en lugar de incluir los nombres y destinos directamente en el cuerpo del BOE. Esto dificulta la trazabilidad y permanencia de la información pública, ya que los enlaces pueden romperse o los contenidos ser modificados sin dejar rastro en el diario oficial. Además, el texto subraya que el cese de estos trabajadores puede ser igualmente discrecional, reforzando la naturaleza precaria y de confianza de estos puestos técnicos.",
+    "resumen_ciudadano": "La Dirección General de Justicia de la Generalitat Valenciana ha finalizado el proceso para cubrir puestos de gestión y auxilio judicial en las nuevas oficinas judiciales. Se han asignado los puestos basándose en la libre elección por parte de los responsables, y los nombres de los seleccionados no aparecen en este documento, sino en una página web externa. Los elegidos tienen tres días para incorporarse a sus nuevos destinos. Es importante destacar que estos trabajadores pueden ser cesados en cualquier momento por decisión de la autoridad competente sin necesidad de una justificación detallada basada en el rendimiento, solo en la competencia de quien los cesa.",
+    "resumen_tweet": "La Generalitat Valenciana resuelve puestos de libre designación para Justicia. Sin nombres en el #BOE, redirigen a un enlace externo. La discrecionalidad prima en nombramientos y ceses de estos funcionarios. #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "La identidad de los adjudicatarios y sus destinos específicos no figuran en el BOE, remitiendo a una URL externa.",
+      "Se establece un sistema de cese discrecional para los puestos adjudicados, limitando la estabilidad y motivación del cese.",
+      "El plazo para la toma de posesión es extremadamente breve (tres días), lo que exige una disponibilidad inmediata del personal."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios seleccionados para los puestos de libre designación",
+        "Autoridades de la Conselleria de Servicios Sociales y Justicia (al ejercer poder discrecional)"
+      ],
+      "perdedores": [
+        "Candidatos no seleccionados (sin criterios de mérito detallados)",
+        "Ciudadanía (por la opacidad en la selección de personal para la administración de justicia)"
+      ]
+    },
+    "comunidad_autonoma": "Comunitat Valenciana",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución (resolver una convocatoria de libre designación) y los plazos de posesión están claramente definidos.",
+        "quote": "Esta Dirección General publica la resolución definitiva del concurso con el resultado de la adjudicación."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican los responsables de la resolución, los plazos de toma de posesión y los recursos administrativos posibles.",
+        "quote": "El cese se efectuará el día de la publicación de esta resolución en el «Diari Oficial de la Generalitat Valenciana»."
+      },
+      {
+        "id": "resources",
+        "points": 10,
+        "reason": "Aunque identifica los cuerpos afectados, falla al no incluir la lista de destinatarios o beneficiarios en el texto oficial, externalizándola a una web.",
+        "quote": "Los listados de la adjudicación de destinos están disponibles en el siguiente enlace:"
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "Los criterios de decisión son opacos debido al sistema de libre designación y la motivación para el cese es nula (solo competencia de autoridad).",
+        "quote": "la motivación se referirá exclusivamente a la competencia para adoptarla."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece un sistema de cese discrecional para los puestos adjudicados, limitando la estabilidad y motivación del cese.",
+        "quote": "Los designados podrán ser cesados con carácter discrecional por la misma autoridad que los nombró, mediante la resolución en la que la motivación se referirá exclusivamente a la competencia para adoptarla."
+      },
+      {
+        "finding": "El plazo para la toma de posesión es extremadamente breve (tres días), lo que exige una disponibilidad inmediata del personal.",
+        "quote": "El plazo de toma de posesión será de tres días hábiles y empezará a contarse a partir del día siguiente al del cese."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
