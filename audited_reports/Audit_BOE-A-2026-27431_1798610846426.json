@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2026-27431",
+  "title": "Resolución de 17 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Eloy Ángel Villegas Ruiz.",
+  "timestamp": "2026-12-30T06:07:26.426Z",
+  "publicationDate": "2026-12-29",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "Se trata de un acto administrativo reglado de nombramiento de personal funcionario docente e investigador. El texto identifica claramente al beneficiario, la plaza específica mediante un código numérico y el área de conocimiento. El procedimiento es transparente en cuanto a plazos de toma de posesión y recursos administrativos. No obstante, al ser una resolución de nombramiento individual derivada de un concurso previo, no detalla los méritos valorados ni la composición de la comisión evaluadora en este documento, remitiéndose a la convocatoria original.",
+    "resumen_ciudadano": "La Universidad de Murcia ha nombrado formalmente a Eloy Ángel Villegas Ruiz como Catedrático de Universidad en el área de Óptica. Este nombramiento es el resultado de un concurso de acceso convocado en octubre de 2026. El interesado dispone de 20 días hábiles para tomar posesión de su cargo y comenzar sus funciones de forma oficial. Se trata de un trámite ordinario de gestión de personal académico.",
+    "resumen_tweet": "La Universidad de Murcia nombra a Eloy Ángel Villegas Ruiz como Catedrático de Óptica. El profesor tiene 20 días hábiles para tomar posesión de la plaza (código 110802). #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Identificación unívoca de la plaza mediante código administrativo.",
+      "Plazo imperativo para la efectividad del nombramiento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Eloy Ángel Villegas Ruiz (obtiene la cátedra)"
+      ],
+      "perdedores": [
+        "Otros posibles candidatos del concurso de acceso (no mencionados en el texto)"
+      ]
+    },
+    "comunidad_autonoma": "Región de Murcia",
+    "tipologia": "Nombramientos de personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del acto (nombramiento) y el sujeto afectado están perfectamente definidos sin ambigüedades."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establece con precisión el plazo para la toma de posesión y la autoridad responsable del acto.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica al destinatario y el código de la plaza, aunque no se detalla la partida presupuestaria específica ni la cuantía salarial asociada.",
+        "quote": "adscrita al Departamento de Física de la Universidad de Murcia, código de la plaza: 110802."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se detallan de forma exhaustiva los recursos administrativos y judiciales disponibles para impugnar la resolución.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse recurso de reposición ante el Rector, en el plazo de un mes"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación unívoca de la plaza mediante código administrativo.",
+        "quote": "Catedrático de Universidad en el área/especialidad de conocimiento «Óptica», adscrita al Departamento de Física de la Universidad de Murcia, código de la plaza: 110802."
+      },
+      {
+        "finding": "Plazo imperativo para la efectividad del nombramiento.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
