@@ -1,0 +1,77 @@
+{
+  "boe_id": "BOE-A-2026-27475",
+  "title": "Orden INT/1397/2026, de 23 de diciembre, por la que se establecen las condiciones de colaboración para la prestación de servicios comunes por los Cuerpos de Policía Local dependientes de municipios limítrofes pertenecientes a la misma Comunidad Autónoma.",
+  "timestamp": "2026-12-30T19:21:41.195Z",
+  "publicationDate": "2026-12-30",
+  "department": "Ministerio del Interior",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La Orden INT/1397/2026 actualiza el marco normativo para que municipios pequeños compartan sus cuerpos de Policía Local, alineándose con la Ley 40/2015 de Régimen Jurídico del Sector Público. El texto es técnicamente sólido y clarifica requisitos geográficos y demográficos específicos. Sin embargo, la norma introduce una barrera de control estricta mediante el silencio administrativo negativo (si el Ministerio no responde en tres meses, la solicitud se considera denegada), lo que podría penalizar a ayuntamientos con baja capacidad administrativa que no reciban feedback sobre errores en su solicitud. Además, aunque se enumeran criterios objetivos para la autorización, la inclusión de una cláusula abierta ('cualquier otra circunstancia') otorga un margen de discrecionalidad al Ministerio del Interior que podría afectar a la uniformidad de criterios en la concesión de autorizaciones.",
+    "resumen_ciudadano": "Esta norma permite que pueblos vecinos de una misma región compartan sus policías locales para ahorrar costes o mejorar la vigilancia cuando no tengan medios suficientes por separado. Para hacerlo, deben sumar menos de 40.000 habitantes en total y pedir permiso al Ministerio del Interior (o a su Comunidad Autónoma si tiene competencias). Una vez autorizados, deben firmar un convenio que durará un máximo de 4 años, prorrogables por otros 4. Los agentes, al trabajar en el municipio vecino, mantendrán sus derechos y deberes pero seguirán las reglas acordadas en el convenio de colaboración.",
+    "resumen_tweet": "🚔 El @interiorgob regula cómo municipios limítrofes pueden compartir su Policía Local si no tienen recursos suficientes. Límite: 40.000 habitantes en total. La falta de respuesta ministerial equivale a una denegación. #BOE #Transparencia #Seguridad",
+    "banderas_rojas": [
+      "Se establece un límite poblacional estricto para poder acceder a la colaboración intermunicipal.",
+      "La falta de respuesta de la administración en el plazo de tres meses se traduce en una denegación automática.",
+      "Se impide que un municipio participe en varios acuerdos de colaboración policial de forma simultánea."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Municipios pequeños (podrán optimizar costes compartiendo patrullas y recursos)",
+        "Ministerio del Interior (refuerza su capacidad de supervisión sobre los convenios locales)"
+      ],
+      "perdedores": [
+        "Sindicatos policiales (mayor movilidad geográfica de los agentes entre municipios)",
+        "Municipios de más de 40.000 habitantes (quedan excluidos de este marco de colaboración específica)"
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Orden Ministerial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto y el alcance están definidos de forma taxativa desde el primer artículo, usando un lenguaje administrativo estándar pero comprensible.",
+        "quote": "Esta orden tiene por objeto establecer las condiciones de colaboración entre dos o más municipios limítrofes pertenecientes a la misma Comunidad Autónoma para la prestación de servicios comunes"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el procedimiento de solicitud electrónica, el representante necesario y el plazo de resolución de tres meses de forma clara.",
+        "quote": "resolverá y notificará la resolución en el plazo máximo de tres meses desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración competente"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Define criterios de elegibilidad claros (población, vecindad) y exige justificación documental de la falta de recursos para autorizar el servicio compartido.",
+        "quote": "La insuficiencia de recursos deberá justificarse atendiendo a la ponderación de los criterios recogidos en el artículo 4.3. La falta de cobertura total o parcial de las plazas previstas"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Establece el silencio negativo como control, aunque deja una puerta abierta a la discrecionalidad técnica con criterios de evaluación no cerrados.",
+        "quote": "e) Cualquier otra circunstancia que tenga incidencia en la seguridad ciudadana de los municipios."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establece un límite poblacional estricto para poder acceder a la colaboración intermunicipal.",
+        "quote": "d) La suma de sus poblaciones no supere la cifra de cuarenta mil habitantes censados."
+      },
+      {
+        "finding": "La falta de respuesta de la administración en el plazo de tres meses se traduce en una denegación automática.",
+        "quote": "El transcurso de dicho plazo sin resolución expresa supondrá la desestimación de la solicitud por silencio administrativo, sin perjuicio de la obligación de la administración de dictar resolución expresa."
+      },
+      {
+        "finding": "Se impide que un municipio participe en varios acuerdos de colaboración policial de forma simultánea.",
+        "quote": "A los fines previstos en esta orden no podrá tenerse suscrito simultáneamente más de un convenio por ninguna localidad."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
