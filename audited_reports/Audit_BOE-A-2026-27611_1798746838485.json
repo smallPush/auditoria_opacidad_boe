@@ -1,0 +1,74 @@
+{
+  "boe_id": "BOE-A-2026-27611",
+  "title": "Resolución de 16 de diciembre de 2026, de la Dirección General de Relaciones con la Administración de Justicia, de la Consejería de Administraciones Públicas, Justicia y Seguridad, por la que se otorga destino al personal funcionario del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia, que superó el proceso selectivo, por el sistema general de acceso libre, por oposición, convocado por Orden PJC/64/2024, de 25 de enero.",
+  "timestamp": "2026-12-31T19:53:58.485Z",
+  "publicationDate": "2026-12-31",
+  "department": "Comunidad Autónoma de Canarias",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar para la asignación de plazas de funcionarios de carrera en la Administración de Justicia de Canarias. La transparencia es alta en cuanto a la identificación de los adjudicatarios y las plazas, cumpliendo con los requisitos legales de publicidad. Sin embargo, el texto emplea terminología interna burocrática como el 'documento F1R' que, aunque comprensible para el personal de la administración, resulta opaco para el escrutinio ciudadano externo sobre los trámites administrativos exactos. Un punto crítico es el cese automático de funcionarios interinos, una consecuencia directa de la entrada de personal de carrera que, aunque legal, representa una pérdida de empleo para este colectivo.",
+    "resumen_ciudadano": "Esta resolución asigna los puestos de trabajo definitivos a 19 personas que han aprobado las oposiciones para el Cuerpo de Gestión Procesal y Administrativa en Canarias. El texto detalla quiénes son (con nombre y NIF parcial), a qué juzgado o servicio común han sido destinados y en qué localidad. Los seleccionados tienen un plazo de 20 días hábiles a partir del 11 de enero de 2027 para empezar a trabajar en sus nuevos destinos. También se explica que los interinos que ocupaban esas plazas serán despedidos en el momento en que los nuevos funcionarios tomen posesión. Se establece además que los nuevos funcionarios no podrán pedir un traslado voluntario hasta que pasen al menos dos años en sus nuevos puestos.",
+    "resumen_tweet": "Publicada la adjudicación de destinos para nuevos funcionarios de Gestión Procesal en Canarias. Los 19 seleccionados tomarán posesión a partir del 11 de enero de 2027. Los interinos en esas plazas cesarán automáticamente. #BOE #Transparencia #Canarias",
+    "banderas_rojas": [
+      "Se detalla la identidad de los adjudicatarios y el código específico del puesto de trabajo asignado.",
+      "Impacto laboral directo sobre terceros: los funcionarios interinos pierden su puesto el día de la toma de posesión del titular.",
+      "Restricción a la movilidad: se impone un periodo de permanencia obligatoria de dos años antes de poder concursar por otro destino."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Las 19 personas nombradas funcionarios de carrera (ej. Ana Isabel Rabinal Navarro, Elena García Sosa) que obtienen estabilidad laboral y destino fijo."
+      ],
+      "perdedores": [
+        "Funcionarios interinos que actualmente ocupan esas plazas, ya que son cesados automáticamente sin periodo de preaviso adicional al publicado en el BOE."
+      ]
+    },
+    "comunidad_autonoma": "Canarias",
+    "tipologia": "Resolución",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución y las obligaciones de los interesados están claramente definidos, citando las leyes de procedimiento administrativo y del poder judicial correspondientes.",
+        "quote": "deberán tomar posesión de su cargo ante el responsable de la oficina judicial de destino dentro del plazo de veinte días hábiles contados a partir del 11 de enero de 2027"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos concretos para la toma de posesión y se identifica a los responsables (Gerencias Territoriales y responsables de oficinas judiciales).",
+        "quote": "una vez diligenciada la toma de posesión, el responsable de la oficina judicial de destino remitirá dos ejemplares del documento F1R a la Gerencia Territorial correspondiente"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El anexo identifica individualmente a cada destinatario con nombre, NIF parcial, ID de puesto, denominación de la plaza y localidad."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifican claramente los recursos administrativos y judiciales que pueden interponerse, los órganos ante los que presentarlos y los plazos.",
+        "quote": "podrá interponerse recurso potestativo de reposición ante la Dirección General de Relaciones con la Administración de Justicia, en el plazo de un mes"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detalla la identidad de los adjudicatarios y el código específico del puesto de trabajo asignado.",
+        "quote": "Las personas funcionarias del Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia a las que se les otorga destino, deberán tomar posesión de su cargo"
+      },
+      {
+        "finding": "Impacto laboral directo sobre terceros: los funcionarios interinos pierden su puesto el día de la toma de posesión del titular.",
+        "quote": "Las personas funcionarias interinas que actualmente ocupen plazas que han sido adjudicadas a los aspirantes aprobados, cesarán el mismo día en que se produzca la toma de posesión del titular."
+      },
+      {
+        "finding": "Restricción a la movilidad: se impone un periodo de permanencia obligatoria de dos años antes de poder concursar por otro destino.",
+        "quote": "no podrán participar en concurso de traslados hasta que transcurran dos años desde la fecha de esta resolución."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
