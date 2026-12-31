@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-27481",
+  "title": "Orden PJC/1400/2026, de 16 de diciembre, por la que se nombra personal funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia, por el sistema general de acceso libre, a las personas que superaron el proceso selectivo convocado por Orden PJC/64/2024, de 25 de enero.",
+  "timestamp": "2026-12-31T06:01:56.041Z",
+  "publicationDate": "2026-12-30",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La disposición es un acto administrativo reglado de nombramiento de personal funcionario. Su estructura es estándar para procesos selectivos en la Administración de Justicia. La transparencia es alta respecto a la identidad de los seleccionados y sus puntuaciones, permitiendo la fiscalización de la prelación. Sin embargo, existe una dependencia excesiva de remisiones a órdenes previas (como la PJC/64/2024 o la PJC/1230/2026) para comprender la totalidad del proceso o los motivos de exclusión, lo que obliga al ciudadano a realizar una labor de rastreo documental. Se detecta una modificación puntual de una lista anterior para incluir a una persona específica, lo cual, aunque legal, subraya la importancia de la revisión continua de estos procesos.",
+    "resumen_ciudadano": "El Ministerio de la Presidencia, Justicia y Relaciones con las Cortes ha formalizado el nombramiento como funcionarios de carrera de los aspirantes que superaron las oposiciones para el Cuerpo de Tramitación Procesal y Administrativa (acceso libre). El documento incluye las listas de personas aprobadas por ámbitos territoriales (Andalucía, Aragón, Asturias, Canarias, etc.), indicando su número de orden, una parte de su DNI y la nota final obtenida. También se establecen los mecanismos para que quienes no estén de acuerdo puedan reclamar mediante recursos administrativos o ante la Audiencia Nacional.",
+    "resumen_tweet": "Publicado el nombramiento de nuevos funcionarios del Cuerpo de Tramitación Procesal de Justicia. Incluye listados por CCAA, notas y plazos de recurso. Transparencia en las puntuaciones pero alta dependencia de BOEs anteriores. #BOE #Transparencia",
+    "banderas_rojas": [
+      "Se modifica una lista de aprobados previa para incluir a una aspirante en el ámbito de Galicia.",
+      "El documento no detalla los motivos de exclusión de ciertos aspirantes, remitiendo a una base de la convocatoria original.",
+      "Se establece un límite estricto de aprobados vinculado al número de plazas inicialmente ofertadas por territorio."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aspirantes seleccionados que aparecen en el Anexo I (ej. Inés María Lendínez Torres con la nota más alta en Andalucía)",
+        "Almudena González Barroso (incluida mediante modificación)"
+      ],
+      "perdedores": [
+        "Aspirantes excluidos que figuran en el Anexo II por incumplimiento de requisitos",
+        "Aspirantes en relaciones complementarias que solo podrán acceder si quedan plazas vacantes"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la orden y las obligaciones de los nombrados son claros, definiendo el cuerpo administrativo y el sistema de acceso de forma explícita.",
+        "quote": "Nombrar personal funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia a las personas aspirantes que se relacionan en el anexo I"
+      },
+      {
+        "id": "implementation",
+        "points": 20,
+        "reason": "Se identifican los responsables y los procedimientos de recurso, aunque los plazos de toma de posesión dependen de normativas no citadas extensamente en este extracto."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La trazabilidad de los beneficiarios es completa, aportando nombres, DNI parciales, puntuaciones y posición en el escalafón por territorio.",
+        "quote": "con expresión del número de orden y ámbito territorial correspondiente, que por las puntuaciones obtenidas en la fase de oposición les corresponde para su integración en el Escalafón"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se publican los criterios de decisión (notas de la fase de oposición) y se permite la revisión judicial y administrativa de la resolución.",
+        "quote": "o bien recurso contencioso-administrativo, ante la Audiencia Nacional, en el plazo de dos meses, a partir asimismo, del día siguiente al de su publicación"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El documento no detalla los motivos de exclusión de ciertos aspirantes, remitiendo a una base de la convocatoria original.",
+        "quote": "a excepción de aquellas que figuran expresamente excluidas en el anexo II de la presente orden por incumplimiento de los requisitos establecidos en la base 8.3"
+      },
+      {
+        "finding": "Se establece un límite estricto de aprobados vinculado al número de plazas inicialmente ofertadas por territorio.",
+        "quote": "El número de personas que superen el proceso selectivo en cada ámbito territorial no podrá exceder del número de plazas convocadas en dicho ámbito."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
