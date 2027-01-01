@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2027-14",
+  "title": "Resolución de 22 de diciembre de 2026, de la Universidad de Murcia, por la que se nombra Catedrático de Universidad a don Josep María Ramón Muñoz.",
+  "timestamp": "2027-01-01T06:41:09.310Z",
+  "publicationDate": "2027-01-01",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución administrativa estándar de nombramiento de personal funcionario docente. Cumple con los requisitos legales de publicidad al identificar al interesado, la plaza específica mediante un código numérico y la base legal del nombramiento. Sin embargo, como es habitual en este tipo de disposiciones individuales, la transparencia se limita al resultado final del proceso selectivo, sin ofrecer detalles sobre la evaluación de méritos o la concurrencia de otros candidatos, remitiendo a una resolución de convocatoria previa. El texto es completo en cuanto a plazos de toma de posesión y recursos administrativos.",
+    "resumen_ciudadano": "La Universidad de Murcia ha nombrado formalmente a Josep María Ramón Muñoz como Catedrático de Universidad en el área de Historia e Instituciones Económicas. Este nombramiento es el resultado de un concurso de acceso convocado en septiembre de 2026. El nuevo catedrático dispone de un plazo de 20 días hábiles para tomar posesión de su plaza, contados a partir del día siguiente a la publicación de este anuncio. El documento también informa a los ciudadanos sobre cómo y dónde pueden recurrir esta decisión si consideran que no es conforme a derecho.",
+    "resumen_tweet": "La Universidad de Murcia nombra a Josep María Ramón Muñoz como Catedrático de Historia e Instituciones Económicas (Plaza 110815). Plazo de 20 días para la toma de posesión. #BOE #Transparencia #Universidad #Murcia",
+    "banderas_rojas": [
+      "Se identifica con precisión el código de la plaza adjudicada, lo que facilita el seguimiento administrativo y presupuestario del puesto.",
+      "Se establecen con claridad los mecanismos de impugnación, indicando ante quién y en qué plazos se debe presentar el recurso."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Josep María Ramón Muñoz (obtiene la condición de Catedrático de Universidad)",
+        "Universidad de Murcia (cubre una plaza de profesorado especializado)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, aunque en procesos de concurso-oposición, otros candidatos no seleccionados quedan excluidos de la plaza."
+      ]
+    },
+    "comunidad_autonoma": "Región de Murcia",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: el nombramiento de un catedrático específico para una plaza determinada bajo una base legal clara."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define el responsable del acto (el Rector), el plazo para su ejecución y el momento de entrada en vigor de los efectos del nombramiento.",
+        "quote": "que deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Identifica al destinatario por nombre completo y vincula el nombramiento a un código de plaza presupuestaria específica."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Detalla las vías de recurso administrativo y judicial, así como el origen del proceso en una convocatoria previa publicada oficialmente.",
+        "quote": "conforme dispone la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión el código de la plaza adjudicada, lo que facilita el seguimiento administrativo y presupuestario del puesto.",
+        "quote": "Catedrático de Universidad en el área/especialidad de conocimiento «Historia e Instituciones Económicas», adscrita al Departamento de Economía Aplicada de la Universidad de Murcia, código de la plaza: 110815"
+      },
+      {
+        "finding": "Se establecen con claridad los mecanismos de impugnación, indicando ante quién y en qué plazos se debe presentar el recurso.",
+        "quote": "podrá interponerse recurso de reposición ante el Rector, en el plazo de un mes desde el día siguiente a su publicación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
