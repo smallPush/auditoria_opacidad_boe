@@ -1,0 +1,71 @@
+{
+  "boe_id": "BOE-A-2027-6",
+  "title": "Resolución de 23 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 13 de noviembre de 2026.",
+  "timestamp": "2027-01-01T19:45:24.541Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Agricultura, Pesca y Alimentación",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "La resolución adjudica dos puestos de alta responsabilidad mediante el sistema de 'libre designación', un procedimiento legal que permite la discrecionalidad en la elección de los candidatos. Aunque el documento cumple con los requisitos formales de identificación de los adjudicatarios y los plazos de toma de posesión, carece de cualquier mención a la motivación o criterios específicos que llevaron a la selección de estas personas frente a otros candidatos. Este es un punto ciego recurrente en la transparencia administrativa: se publica el resultado, pero no el 'porqué' de la idoneidad, lo que dificulta el escrutinio público sobre posibles favoritismos o méritos técnicos comparativos.",
+    "resumen_ciudadano": "El Ministerio de Agricultura ha nombrado oficialmente a dos funcionarias para cargos de nivel directivo. Silvia Isabel Crespo Vergara ocupará el puesto de Vocal Asesora en el Gabinete del Ministro (Nivel 30), y Ana Judith Martín de la Fuente será Coordinadora de Área en la Dirección General de Producciones y Mercados Agrarios (Nivel 29). El documento establece que deberán tomar posesión de sus cargos en un plazo de tres días si no cambian de residencia, o un mes si el traslado lo requiere.",
+    "resumen_tweet": "El Ministerio de Agricultura resuelve convocatoria de libre designación: nombradas una Vocal Asesora (Nivel 30) y una Coordinadora de Área (Nivel 29). Plazos de toma de posesión definidos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se adjudican puestos de nivel máximo (30 y 29) a personal del Cuerpo Nacional Veterinario.",
+      "Se especifican con precisión los plazos administrativos para la incorporación a los nuevos puestos.",
+      "El sistema de selección es discrecional, sin explicitar los méritos valorados en la resolución final."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Silvia Isabel Crespo Vergara",
+        "Ana Judith Martín de la Fuente"
+      ],
+      "perdedores": [
+        "Otros candidatos del Cuerpo Nacional Veterinario que no obtuvieron la plaza"
+      ]
+    },
+    "comunidad_autonoma": "Madrid",
+    "tipologia": "Nombramientos y ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto identifica claramente qué se resuelve, quién firma y cuáles son los puestos afectados con sus códigos de identificación.",
+        "quote": "Este Ministerio acuerda hacer pública la resolución total de la convocatoria de libre designación"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen con claridad los plazos de cese y toma de posesión, así como el día inicial para el cómputo de los mismos.",
+        "quote": "Dicho plazo empezará a contarse a partir del día siguiente al del cese, que deberá efectuarse dentro de los tres días hábiles"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Se identifica nominalmente a las beneficiarias y sus niveles retributivos de referencia, aunque no el coste salarial total."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se informan los recursos legales disponibles, pero no hay rastro de la justificación de la idoneidad de los elegidos, común en libre designación.",
+        "quote": "Contra la presente resolución, se podrá interponer con carácter potestativo, recurso de reposición"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se especifican con precisión los plazos administrativos para la incorporación a los nuevos puestos.",
+        "quote": "El plazo máximo para la toma de posesión en el nuevo puesto de trabajo será de tres días hábiles si no implica cambio de residencia"
+      },
+      {
+        "finding": "El sistema de selección es discrecional, sin explicitar los méritos valorados en la resolución final.",
+        "quote": "resolución total de la convocatoria de libre designación anunciada por Resolución de 13 de noviembre de 2026"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
