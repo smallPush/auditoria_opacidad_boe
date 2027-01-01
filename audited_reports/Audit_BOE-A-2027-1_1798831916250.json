@@ -1,0 +1,79 @@
+{
+  "boe_id": "BOE-A-2027-1",
+  "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos.",
+  "timestamp": "2027-01-01T19:31:56.250Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución cumple con una función meramente administrativa de carácter formalizador: dar oficialidad a títulos que ya han superado los procesos de verificación y autorización autonómica. El texto es transparente en cuanto a los efectos de dicha oficialidad y el procedimiento registral (RUCT). No obstante, para un ciudadano común, la información sobre el contenido real de los estudios no está presente, ya que el BOE remite a publicaciones futuras por parte de los rectores de cada universidad. La trazabilidad es alta respecto a qué universidades y qué títulos se ven afectados, pero el documento es opaco respecto a los informes de evaluación que permitieron llegar a esta decisión final, los cuales residen en el Consejo de Universidades.",
+    "resumen_ciudadano": "El Gobierno ha otorgado validez oficial a varios títulos de Grado universitario en diferentes centros de España. Esto significa que estos estudios ahora tienen plena validez académica y profesional en todo el territorio nacional y serán inscritos en el registro oficial de títulos (RUCT). Los nuevos grados incluyen Física, Ingeniería Biomédica, Pedagogía, Diseño Multimedia y una titulación conjunta en Tecnologías Agroalimentarias. A partir de ahora, los rectores de las universidades implicadas deben publicar los planes de estudio detallados en sus respectivos boletines oficiales.",
+    "resumen_tweet": "El Gobierno hace oficiales nuevos grados en Física, Ingeniería Biomédica y Diseño en diversas universidades españolas. Los títulos ya son válidos en todo el país y se inscriben en el registro oficial RUCT. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se formaliza la oficialidad de grados en cuatro universidades distintas, incluyendo una titulación conjunta entre dos centros catalanes.",
+      "Los títulos inscritos obtienen automáticamente la consideración de títulos acreditados.",
+      "El documento obliga a los Rectores a publicar el plan de estudios detallado fuera de esta resolución."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Estudiantes matriculados (obtienen un título con validez nacional y efectos profesionales)",
+        "Universidad Europea de Canarias",
+        "Universidad Internacional de La Rioja",
+        "Universidad Tecnológica de las Islas Canarias",
+        "Universidad de Barcelona y Universidad Politécnica de Catalunya"
+      ],
+      "perdedores": [
+        "No se identifican perjudicados directos, ya que es un acto de reconocimiento de derechos académicos previos."
+      ]
+    },
+    "comunidad_autonoma": "Multiautonómico (Canarias, La Rioja, Cataluña)",
+    "tipologia": "Educación Superior",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: declarar la oficialidad e inscripción de títulos específicos, con un lenguaje administrativo estándar y claro.",
+        "quote": "establece el carácter oficial de determinados títulos de Grado y su inscripción en el Registro de Universidades, Centros y Títulos."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se definen claramente los pasos siguientes (inscripción en RUCT, publicación del plan de estudios por el Rector y expedición del título).",
+        "quote": "Los títulos serán expedidos en nombre del Rey por la Rectora o el Rector de la universidad correspondiente"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifican perfectamente los destinatarios (universidades) y el objeto (títulos específicos con su código de registro). No aplica presupuesto público directo.",
+        "quote": "Graduado o Graduada en Tecnologías y Dirección de Empresas Agroalimentarias por la Universidad de Barcelona y la Universidad Politécnica de Catalunya."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece la obligación de someterse a renovación de la acreditación, aunque no se especifican plazos temporales concretos en este texto, remitiendo a otra norma.",
+        "quote": "a fin de mantener su acreditación, deberán someterse al procedimiento de renovación de la misma previsto en el Real Decreto 822/2021"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se formaliza la oficialidad de grados en cuatro universidades distintas, incluyendo una titulación conjunta entre dos centros catalanes.",
+        "quote": "se declara el carácter oficial de los títulos de Grado que se relacionan en el anexo del acuerdo."
+      },
+      {
+        "finding": "Los títulos inscritos obtienen automáticamente la consideración de títulos acreditados.",
+        "quote": "Dicha inscripción llevará aparejada la consideración inicial de título acreditado a los efectos legal y reglamentariamente establecidos."
+      },
+      {
+        "finding": "El documento obliga a los Rectores a publicar el plan de estudios detallado fuera de esta resolución.",
+        "quote": "el Rector o la Rectora de la respectiva universidad ordenará la publicación de los planes de estudios conducentes a la obtención de los títulos"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
