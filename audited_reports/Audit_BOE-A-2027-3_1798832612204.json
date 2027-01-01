@@ -1,0 +1,74 @@
+{
+  "boe_id": "BOE-A-2027-3",
+  "title": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Doctor o Doctora y su inscripción en el Registro de Universidades, Centros y Títulos.",
+  "timestamp": "2027-01-01T19:43:32.204Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "El documento es un acto administrativo reglado que formaliza la oficialidad de programas de doctorado tras haber superado procesos de verificación externa. La estructura es altamente transparente al detallar los códigos identificadores de cada título, lo que permite su consulta directa en el Registro de Universidades, Centros y Títulos (RUCT). Se observa un trato diferenciado para las universidades de la Iglesia Católica en cuanto a los requisitos de autorización autonómica, basado en acuerdos internacionales previos. La disposición no asigna recursos económicos, sino que otorga estatus jurídico a estudios académicos, permitiendo la validez de los títulos resultantes.",
+    "resumen_ciudadano": "El Gobierno ha oficializado nuevos programas de doctorado en cuatro universidades: CUNEF Universidad, Universidad a Distancia de Madrid (UDIMA), Universidad Complutense de Madrid y Universidad Pontificia Comillas. Esto garantiza que los títulos obtenidos en estos programas sean plenamente válidos en toda España, tengan efectos administrativos (como acceso a empleos públicos) y queden registrados oficialmente. Los títulos serán expedidos por el Rector o Rectora de cada centro en nombre del Rey. Para mantener esta oficialidad en el futuro, los programas deberán pasar por procesos periódicos de revisión de calidad.",
+    "resumen_tweet": "El Gobierno declara oficiales nuevos doctorados en CUNEF, UDIMA, Complutense y Comillas. Los títulos se inscriben en el RUCT y tendrán plena validez académica y administrativa en España. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Identificación precisa de cada programa de doctorado mediante su código numérico oficial.",
+      "Tratamiento especial para universidades de la Iglesia Católica respecto a la autorización de las Comunidades Autónomas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "CUNEF Universidad",
+        "Universidad a Distancia de Madrid",
+        "Universidad Complutense de Madrid",
+        "Universidad Pontificia Comillas",
+        "Estudiantes de estos programas que obtendrán un título oficial"
+      ],
+      "perdedores": [
+        "Ninguno (es una resolución de reconocimiento de derechos académicos)"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Educación y Títulos Universitarios",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objetivo es explícito: declarar la oficialidad de títulos específicos detallados en el anexo.",
+        "quote": "se declara el carácter oficial de los títulos de Doctor o Doctora obtenidos tras la superación de los programas de doctorado que se relacionan en el anexo del acuerdo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define quién emite el título, bajo qué normativa y la obligatoriedad de inscripción registral.",
+        "quote": "Los títulos serán expedidos en nombre del Rey por la Rectora o el Rector de la universidad correspondiente, de acuerdo con lo establecido en la normativa vigente"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Se identifican unívocamente los programas de doctorado beneficiados mediante su código y nombre.",
+        "quote": "5601588 Programa de Doctorado en Matemática Computacional y Ciencia de Datos."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se establece la obligación de renovar la acreditación según el RD 822/2021 para mantener la oficialidad.",
+        "quote": "a fin de mantener su acreditación, deberán someterse al procedimiento de renovación de la misma previsto en el Real Decreto 822/2021, de 28 de septiembre."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación precisa de cada programa de doctorado mediante su código numérico oficial.",
+        "quote": "5601650 Programa de Doctorado en Economía y Finanzas."
+      },
+      {
+        "finding": "Tratamiento especial para universidades de la Iglesia Católica respecto a la autorización de las Comunidades Autónomas.",
+        "quote": "salvo en los casos de los correspondientes a las universidades de la Iglesia Católica, que no la precisan, autorización para su implantación de la correspondiente comunidad autónoma."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
