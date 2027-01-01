@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2027-18",
+  "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Alcalá, por la que se nombra Profesor Titular de Universidad a don Óscar Mauricio Bautista Aguilera.",
+  "timestamp": "2027-01-01T19:55:08.864Z",
+  "publicationDate": "2027-01-01",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es una resolución de nombramiento de personal funcionario docente e investigador. Cumple con los estándares de transparencia para actos administrativos individuales, identificando claramente al beneficiario (con la debida protección de datos del NIF), la plaza obtenida mediante código específico y los plazos de incorporación. La trazabilidad se asegura mediante la referencia a la convocatoria previa de julio de 2026. No presenta problemas de opacidad significativos en cuanto a la resolución en sí, aunque el detalle de los méritos evaluados pertenece a las actas de la comisión evaluadora no publicadas en este extracto.",
+    "resumen_ciudadano": "La Universidad de Alcalá ha nombrado oficialmente a Óscar Mauricio Bautista Aguilera como Profesor Titular de Universidad en el área de Química Orgánica. Este nombramiento es el resultado de un concurso-oposición convocado en julio de 2026. El nuevo profesor tiene un plazo de veinte días hábiles para tomar posesión de su cargo y comenzar sus funciones en el Departamento de Química Orgánica y Química Inorgánica. Contra esta decisión, cualquier persona interesada con legitimidad podría presentar recursos administrativos o judiciales.",
+    "resumen_tweet": "La Universidad de Alcalá nombra a Óscar Mauricio Bautista Aguilera como Profesor Titular de Química Orgánica tras superar el proceso selectivo. El nombrado tiene 20 días para tomar posesión. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se identifica con precisión la plaza objeto del nombramiento mediante un código administrativo único.",
+      "El texto establece un plazo imperativo y claro para la efectividad del nombramiento.",
+      "Se especifican todas las vías de recurso posibles, tanto la potestativa como la judicial."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Óscar Mauricio Bautista Aguilera (obtiene la plaza en propiedad)",
+        "Universidad de Alcalá (cubre una vacante estructural en el departamento)"
+      ],
+      "perdedores": [
+        "Otros candidatos del proceso selectivo (al adjudicarse la plaza de forma definitiva)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: el nombramiento de una persona concreta para un puesto académico específico, sin ambigüedades en el lenguaje.",
+        "quote": "Nombrar a don Óscar Mauricio Bautista Aguilera, NIF ***5952**, Profesor Titular de Universidad del área de «Química Orgánica»"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el procedimiento inmediato (toma de posesión) y el plazo exacto de 20 días para llevarlo a cabo.",
+        "quote": "El interesado deberá tomar posesión en el plazo máximo de veinte días a contar desde el día siguiente al de la publicación"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está plenamente identificado y se referencia la normativa legal habilitante (LOSU 2/2023).",
+        "quote": "en uso de las atribuciones conferidas por el artículo 69 y 71 y en la DT 11.ª de la Ley Orgánica 2/2023 de 22 de marzo del Sistema Universitario"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El documento especifica los mecanismos de revisión, plazos de recurso y el órgano ante el cual deben presentarse.",
+        "quote": "la presente resolución podrá ser recurrida, potestativamente, en reposición ante el mismo órgano que la ha dictado, en el plazo de un mes"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se identifica con precisión la plaza objeto del nombramiento mediante un código administrativo único.",
+        "quote": "plaza de Profesor/a Titular de Universidad Código: Z070/DQO225 del área de «Química Orgánica»"
+      },
+      {
+        "finding": "El texto establece un plazo imperativo y claro para la efectividad del nombramiento.",
+        "quote": "El interesado deberá tomar posesión en el plazo máximo de veinte días a contar desde el día siguiente al de la publicación"
+      },
+      {
+        "finding": "Se especifican todas las vías de recurso posibles, tanto la potestativa como la judicial.",
+        "quote": "podrá recurrirse en vía contencioso-administrativa en el plazo de dos meses, a contar desde el día siguiente al de notificación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
