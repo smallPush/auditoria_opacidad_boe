@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2027-4",
+  "title": "Acuerdo de 19 de mayo de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria del Magistrado don Luis Miguel Rodríguez Fernández.",
+  "timestamp": "2027-01-01T06:33:45.513Z",
+  "publicationDate": "2027-01-01",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un acto administrativo estándar de gestión de personal dentro del Consejo General del Poder Judicial. Se trata de una resolución de jubilación voluntaria, un procedimiento reglado que no presenta anomalías ni falta de transparencia en su redacción. La información es precisa respecto al sujeto, el cargo, la fecha de efectos y la base legal que lo sustenta. No se detectan discrecionalidades políticas, sino la aplicación de la Ley Orgánica del Poder Judicial y la Ley de Clases Pasivas del Estado.",
+    "resumen_ciudadano": "Se comunica oficialmente la jubilación por voluntad propia de Luis Miguel Rodríguez Fernández, quien ejercía como Magistrado en la Sección de Menores del Tribunal de Instancia de Logroño. Esta jubilación es efectiva desde el 1 de enero de 2027, reconociéndole el derecho a la pensión que legalmente le corresponda tras su carrera profesional.",
+    "resumen_tweet": "El BOE oficializa la jubilación voluntaria del magistrado Luis Miguel Rodríguez Fernández (Logroño), efectiva desde el 1 de enero de 2027. Procedimiento administrativo estándar. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Identificación clara del beneficiario y su puesto de trabajo previo a la jubilación.",
+      "Especificación de la fecha exacta en la que la jubilación comienza a tener efectos legales."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Luis Miguel Rodríguez Fernández (accede a la jubilación voluntaria con sus derechos pasivos garantizados)"
+      ],
+      "perdedores": [
+        "No aplica (se trata de un procedimiento de jubilación estándar y voluntario)"
+      ]
+    },
+    "comunidad_autonoma": "La Rioja",
+    "tipologia": "Personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del acuerdo es explícito y no deja lugar a dudas sobre la acción administrativa que se realiza.",
+        "quote": "Vengo en declarar la jubilación voluntaria de don Luis Miguel Rodríguez Fernández"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente la fecha de efectos y la autoridad responsable de la firma del acuerdo.",
+        "quote": "con efectos de 1 de enero de 2027 y con los derechos pasivos que le correspondan por esta causa."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no se especifica la cuantía de la pensión, se remite a la normativa de Clases Pasivas que regula estos importes, identificando al destinatario único.",
+        "quote": "artículo 28.2 a) y 3 e) del Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el Texto Refundido de la Ley de Clases Pasivas"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El acto es recurrible y se basa en leyes orgánicas y decretos legislativos citados en el texto, permitiendo el control de legalidad.",
+        "quote": "De conformidad con lo establecido en los artículos 131.3 y 386.2 de la Ley Orgánica del Poder Judicial"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara del beneficiario y su puesto de trabajo previo a la jubilación.",
+        "quote": "don Luis Miguel Rodríguez Fernández, Magistrado con destino en la Sección de Menores del Tribunal de Instancia de Logroño. Plaza n.º 1"
+      },
+      {
+        "finding": "Especificación de la fecha exacta en la que la jubilación comienza a tener efectos legales.",
+        "quote": "con efectos de 1 de enero de 2027 y con los derechos pasivos que le correspondan por esta causa."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
