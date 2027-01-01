@@ -1,0 +1,75 @@
+{
+  "boe_id": "BOE-A-2027-5",
+  "title": "Acuerdo de 8 de septiembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se declara la jubilación voluntaria anticipada de la Magistrada doña Cristina Fernández Gil.",
+  "timestamp": "2027-01-01T06:37:30.306Z",
+  "publicationDate": "2027-01-01",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento es un acto administrativo estándar de gestión de personal dentro de la carrera judicial. Se caracteriza por su brevedad y cumplimiento de los requisitos legales básicos, identificando claramente al sujeto afectado y la base jurídica. Sin embargo, desde una perspectiva de transparencia proactiva, no se informa sobre el impacto económico (cuantía de la pensión de Clases Pasivas) ni sobre el procedimiento de provisión de la vacante que deja en el Tribunal de Instancia de Madrid. Es un documento meramente declarativo de una situación individual.",
+    "resumen_ciudadano": "Se oficializa la jubilación voluntaria y anticipada de la magistrada Cristina Fernández Gil, destinada en la Sección Civil del Tribunal de Instancia de Madrid. Esta jubilación será efectiva a partir del 1 de enero de 2027, momento en el que empezará a percibir la pensión que le corresponda legalmente por sus años de servicio.",
+    "resumen_tweet": "El CGPJ declara la jubilación voluntaria anticipada de la magistrada Cristina Fernández Gil (Madrid) con efectos desde enero de 2027. Se reconoce su derecho a la pensión correspondiente. #BOE #Transparencia #Justicia",
+    "banderas_rojas": [
+      "Identificación clara de la persona beneficiaria y su puesto de trabajo actual.",
+      "Establecimiento de una fecha concreta para el inicio de la situación de jubilación.",
+      "Cita expresa de la normativa de clases pasivas y la Ley Orgánica del Poder Judicial como fundamento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Cristina Fernández Gil (accede a la jubilación voluntaria según su derecho)"
+      ],
+      "perdedores": [
+        "Administración de Justicia (pierde un efectivo en la Sección Civil de Madrid)"
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Personal",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la disposición es inequívoco: declarar la jubilación de una persona específica.",
+        "quote": "Vengo en declarar la jubilación voluntaria anticipada de doña Cristina Fernández Gil"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión la fecha de efectos y el órgano responsable del acuerdo.",
+        "quote": "por acuerdo de la Comisión Permanente del Consejo General del Poder Judicial de 8 de septiembre de 2026"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Aunque se reconoce el derecho a percibir haberes pasivos, no se detalla la cuantía ni el recurso presupuestario específico.",
+        "quote": "con los derechos pasivos que le correspondan por esta causa"
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se fundamenta en leyes orgánicas y decretos legislativos, permitiendo la trazabilidad legal del acto, aunque no detalla recursos posibles.",
+        "quote": "De conformidad con lo establecido en los artículos 131.3 y 386.2 de la Ley Orgánica del Poder Judicial"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Identificación clara de la persona beneficiaria y su puesto de trabajo actual.",
+        "quote": "jubilación voluntaria anticipada de doña Cristina Fernández Gil, Magistrada con destino en la Sección Civil del Tribunal de Instancia de Madrid"
+      },
+      {
+        "finding": "Establecimiento de una fecha concreta para el inicio de la situación de jubilación.",
+        "quote": "con efectos de 1 de enero de 2027"
+      },
+      {
+        "finding": "Cita expresa de la normativa de clases pasivas y la Ley Orgánica del Poder Judicial como fundamento.",
+        "quote": "artículo 28.2 a) y 3 e) del Real Decreto Legislativo 670/1987, de 30 de abril"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
