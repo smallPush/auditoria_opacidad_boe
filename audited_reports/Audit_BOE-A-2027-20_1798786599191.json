@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2027-20",
+  "title": "Resolución de 23 de diciembre de 2026, de la Universidad de Granada, por la que se nombran Catedráticas de Universidad.",
+  "timestamp": "2027-01-01T06:56:39.191Z",
+  "publicationDate": "2027-01-01",
+  "department": "Universidades",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolución de la Universidad de Granada sigue el procedimiento administrativo estándar para el nombramiento de personal funcionario de carrera en el ámbito universitario. Desde una perspectiva de transparencia, el documento cumple con los requisitos básicos al identificar claramente a las beneficiarias, el área de conocimiento y el fundamento legal (Ley Orgánica 2/2023). Sin embargo, como es habitual en este tipo de publicaciones de nombramientos, no se ofrece información sobre el proceso de evaluación previo ni las puntuaciones obtenidas por las candidatas, remitiendo simplemente a una resolución de convocatoria anterior. Esto obliga al ciudadano a realizar una búsqueda retrospectiva para entender los méritos evaluados. La trazabilidad económica es inexistente en este documento, ya que no se especifica la partida presupuestaria ni la cuantía salarial, aunque estas se rigen por las tablas retributivas generales del funcionariado.",
+    "resumen_ciudadano": "La Universidad de Granada ha nombrado oficialmente a dos nuevas catedráticas: María Jesús Funes Molina (especialista en Psicología Básica) y María Isabel Viedma del Jesús (especialista en Comercialización e Investigación de Mercados). Estos nombramientos son el resultado final de un concurso de acceso convocado en julio de 2026. Para que el cargo sea efectivo, ambas deben tomar posesión de sus plazas en un plazo de veinte días hábiles desde la publicación de este aviso.",
+    "resumen_tweet": "La Universidad de Granada nombra a dos nuevas catedráticas en Psicología y Marketing tras superar el proceso selectivo. Tienen 20 días para tomar posesión de sus plazas. #BOE #Transparencia #Universidad",
+    "banderas_rojas": [
+      "Se establecen plazos específicos y obligatorios para la efectividad del nombramiento.",
+      "El nombramiento se basa en la propuesta de comisiones evaluadoras externas al Rectorado.",
+      "Identificación completa de las destinatarias y su adscripción departamental."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "María Jesús Funes Molina",
+        "María Isabel Viedma del Jesús",
+        "Universidad de Granada (por la consolidación de su cuerpo docente)"
+      ],
+      "perdedores": [
+        "Otros candidatos que hubieran concurrido al concurso de acceso de julio de 2026 y no resultaron seleccionados"
+      ]
+    },
+    "comunidad_autonoma": "Andalucía",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: el nombramiento de catedráticas tras un concurso de acceso, utilizando un lenguaje administrativo claro y directo.",
+        "quote": "ha resuelto aprobar los expedientes del referido concurso y, en su virtud, nombrar Catedráticas de Universidad al profesorado relacionado en el anexo adjunto."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define con precisión quién firma el acto (el Rector), el plazo de ejecución (20 días hábiles) y la condición de inicio (día siguiente a la publicación).",
+        "quote": "Estos nombramientos surtirán plenos efectos a partir de la correspondiente toma de posesión por las interesadas, que deberá efectuarse en el plazo máximo de veinte días hábiles"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los destinatarios están perfectamente identificados con nombre, área y departamento. Aunque no figuran importes económicos, estos no corresponden obligatoriamente a una resolución de nombramiento según la metodología."
+      },
+      {
+        "id": "accountability",
+        "points": 20,
+        "reason": "Se cita la base legal y el origen del proceso, pero no se indica ante qué órgano o en qué plazos se puede interponer un recurso administrativo contra esta resolución.",
+        "quote": "en uso de las atribuciones conferidas por el artículo 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se establecen plazos específicos y obligatorios para la efectividad del nombramiento.",
+        "quote": "deberá efectuarse en el plazo máximo de veinte días hábiles, a contar desde el día siguiente a la publicación de la presente resolución"
+      },
+      {
+        "finding": "El nombramiento se basa en la propuesta de comisiones evaluadoras externas al Rectorado.",
+        "quote": "Vistas las propuestas formuladas por las Comisiones nombradas para juzgar el concurso de acceso, convocado por Resolución de esta Universidad de 22 de julio de 2026"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
