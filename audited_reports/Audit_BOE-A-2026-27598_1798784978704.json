@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2026-27598",
+  "title": "Orden PJC/1413/2026, de 29 de diciembre, por la que se determina la aplicación del Real Decreto 1617/2007, de 7 de diciembre, por el que se establecen medidas para la mejora de la protección de los puertos y del transporte marítimo, al puerto de Ceuta respecto de las instalaciones que presten servicio a buques de pasaje de clase B dedicados al tráfico nacional.",
+  "timestamp": "2027-01-01T06:29:38.704Z",
+  "publicationDate": "2026-12-31",
+  "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "report": {
+    "nivel_transparencia": 75,
+    "analisis_critico": "La orden extiende medidas de seguridad portuaria al puerto de Ceuta para buques de pasaje clase B (trayectos nacionales cortos). Aunque el texto es jurídicamente coherente y cita las habilitaciones necesarias, presenta un déficit de transparencia estructural: la decisión se basa en un 'análisis de riesgos para la protección marítima elaborado por el Ministerio del Interior' que no es público ni se resume en sus puntos clave. Esto impide a la ciudadanía o a las empresas afectadas verificar la proporcionalidad de la carga administrativa impuesta. La norma se apoya en una disposición transitoria de un Real Decreto de 2025 para dar continuidad a un régimen que, técnicamente, iba a expirar para estos buques, convirtiendo la excepción en regla para el caso de Ceuta sin detallar el coste económico de estas medidas de protección.",
+    "resumen_ciudadano": "Esta norma establece que el puerto de Ceuta debe seguir cumpliendo con medidas estrictas de seguridad (como planes de protección y evaluaciones de riesgos) para los barcos de pasajeros que realizan rutas nacionales cortas (clase B), como los que cruzan el Estrecho. Originalmente, una ley reciente iba a eximir a estos barcos de tales controles, pero el Gobierno ha decidido que, en el caso específico de Ceuta, el riesgo de 'actos ilícitos' (como terrorismo o sabotaje) justifica mantener la vigilancia. La Autoridad Portuaria de Ceuta será la encargada de actualizar los planes de seguridad para asegurar que estos barcos y sus pasajeros estén protegidos.",
+    "resumen_tweet": "El Gobierno mantiene medidas de seguridad reforzada en el Puerto de Ceuta para ferris de pasajeros tras un análisis de riesgos de Interior no publicado. Se busca proteger el tráfico marítimo frente a actos ilícitos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "La decisión se basa en un informe de seguridad interno y no accesible al público.",
+      "Se otorga validez automática a planes de seguridad antiguos para evitar vacíos legales.",
+      "La norma surge para evitar que Ceuta pierda protección tras un cambio legal general ocurrido en 2025."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Usuarios del transporte marítimo en Ceuta (mayor seguridad teórica)",
+        "Ministerio del Interior (mantiene control sobre la zona estratégica)"
+      ],
+      "perdedores": [
+        "Autoridad Portuaria de Ceuta (mayor carga administrativa y de supervisión)",
+        "Navieras de buques clase B (deben seguir cumpliendo requisitos de protección que en otros puertos podrían haberse relajado)"
+      ]
+    },
+    "comunidad_autonoma": "Ceuta",
+    "tipologia": "Seguridad Portuaria",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El objeto y el alcance están definidos con total precisión, identificando el puerto afectado y el tipo de buques."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica claramente a la autoridad responsable (Autoridad Portuaria de Ceuta) y el marco procedimental de inspección.",
+        "quote": "La Autoridad Portuaria de Ceuta, como autoridad de protección portuaria, asegurará que las evaluaciones y los planes de protección contemplen los tráficos"
+      },
+      {
+        "id": "resources",
+        "points": 15,
+        "reason": "Se identifica a los destinatarios, pero no hay ninguna mención a los recursos económicos o humanos necesarios para ejecutar las medidas de protección.",
+        "quote": "Esta orden se aplicará al puerto de Ceuta con relación a los tráficos nacionales realizados por buques de pasaje de clase B"
+      },
+      {
+        "id": "accountability",
+        "points": 10,
+        "reason": "Aunque cita el sistema de inspecciones, el criterio de decisión (el análisis de riesgos) es opaco y no se ofrece un mecanismo de revisión pública.",
+        "quote": "Esta decisión debe fundarse en un previo análisis de riesgos para la protección marítima, elaborado por el Ministerio del Interior"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se otorga validez automática a planes de seguridad antiguos para evitar vacíos legales.",
+        "quote": "Las evaluaciones, planes y declaraciones de cumplimiento válidos a la entrada en vigor de esta orden conservarán su eficacia"
+      },
+      {
+        "finding": "La norma surge para evitar que Ceuta pierda protección tras un cambio legal general ocurrido en 2025.",
+        "quote": "dando continuidad a dicha protección tras la finalización del régimen transitorio previsto en el Real Decreto 1188/2025"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
