@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2027-7",
+  "title": "Resolución de 22 de diciembre de 2026, de la Delegación del Gobierno en la Comunidad Autónoma de Cataluña, por la que se dispone el cese de don Pere Parramón Rubio como Subdelegado del Gobierno en Girona.",
+  "timestamp": "2027-01-02T05:53:06.075Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Política Territorial y Memoria Democrática",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "Se trata de una resolución administrativa estándar para el cese de un alto cargo de confianza (Subdelegado del Gobierno). El texto cumple con los requisitos legales mínimos al citar la normativa de competencia (Ley 40/2015 y RD 617/1997), pero adolece de la opacidad habitual en estos ceses: no se explican los motivos de la decisión (si es renuncia voluntaria, pérdida de confianza o reestructuración). Un detalle relevante es la falta de concordancia de género en el texto ('don Pere Parramón Rubio como Subdelegada'), lo que sugiere un error de copia de plantillas administrativas anteriores, afectando levemente al rigor formal.",
+    "resumen_ciudadano": "La Delegación del Gobierno en Cataluña ha formalizado el cese de Pere Parramón Rubio como Subdelegado del Gobierno en la provincia de Girona. Este movimiento será efectivo el 10 de enero de 2027. Es un trámite administrativo habitual para cargos de libre designación donde se agradecen los servicios prestados sin especificar los motivos de la salida del cargo.",
+    "resumen_tweet": "Publicado el cese de Pere Parramón Rubio como Subdelegado del Gobierno en Girona, efectivo a partir del 10 de enero de 2027. Trámite administrativo ordinario de relevo de cargos públicos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Incoherencia de género en el cargo mencionado ('don Pere' como 'Subdelegada').",
+      "Establecimiento de una fecha de efectos futura respecto a la firma del documento."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "No identificados (posible futuro sucesor en el cargo de Subdelegado)."
+      ],
+      "perdedores": [
+        "Pere Parramón Rubio (cesa en su cargo actual)."
+      ]
+    },
+    "comunidad_autonoma": "Cataluña",
+    "tipologia": "Nombramientos y Ceses",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la resolución es explícito (cese de un cargo) y el lenguaje es sencillo, a pesar del error de concordancia gramatical.",
+        "quote": "vengo a disponer el cese de don Pere Parramón Rubio como Subdelegada del Gobierno en la provincia de Girona"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifica claramente al responsable (Delegado del Gobierno), el sujeto afectado y la fecha exacta en la que el cese surtirá efecto.",
+        "quote": "con fecha de efectos de 10 de enero de 2027"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "El destinatario está perfectamente identificado con nombre y apellidos, cumpliendo el requisito de trazabilidad de la persona física afectada.",
+        "quote": "vengo a disponer el cese de don Pere Parramón Rubio"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se citan las leyes que otorgan la competencia, pero no existe una motivación o causa de cese, lo cual es legalmente posible en cargos de confianza pero limita la transparencia ciudadana.",
+        "quote": "En uso de las competencias que me confiere el artículo 73 y 74 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Incoherencia de género en el cargo mencionado ('don Pere' como 'Subdelegada').",
+        "quote": "vengo a disponer el cese de don Pere Parramón Rubio como Subdelegada del Gobierno en la provincia de Girona"
+      },
+      {
+        "finding": "Establecimiento de una fecha de efectos futura respecto a la firma del documento.",
+        "quote": "con fecha de efectos de 10 de enero de 2027, agradeciéndole los servicios prestados."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
