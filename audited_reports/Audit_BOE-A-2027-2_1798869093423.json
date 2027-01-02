@@ -1,0 +1,76 @@
+{
+  "boe_id": "BOE-A-2027-2",
+  "title": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados títulos de Máster y su inscripción en el Registro de Universidades, Centros y Títulos.",
+  "timestamp": "2027-01-02T05:51:33.423Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento cumple una función puramente administrativa y técnica: otorgar validez jurídica a títulos académicos específicos. Desde el punto de vista de la transparencia, es ejemplar en cuanto a la identificación unívoca de los objetos que regula (mediante códigos numéricos y denominaciones precisas). Sin embargo, como es habitual en estas resoluciones, el ciudadano no tiene acceso directo a través de este texto a las memorias de verificación o a los informes técnicos que justifican por qué estos títulos han sido aprobados, remitiendo simplemente a un cumplimiento normativo previo. No se detectan riesgos de opacidad significativos, salvo el procedimiento especial para universidades de la Iglesia Católica, que aunque legalmente amparado, crea una vía paralela de validación que se menciona pero no se detalla en profundidad en este extracto.",
+    "resumen_ciudadano": "Esta resolución oficializa varios títulos de Máster universitario en diversas instituciones (como la UNIR, la Universidad Tecnológica de las Islas Canarias o la Politécnica de Valencia, incluyendo másteres internacionales). El reconocimiento implica que estos títulos son válidos en todo el territorio español, tienen efectos académicos y, en ciertos casos, permiten el acceso a profesiones reguladas. Los rectores de las universidades implicadas tienen ahora la obligación de publicar los planes de estudio detallados en el BOE y en sus respectivos boletines autonómicos, y los títulos deberán renovar su acreditación periódicamente para mantener su validez.",
+    "resumen_tweet": "El #BOE oficializa nuevos títulos de Máster en universidades españolas e internacionales. Los títulos se inscriben en el RUCT, garantizando su validez oficial y habilitación profesional. #Transparencia #Educación #Posgrado",
+    "banderas_rojas": [
+      "Se incluyen títulos internacionales conjuntos, como másteres Erasmus Mundus con universidades de México, Francia, Italia y Portugal.",
+      "Las universidades de la Iglesia Católica mantienen un régimen especial de reconocimiento de estudios civiles previo a 1979.",
+      "La inscripción en el registro oficial (RUCT) otorga automáticamente una acreditación inicial al título."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Estudiantes de los másteres listados (obtienen seguridad jurídica y validez oficial de sus estudios)",
+        "Universidades mencionadas (pueden comercializar y expedir títulos con validez nacional)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, se trata de una resolución habilitante de derechos académicos."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Educación y Títulos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito de la norma (establecer el carácter oficial de títulos) y su alcance (los másteres listados en el anexo) son explícitos y no inducen a error.",
+        "quote": "se declara el carácter oficial de los títulos de Máster que se relacionan en el anexo del acuerdo."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se define claramente quién debe ejecutar el siguiente paso (los Rectores) y qué deben hacer (publicar planes de estudio y expedir títulos).",
+        "quote": "el Rector o la Rectora de la respectiva universidad ordenará la publicación de los planes de estudios conducentes a la obtención de los títulos"
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Aunque no hay recursos económicos directos, los destinatarios y el objeto de la resolución están perfectamente identificados con códigos de registro.",
+        "quote": "3501246 Máster Universitario en Criminalística Aplicada a la Prueba en el Proceso Penal."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se especifica que los títulos deben someterse a una revisión futura y renovación de la acreditación para mantener su vigencia oficial.",
+        "quote": "a fin de mantener su acreditación, deberán someterse al procedimiento de renovación de la misma previsto en el Real Decreto 822/2021"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se incluyen títulos internacionales conjuntos, como másteres Erasmus Mundus con universidades de México, Francia, Italia y Portugal.",
+        "quote": "Máster Universitario en Migraciones y Acción Humanitaria por la Universidad de Deusto y Universidad Iberoamericana de Ciudad de México."
+      },
+      {
+        "finding": "Las universidades de la Iglesia Católica mantienen un régimen especial de reconocimiento de estudios civiles previo a 1979.",
+        "quote": "mantienen sus procedimientos especiales en tanto en cuanto no opten por transformarse en universidades privadas."
+      },
+      {
+        "finding": "La inscripción en el registro oficial (RUCT) otorga automáticamente una acreditación inicial al título.",
+        "quote": "Dicha inscripción llevará aparejada la consideración inicial de título acreditado a los efectos legal y reglamentariamente establecidos."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
