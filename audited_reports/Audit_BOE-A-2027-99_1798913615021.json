@@ -1,0 +1,62 @@
+{
+  "boe_id": "BOE-A-2027-99",
+  "title": "Resolución de 21 de diciembre de 2026, de la Dirección de la Agencia Estatal de Investigación, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+  "timestamp": "2027-01-02T18:13:35.021Z",
+  "publicationDate": "2027-01-02",
+  "department": "Ministerio de Ciencia, Innovación y Universidades",
+  "report": {
+    "nivel_transparencia": 95,
+    "analisis_critico": "La resolucion analizada destaca por un nivel de detalle tecnico elevado en la definicion de los criterios de valoracion para el concurso de traslados. Si bien cumple con los estandares de transparencia administrativa al publicar las bases y baremos, existe una barrera de acceso tecnologica al imponer la tramitacion electronica como norma general, admitiendo el papel solo bajo justificacion de fallo tecnico. La complejidad del sistema de puntuacion (grados, meses trabajados con decimales precisos y cursos) asegura una seleccion objetiva pero requiere un esfuerzo considerable de verificacion por parte del aspirante. Es positivo que se incluya de forma transversal la formacion en igualdad de genero. Sin embargo, la falta de los anexos con las plazas concretas en este extracto impide una auditoria completa de los recursos humanos movilizados.",
+    "resumen_ciudadano": "Se convoca un concurso para que funcionarios de carrera puedan optar a plazas vacantes en la Agencia Estatal de Investigacion. El texto establece las reglas para participar, los plazos (15 dias habiles) y como se puntuaran los meritos (antigüedad, grado personal, cursos y conciliacion familiar). Se da prioridad absoluta a la solicitud por internet a traves del Portal Funciona. Pueden participar funcionarios en diversas situaciones administrativas, siempre que cumplan los requisitos de permanencia de dos años en su puesto actual.",
+    "resumen_tweet": "La Agencia Estatal de Investigacion convoca concurso de traslados para funcionarios. Se detalla un complejo sistema de meritos y se prioriza la tramitacion telematica. #BOE #Transparencia #Opacidad",
+    "banderas_rojas": [
+      "Obligatoriedad de tramitacion electronica con excepciones muy restrictivas para los solicitantes.",
+      "Exclusion de cursos universitarios o de doctorado del baremo de formacion, centrandose solo en formacion para el empleo publico.",
+      "Puntuacion especifica y obligatoria por formacion en igualdad de genero para todos los puestos.",
+      "Exigencia de una puntuacion minima de 10 puntos para poder obtener cualquier destino."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Funcionarios con amplia antigüedad y cursos de formacion especificos de la Administracion",
+        "Funcionarios que buscan conciliacion familiar (cuidado de hijos o conyuge destinado en la zona)"
+      ],
+      "perdedores": [
+        "Funcionarios con menos de dos años en su puesto actual",
+        "Personal sin competencias digitales o acceso al certificado electronico que no pueda justificar el fallo tecnico"
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Empleo Publico",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con precision quien puede participar, las situaciones administrativas permitidas y el objetivo de la convocatoria."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos claros (15 dias), el canal de presentacion (Portal Funciona) y los modelos de anexos necesarios."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Aunque menciona que las plazas estan dotadas presupuestariamente, la informacion detallada sobre las vacantes remite a anexos no incluidos en el texto principal.",
+        "quote": "convocar concurso general para cubrir las vacantes, dotadas presupuestariamente, que se relacionan en los anexos correspondientes"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "El baremo de meritos es extremadamente detallado, con puntuaciones decimales y criterios de desempate o exclusion claros.",
+        "quote": "Por el desempeño de puestos de trabajo de nivel de complemento de destino igual o superior al del puesto al que se concursa: 0.4166 puntos por mes trabajado."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
