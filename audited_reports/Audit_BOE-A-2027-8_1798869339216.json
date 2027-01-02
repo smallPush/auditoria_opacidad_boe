@@ -1,0 +1,69 @@
+{
+  "boe_id": "BOE-A-2027-8",
+  "title": "Resolución de 21 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 10 de noviembre de 2026.",
+  "timestamp": "2027-01-02T05:55:39.216Z",
+  "publicationDate": "2027-01-01",
+  "department": "Ministerio de Política Territorial y Memoria Democrática",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento resuelve una convocatoria de libre designación en el Ministerio de Política Territorial y Memoria Democrática. Aunque se detalla con precisión quiénes han obtenido los puestos (niveles 17 al 30), el sistema de libre designación es inherentemente discrecional, lo que supone un límite a la transparencia por méritos. El texto es técnicamente impecable en cuanto a la referencia de leyes y plazos de toma de posesión, pero no ofrece ninguna justificación individualizada sobre por qué los candidatos seleccionados son los más aptos, una práctica común pero cuestionable desde la rendición de cuentas pública.",
+    "resumen_ciudadano": "Se han nombrado oficialmente a cuatro personas para cubrir puestos de confianza o de especial responsabilidad en el Ministerio de Política Territorial y Memoria Democrática. Estos puestos incluyen desde secretaría de gabinete hasta un vocal asesor y una coordinación de inclusión. El documento detalla el nombre de los seleccionados, sus cuerpos de origen y los niveles de los puestos (que van del 17 al 30), así como los plazos y vías para que otros aspirantes puedan reclamar si no están de acuerdo.",
+    "resumen_tweet": "Publicada la adjudicación de 4 puestos de libre designación en el Ministerio de Política Territorial. Niveles 17 al 30 cubiertos por funcionarios de carrera. Máxima trazabilidad de nombres, mínima explicación de méritos. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se cubren cuatro puestos específicos en diferentes áreas del Ministerio, incluyendo Gabinete del Ministro y Subsecretaría.",
+      "Los puestos adjudicados varían significativamente en rango, desde niveles de apoyo (17) hasta alta asesoría (30).",
+      "El documento incluye los datos personales y el cuerpo de pertenencia de los adjudicatarios."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "M. Carmen Bonet Bueno",
+        "Ana Isabel Martin Martin",
+        "Andres Bravo Santos",
+        "M. Ines Perez Fernandez"
+      ],
+      "perdedores": [
+        "Resto de candidatos que participaron en la convocatoria de 10 de noviembre de 2026 y no resultaron adjudicatarios."
+      ]
+    },
+    "comunidad_autonoma": "España",
+    "tipologia": "Nombramiento",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del texto es explícito: hacer pública la resolución de una convocatoria de puestos de trabajo previa.",
+        "quote": "ha dispuesto hacer pública la adjudicación de los puestos de trabajo especificados en el anexo de la presente resolución."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se especifican los plazos para la toma de posesión y la autoridad responsable del nombramiento.",
+        "quote": "La toma de posesión en los nuevos destinos se realizará conforme a lo establecido en el artículo 48 del real decreto, antes citado."
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Los destinatarios están perfectamente identificados con nombre y DNI parcial. No se especifican cuantías económicas, aunque los niveles de complemento de destino (17-30) permiten inferir los rangos salariales según la Ley de Presupuestos."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Se detallan los recursos posibles (reposición y contencioso-administrativo), pero no existe justificación de los criterios de elección al ser puestos de libre designación.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse potestativamente recurso de reposición"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se cubren cuatro puestos específicos en diferentes áreas del Ministerio, incluyendo Gabinete del Ministro y Subsecretaría.",
+        "quote": "se anunció convocatoria para la provisión de cuatro puestos de trabajo por el sistema de libre designación"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
