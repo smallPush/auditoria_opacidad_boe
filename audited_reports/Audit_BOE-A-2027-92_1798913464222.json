@@ -1,0 +1,70 @@
+{
+  "boe_id": "BOE-A-2027-92",
+  "title": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 16 de noviembre de 2026.",
+  "timestamp": "2027-01-02T18:11:04.222Z",
+  "publicationDate": "2027-01-02",
+  "department": "Ministerio para la Transformación Digital y de la Función Pública",
+  "report": {
+    "nivel_transparencia": 90,
+    "analisis_critico": "La resolución adjudica un puesto de trabajo mediante el sistema de 'libre designación', un método de provisión que permite a la administración elegir de forma discrecional entre los candidatos que cumplan los requisitos mínimos. Aunque el documento cumple formalmente con la normativa de transparencia al identificar a la persona adjudicataria y los cauces de recurso, la naturaleza del sistema de libre designación limita la rendición de cuentas, ya que no se especifican los méritos concretos que hicieron a esta candidata preferible frente a otros posibles aspirantes. La trazabilidad es alta en cuanto a datos administrativos, pero nula en cuanto a la justificación cualitativa de la elección.",
+    "resumen_ciudadano": "El Ministerio para la Transformación Digital y de la Función Pública ha nombrado a Aurora Campomanes Carriegos como Jefa de Secretaría del Secretario General. Este nombramiento se ha realizado tras una convocatoria pública lanzada en noviembre de 2026. Se trata de un puesto de nivel 22 situado en Madrid. La resolución detalla también cómo la persona interesada puede tomar posesión del cargo y qué recursos legales pueden interponer aquellos que no estén de acuerdo con la decisión.",
+    "resumen_tweet": "El Ministerio para la Transformación Digital adjudica por libre designación la Jefatura de Secretaría del Secretario General. Publicada la resolución con la persona seleccionada y los plazos de toma de posesión. #BOE #Transparencia #Administración",
+    "banderas_rojas": [
+      "Identificación clara de la persona adjudicataria y el puesto asignado.",
+      "Se especifica el origen administrativo de la funcionaria nombrada.",
+      "Uso de un sistema de libre designación, que implica discrecionalidad en la elección."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Aurora Campomanes Carriegos (adjudicataria del puesto)"
+      ],
+      "perdedores": [
+        "Otros posibles candidatos que se presentaron a la convocatoria de libre designación y no resultaron elegidos."
+      ]
+    },
+    "comunidad_autonoma": "Comunidad de Madrid",
+    "tipologia": "Nombramientos",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con precisión el objeto de la resolución, el puesto de trabajo y la base legal que la sustenta.",
+        "quote": "se anunció convocatoria para la provisión, por el sistema de libre designación, de un puesto de trabajo en el Ministerio para la Transformación Digital y de la Función Pública."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen claramente los plazos y el régimen jurídico para la toma de posesión del cargo.",
+        "quote": "El régimen de toma de posesión del nuevo destino será el establecido en el artículo 48 del mencionado reglamento."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "La destinataria está plenamente identificada, así como el nivel administrativo del puesto (nivel 22), lo que permite conocer su rango retributivo."
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Al ser una libre designación, no hay explicación de por qué esta candidata es la más apta; sin embargo, se facilitan todos los mecanismos de recurso administrativo y judicial.",
+        "quote": "Contra la presente resolución, que pone fin a la vía administrativa, podrá interponerse recurso contencioso-administrativo en el plazo de dos meses"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se especifica el origen administrativo de la funcionaria nombrada.",
+        "quote": "MINISTERIO TRANSF. DIGIT.Y FUNC. PUBLICA S. DE E. TELECOMUNIC. E INFRAEST. DIGIT."
+      },
+      {
+        "finding": "Uso de un sistema de libre designación, que implica discrecionalidad en la elección.",
+        "quote": "ha dispuesto resolver la convocatoria de referencia según se detalla en el anexo"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
