@@ -1,0 +1,72 @@
+{
+  "boe_id": "BOE-A-2027-104",
+  "title": "Acuerdo de 15 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de la Sala de Gobierno de la Audiencia Nacional, de 30 de noviembre de 2026, en relación con el acuerdo del Presidente de la Sala de lo Contencioso-Administrativo de la Audiencia Nacional de 25 de noviembre de 2026, sobre modificación del reparto actualmente vigente en dicha Sala respecto de las medidas cautelares referidas a la materia de protección internacional.",
+  "timestamp": "2027-01-02T18:17:38.486Z",
+  "publicationDate": "2027-01-02",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 85,
+    "analisis_critico": "El documento es un acuerdo técnico de gestión interna que regula el reparto de carga de trabajo en la Audiencia Nacional para asuntos de protección internacional. Si bien la directriz es clara en cuanto a la rotación semanal, carece de una exposición de motivos que explique la necesidad del cambio (por ejemplo, un aumento de la litigiosidad o ineficiencia del sistema anterior). Es una transparencia procedimental alta pero una transparencia de gobernanza baja, ya que el ciudadano no puede conocer el criterio subyacente para elegir este modelo rotativo frente a otros.",
+    "resumen_ciudadano": "Este acuerdo modifica la forma en que los jueces de la Audiencia Nacional se reparten los expedientes urgentes (medidas cautelares) relacionados con solicitudes de asilo y protección internacional. A partir del 30 de noviembre de 2026, las secciones de la Sala de lo Contencioso-Administrativo se turnarán por semanas completas para recibir estos casos. Este cambio busca organizar mejor el trabajo interno del tribunal en una materia especialmente sensible para los derechos humanos.",
+    "resumen_tweet": "La Audiencia Nacional cambia el reparto de los casos de protección internacional: las secciones se turnarán semanalmente para gestionar medidas cautelares. #BOE #Opacidad #Transparencia",
+    "banderas_rojas": [
+      "Se establece un sistema de turnos rotativos por semanas naturales para las diferentes secciones de la Sala.",
+      "El acuerdo tiene efectos retroactivos o inmediatos desde la fecha de firma del acuerdo de la Sala de Gobierno.",
+      "Se anula explícitamente la vigencia de un criterio de reparto previo que apenas duró un mes."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Secciones de la Audiencia Nacional (obtienen una previsibilidad clara de su carga de trabajo semanal)",
+        "Abogados y solicitantes de protección (mayor claridad sobre qué sección conocerá de sus medidas cautelares en cada fecha)"
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, salvo que la rotación semanal genere cuellos de botella en secciones con menos personal, dato que el texto no facilita."
+      ]
+    },
+    "comunidad_autonoma": "Estatal",
+    "tipologia": "Organización judicial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del acuerdo (modificar el reparto) y el alcance (medidas cautelares de protección internacional) están definidos con total precisión.",
+        "quote": "modificación del reparto actualmente vigente en dicha Sala respecto de las medidas cautelares referidas a la materia de protección internacional"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se detalla el calendario exacto de inicio y la secuencia de las secciones responsables de la aplicación.",
+        "quote": "el lunes día 30 de noviembre estará de reparto la Sección Séptima, el lunes 7 de diciembre estará de reparto la Sección Octava"
+      },
+      {
+        "id": "resources",
+        "points": 20,
+        "reason": "Identifica claramente a las secciones receptoras, aunque por la naturaleza del documento no se detallan importes económicos ni recursos materiales adicionales.",
+        "quote": "estará de reparto la Sección Séptima, el lunes 7 de diciembre estará de reparto la Sección Octava, el lunes 14 de diciembre estará de reparto la Sección Primera"
+      },
+      {
+        "id": "accountability",
+        "points": 15,
+        "reason": "Aunque se publica en el BOE para conocimiento público, no se mencionan los criterios de decisión o evaluación que justifican este cambio organizativo ni cómo se supervisará su eficacia.",
+        "quote": "hasta que se dicte nuevo acuerdo que modifique este sistema."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "El acuerdo tiene efectos retroactivos o inmediatos desde la fecha de firma del acuerdo de la Sala de Gobierno.",
+        "quote": "Los procedimientos de protección internacional se repartirán desde esta misma fecha por semanas"
+      },
+      {
+        "finding": "Se anula explícitamente la vigencia de un criterio de reparto previo que apenas duró un mes.",
+        "quote": "Queda sin efecto el Acuerdo de fecha 21 de octubre de 2026."
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
