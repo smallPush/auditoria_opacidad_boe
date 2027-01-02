@@ -1,0 +1,74 @@
+{
+  "boe_id": "BOE-A-2027-108",
+  "title": "Acuerdo de 15 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se publica el Acuerdo de Sala de Gobierno del Tribunal Superior de Justicia del Principado de Asturias, de 11 de noviembre de 2026, en relación con las normas generales de funcionamiento y reparto de la Sala de lo Contencioso-Administrativo.",
+  "timestamp": "2027-01-02T18:26:57.132Z",
+  "publicationDate": "2027-01-02",
+  "department": "Consejo General del Poder Judicial",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El acuerdo del CGPJ detalla la estructura organizativa y las normas de reparto de la Sala de lo Contencioso-Administrativo del TSJ de Asturias. El texto es de alta calidad técnica y descriptiva, clasificando las materias de competencia de cada sección (Sección Primera y Segunda) para garantizar la seguridad jurídica y el principio del juez ordinario determinado por la ley. Establece mecanismos claros para la resolución de conflictos de competencia interna y criterios de flexibilidad para reequilibrar la carga de trabajo mediante la redistribución de asuntos basada en datos estadísticos. No se detectan lagunas de transparencia, ya que define responsables (Presidencia de la Sala), plazos (tres meses para impugnar el reparto) y criterios de prevalencia.",
+    "resumen_ciudadano": "Este documento explica cómo se dividen el trabajo los jueces del Tribunal Superior de Justicia de Asturias cuando alguien demanda a la Administración. Se han creado dos secciones: la Primera se encarga de temas como empleados públicos, contratos del gobierno, medio ambiente y expropiaciones; la Segunda se ocupa de impuestos, multas de extranjería, urbanismo y negligencias sanitarias. Si surge una duda sobre qué grupo de jueces debe llevar un caso, el Presidente del tribunal decidirá. Además, se permite mover casos de una sección a otra si una de ellas tiene demasiado trabajo acumulado, para que los juicios no se retrasen.",
+    "resumen_tweet": "El TSJ de Asturias actualiza su reparto de asuntos: la Sección 1ª llevará temas de personal y medio ambiente, y la Sección 2ª impuestos y urbanismo. Normas claras para evitar retrasos y mejorar la gestión judicial. #BOE #Transparencia #Asturias",
+    "banderas_rojas": [
+      "División temática estricta entre dos secciones para organizar el trabajo judicial.",
+      "Mecanismo de resolución de conflictos internos por parte de la Presidencia de la Sala.",
+      "Límite temporal de tres meses para cuestionar el reparto de un asunto."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Abogados y litigantes (obtienen previsibilidad sobre qué sección juzgará su caso)",
+        "Presidencia de la Sala (dispone de herramientas de gestión para equilibrar la carga de trabajo)"
+      ],
+      "perdedores": [
+        "Ninguno identificado (es una norma de organización técnica interna que mejora la eficiencia)"
+      ]
+    },
+    "comunidad_autonoma": "Principado de Asturias",
+    "tipologia": "Judicial",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El texto define con precisión qué materias corresponden a cada sección y qué sucede en casos de materias mixtas.",
+        "quote": "Cuando el conocimiento de un asunto pudiera corresponder a distintas Secciones, se determinará en función de la materia, prevaleciendo este criterio sobre el relativo al de la Administración"
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se identifican claramente los responsables de la ejecución y los plazos para resolver incidencias de reparto.",
+        "quote": "Corresponde a la Presidencia de la Sala resolver las discrepancias que pudieran surgir en la aplicación de estas reglas de reparto entre las diversas secciones."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Las categorías de los asuntos están totalmente desglosadas, permitiendo trazar cada tipo de recurso a su sección correspondiente."
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se prevé el control de la carga de trabajo mediante estadísticas y la obligación de motivar cualquier redistribución de asuntos."
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "División temática estricta entre dos secciones para organizar el trabajo judicial.",
+        "quote": "Se establece la siguiente distribución de asuntos entre las dos Secciones, asignación de ponencias y sustituciones."
+      },
+      {
+        "finding": "Mecanismo de resolución de conflictos internos por parte de la Presidencia de la Sala.",
+        "quote": "Corresponde a la Presidencia de la Sala resolver las discrepancias que pudieran surgir en la aplicación de estas reglas de reparto entre las diversas secciones."
+      },
+      {
+        "finding": "Límite temporal de tres meses para cuestionar el reparto de un asunto.",
+        "quote": "no cabrá el planteamiento de cuestiones de reparto una vez dictada resolución judicial en el proceso de la que se trate o, transcurridos tres meses de la fecha de registro"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": false
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
