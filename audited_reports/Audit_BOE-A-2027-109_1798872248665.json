@@ -1,0 +1,68 @@
+{
+  "boe_id": "BOE-A-2027-109",
+  "title": "Resolución de 23 de diciembre de 2026, de la Dirección de la Agencia Española de Cooperación Internacional para el Desarrollo, por la que se publica el Convenio con la Corporación Opción Legal, como entidad colaboradora para la gestión de la subvención concedida a la Jurisdicción Especial para la Paz para llevar a cabo la intervención «Apoyo al fortalecimiento de la misión de la Jurisdicción Especial para la Paz, para la consolidación de la transición hacia la paz en Colombia-Fase IV».",
+  "timestamp": "2027-01-02T06:44:08.665Z",
+  "publicationDate": "2027-01-02",
+  "department": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+  "report": {
+    "nivel_transparencia": 100,
+    "analisis_critico": "El documento es un convenio de colaboración que detalla con precisión la estructura financiera y operativa para la gestión de una subvención internacional de 600.000 euros destinada a la paz en Colombia. La claridad en la separación entre los fondos del proyecto y la compensación para la entidad colaboradora (44.444 euros) es un punto fuerte de transparencia. Se identifica un marco normativo sólido (Ley General de Subvenciones y Real Decreto 188/2025). Sin embargo, el texto remite constantemente a una 'Resolución de concesión' previa del 10 de noviembre de 2026 que contiene los objetivos específicos y criterios de evaluación, la cual no se adjunta íntegramente, limitando la visibilidad completa del impacto esperado.",
+    "resumen_ciudadano": "La Agencia Española de Cooperación Internacional para el Desarrollo (AECID) ha firmado un acuerdo con la organización colombiana 'Corporación Opción Legal' para que esta última gestione una ayuda de 600.000 euros. El dinero está destinado a fortalecer la Jurisdicción Especial para la Paz (JEP) en Colombia, permitiendo que las víctimas participen de manera más efectiva en el proceso de justicia. Opción Legal se encargará de las contrataciones, los pagos y la logística del proyecto, recibiendo a cambio unos 44.000 euros por su labor de administración. Se establece un comité de seguimiento para vigilar que el dinero se use correctamente durante los 4 años que dura el convenio.",
+    "resumen_tweet": "España destina 600.000€ para apoyar la Jurisdicción Especial para la Paz en Colombia a través de la AECID. La Corporación Opción Legal gestionará los fondos bajo supervisión de una comisión mixta. #BOE #Transparencia #Cooperación #PazColombia",
+    "banderas_rojas": [
+      "Se detalla el presupuesto exacto de la subvención, desglosado por años (2026 y 2027) y aplicaciones presupuestarias.",
+      "Se hace pública la compensación económica que recibe la entidad colaboradora por gestionar los fondos, evitando costes ocultos.",
+      "Se establece una Comisión Mixta de Seguimiento para vigilar el cumplimiento, integrada por todas las partes implicadas."
+    ],
+    "vencedores_vencidos": {
+      "ganadores": [
+        "Jurisdicción Especial para la Paz (JEP) de Colombia, que recibe apoyo financiero para su misión.",
+        "Corporación Opción Legal, que obtiene una compensación de 44.444€ por servicios de gestión.",
+        "Víctimas del conflicto en Colombia, por el fortalecimiento de la justicia transicional."
+      ],
+      "perdedores": [
+        "No se identifican perdedores directos, al tratarse de una subvención de cooperación internacional al desarrollo."
+      ]
+    },
+    "comunidad_autonoma": "No aplica",
+    "tipologia": "Subvenciones y Ayudas de Cooperación Internacional",
+    "scoreBreakdown": [
+      {
+        "id": "clarity",
+        "points": 25,
+        "reason": "El propósito del convenio y las obligaciones de AECID y de la entidad colaboradora están definidos de forma explícita en las cláusulas tercera y cuarta."
+      },
+      {
+        "id": "implementation",
+        "points": 25,
+        "reason": "Se establecen plazos de vigencia claros (4 años), condiciones de prórroga y responsables directos con nombres y documentos de identidad.",
+        "quote": "tendrá una vigencia de cuatro años a contar desde el día siguiente a la inscripción en REOICO."
+      },
+      {
+        "id": "resources",
+        "points": 25,
+        "reason": "Los importes están claramente identificados, incluyendo las partidas presupuestarias del Estado español y el cronograma de pagos por anualidades.",
+        "quote": "AECID procederá a la entrega de los fondos a la entidad colaboradora, una vez le sean comunicados los datos de la cuenta bancaria"
+      },
+      {
+        "id": "accountability",
+        "points": 25,
+        "reason": "Se prevén mecanismos de control, auditorías intermedias y finales, y la obligación de reintegro en caso de incumplimiento.",
+        "quote": "La entidad colaboradora deberá de llevar los libros y registros contables específicos para facilitar la adecuada justificación de la subvención"
+      }
+    ],
+    "findingEvidence": [
+      {
+        "finding": "Se detalla el presupuesto exacto de la subvención, desglosado por años (2026 y 2027) y aplicaciones presupuestarias.",
+        "quote": "La AECID entregará a la entidad colaboradora seiscientos mil euros (600.000 €), correspondiente a la subvención concedida al beneficiario"
+      }
+    ],
+    "provenance": {
+      "model": "gemini-3-flash-preview",
+      "methodologyVersion": "1.0",
+      "sourceTruncated": true
+    },
+    "tweet_sent": false
+  },
+  "tweeted": false
+}
